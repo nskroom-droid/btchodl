@@ -5,12 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BTC HODL — биткоин по-русски: халвинг, история, новости</title>
 <meta name="description" content="Понятно о биткоине на русском: счётчик до халвинга в реальном времени, история биткоина, все халвинги и свежие новости.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>₿</text></svg>">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.svg">
 <style>
 :root{--bg:#0b0d12;--card:#141821;--line:#232a36;--txt:#e8ecf3;--mut:#8b95a7;--org:#f7931a;--grn:#2ecc71}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
 a{color:var(--org);text-decoration:none}a:hover{text-decoration:underline}
+.skip{position:absolute;left:-9999px;top:0;background:var(--org);color:#111;padding:10px 16px;z-index:99;font-weight:700}
+.skip:focus{left:0}
 .wrap{max-width:960px;margin:0 auto;padding:0 18px}
 header{position:sticky;top:0;background:rgba(11,13,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
 nav{display:flex;align-items:center;justify-content:space-between;height:56px}
@@ -51,11 +54,264 @@ summary{cursor:pointer;font-weight:700}
 details p{margin-top:10px;color:#c9d1de}
 footer{padding:30px 0 50px;color:var(--mut);font-size:13px;text-align:center;border-top:1px solid var(--line)}
 </style>
+<link rel="canonical" href="https://btchodl.ru/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="BTC HODL">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BTC HODL">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://btchodl.ru/">
+<meta property="og:title" content="BTC HODL — биткоин по-русски: халвинг, история, новости">
+<meta property="og:description" content="Счётчик до халвинга в реальном времени, история биткоина, все халвинги, свежие новости и ответы на частые вопросы. Без воды и хайпа.">
+<meta property="og:image" content="https://btchodl.ru/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BTC HODL — биткоин по-русски">
+<meta name="twitter:description" content="Счётчик до халвинга в реальном времени, история биткоина и свежие новости. Без воды и хайпа.">
+<meta name="twitter:image" content="https://btchodl.ru/og.png">
+<link rel="preconnect" href="https://mempool.space" crossorigin>
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://btchodl.ru/#website",
+      "url": "https://btchodl.ru/",
+      "name": "BTC HODL",
+      "inLanguage": "ru-RU",
+      "description": "Биткоин по-русски: счётчик до халвинга в реальном времени, история биткоина, все халвинги и свежие новости.",
+      "publisher": {
+        "@id": "https://btchodl.ru/#publisher"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://btchodl.ru/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://btchodl.ru/#publisher",
+      "name": "BTC HODL",
+      "url": "https://btchodl.ru/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://btchodl.ru/og.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://btchodl.ru/#webpage",
+      "url": "https://btchodl.ru/",
+      "name": "BTC HODL — биткоин по-русски",
+      "description": "Счётчик до халвинга в реальном времени, история биткоина, все халвинги и свежие новости.",
+      "inLanguage": "ru-RU",
+      "isPartOf": {
+        "@id": "https://btchodl.ru/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://btchodl.ru/#breadcrumb"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Bitcoin"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://btchodl.ru/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что такое халвинг?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Каждые 210 000 блоков (примерно раз в 4 года) награда майнерам за новый блок делится пополам. Так заложено в код биткоина: новых монет появляется всё меньше, пока к ~2140 году не будет добыт последний из 21 млн."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Растёт ли цена после халвинга?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Исторически после халвингов шли сильные рынки, но это не закон и не гарантия. Сегодня на цену сильнее влияют ETF, ставки ФРС и крупные инвесторы, чем в ранних циклах."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что значит HODL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Мем 2013 года: опечатка в слове hold на форуме Bitcointalk. Сейчас расшифровывают как «Hold On for Dear Life» — держать, несмотря на волатильность."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как безопасно хранить биткоин?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для крупных сумм — аппаратный кошелёк, сид-фраза только на бумаге или металле и никогда в облаке и не в чате."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Когда следующий халвинг?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Пятый халвинг произойдёт на блоке 1 050 000, ориентировочно весной 2028 года. Точной даты нет: халвинг привязан к номеру блока, а блоки находятся в среднем раз в 10 минут."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://btchodl.ru/#news",
+      "name": "Новости биткоина",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "NewsArticle",
+            "headline": "Биткоин закрыл неделю в плюсе после серии падений",
+            "datePublished": "2026-12-13",
+            "description": "BTC завершил неделю около $47 500 (+4% за неделю) после девяти недель падения; индекс страха и жадности — 7 из 100.",
+            "inLanguage": "ru-RU",
+            "url": "https://btchodl.ru/#news",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://btchodl.ru/#news"
+            },
+            "publisher": {
+              "@id": "https://btchodl.ru/#publisher"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "NewsArticle",
+            "headline": "ФРС подняла ставку до 4–4,25%",
+            "datePublished": "2026-12-09",
+            "description": "Регулятор повысил ставку на 0,25 п.п. и дал понять, что в 2027 году возможны ещё два-три повышения.",
+            "inLanguage": "ru-RU",
+            "url": "https://btchodl.ru/#news",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://btchodl.ru/#news"
+            },
+            "publisher": {
+              "@id": "https://btchodl.ru/#publisher"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "NewsArticle",
+            "headline": "Биткоин-ETF прервали шесть недель оттоков",
+            "datePublished": "2026-12-12",
+            "description": "Американские спотовые фонды получили +$571 млн за неделю, но последние две сессии снова закончились оттоком.",
+            "inLanguage": "ru-RU",
+            "url": "https://btchodl.ru/#news",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://btchodl.ru/#news"
+            },
+            "publisher": {
+              "@id": "https://btchodl.ru/#publisher"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "NewsArticle",
+            "headline": "SEC предложила новые правила хранения криптоактивов",
+            "datePublished": "2026-12-08",
+            "description": "Брокеры-дилеры смогут хранить бумаги, токенизированные активы и крипту в одной структуре; впереди 60 дней комментариев.",
+            "inLanguage": "ru-RU",
+            "url": "https://btchodl.ru/#news",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://btchodl.ru/#news"
+            },
+            "publisher": {
+              "@id": "https://btchodl.ru/#publisher"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "NewsArticle",
+            "headline": "Квантовая угроза: разработчики за постквантовые подписи",
+            "datePublished": "2026-12-03",
+            "description": "Девять разработчиков Bitcoin Core призвали сделать постквантовую защиту приоритетом.",
+            "inLanguage": "ru-RU",
+            "url": "https://btchodl.ru/#news",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://btchodl.ru/#news"
+            },
+            "publisher": {
+              "@id": "https://btchodl.ru/#publisher"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://btchodl.ru/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://btchodl.ru/"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://btchodl.ru/#dataset",
+      "name": "Данные халвингов биткоина",
+      "description": "Таблица всех халвингов: дата, номер блока, размер награды.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": {
+        "@id": "https://btchodl.ru/#publisher"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "text/html",
+        "contentUrl": "https://btchodl.ru/#halving"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<header><div class="wrap"><nav><a class="logo" href="#">BTC<b>HODL</b></a>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header><div class="wrap"><nav aria-label="Основная навигация"><a class="logo" href="#">BTC<b>HODL</b></a>
 <div class="menu"><a href="#halving">Халвинг</a><a href="#history">История</a><a href="#news">Новости</a><a href="#faq">FAQ</a></div></nav></div></header>
 
+<main id="main">
 <div class="wrap">
 <div class="hero">
 <h1>Биткоин <span>по-русски</span>:<br>просто, честно, без хайпа</h1>
@@ -70,8 +326,8 @@ footer{padding:30px 0 50px;color:var(--mut);font-size:13px;text-align:center;bor
 </div>
 </div>
 
-<section id="halving"><div class="wrap">
-<h2>Когда <span>халвинг</span>?</h2>
+<section id="halving" aria-labelledby="halving-h"><div class="wrap">
+<h2 id="halving-h">Когда <span>халвинг</span>?</h2>
 <p>Следующий, пятый халвинг произойдёт на блоке <b>1 050 000</b>. Награда майнерам упадёт вдвое: с 3,125 до 1,5625 BTC. Ориентировочно — <b>весна 2028</b> (апрель–май).</p>
 <div class="cd"><div><b id="d">—</b><small>дней</small></div><div><b id="h">—</b><small>часов</small></div><div><b id="m">—</b><small>минут</small></div><div><b id="s">—</b><small>секунд</small></div></div>
 <div class="bar"><i id="prog"></i></div>
@@ -80,6 +336,7 @@ footer{padding:30px 0 50px;color:var(--mut);font-size:13px;text-align:center;bor
 
 <h3 style="margin-top:28px">Все халвинги</h3>
 <table>
+<caption>Все халвинги биткоина: даты, номера блоков и размер награды</caption>
 <tr><th>#</th><th>Дата</th><th>Блок</th><th>Награда</th></tr>
 <tr><td>1</td><td>28 ноября 2012</td><td>210 000</td><td>50 → 25</td></tr>
 <tr><td>2</td><td>9 июля 2016</td><td>420 000</td><td>25 → 12,5</td></tr>
@@ -89,8 +346,8 @@ footer{padding:30px 0 50px;color:var(--mut);font-size:13px;text-align:center;bor
 </table>
 </div></section>
 
-<section id="history"><div class="wrap">
-<h2>История <span>биткоина</span></h2>
+<section id="history" aria-labelledby="history-h"><div class="wrap">
+<h2 id="history-h">История <span>биткоина</span></h2>
 <div class="tl">
 <div><b>31 октября 2008</b> — Сатоши Накамото публикует <a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener">white paper</a> «Bitcoin: A Peer-to-Peer Electronic Cash System».</div>
 <div><b>3 января 2009</b> — добыт генезис-блок. В нём заголовок газеты The Times о спасении банков — манифест против старой системы.</div>
@@ -107,8 +364,8 @@ footer{padding:30px 0 50px;color:var(--mut);font-size:13px;text-align:center;bor
 </div>
 </div></section>
 
-<section id="news"><div class="wrap">
-<h2>Главное <span>за неделю</span></h2>
+<section id="news" aria-labelledby="news-h"><div class="wrap">
+<h2 id="news-h">Главное <span>за неделю</span></h2>
 <p class="mut" style="margin-bottom:16px">Обновлено 14 декабря 2026</p>
 <div class="news">
 <div class="card"><div class="date">13 декабря</div><h3>Биткоин закрыл неделю в плюсе после серии падений</h3><p>BTC завершил неделю около $47 500 (+4% за неделю). Перед этим он падал девять недель подряд и потерял почти половину стоимости. Индекс страха и жадности — 7 из 100, «экстремальный страх».</p><p class="mut">Источник: <a href="https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs" target="_blank" rel="noopener">ForkLog</a></p></div>
@@ -119,17 +376,21 @@ footer{padding:30px 0 50px;color:var(--mut);font-size:13px;text-align:center;bor
 </div>
 </div></section>
 
-<section id="faq"><div class="wrap">
-<h2>Частые <span>вопросы</span></h2>
-<details><summary>Что такое халвинг?</summary><p>Каждые 210 000 блоков (примерно раз в 4 года) награда майнерам за новый блок делится пополам. Так заложено в код биткоина: новых монет появляется всё меньше, пока к ~2140 году не будет добыт последний из 21 млн.</p></details>
-<details><summary>Растёт ли цена после халвинга?</summary><p>Исторически после халвингов шли сильные рынки, но это не закон и не гарантия. Сегодня на цену сильнее влияют ETF, ставки ФРС и крупные инвесторы, чем в ранних циклах.</p></details>
-<details><summary>Что значит HODL?</summary><p>Мем 2013 года: опечатка в слове hold на форуме Bitcointalk. Сейчас расшифровывают как «Hold On for Dear Life» — держать, несмотря на волатильность.</p></details>
-<details><summary>Как безопасно хранить биткоин?</summary><p>Для крупных сумм — аппаратный кошелёк, сид-фраза только на бумаге или металле и никому никогда. Ни один сайт, сервис или «поддержка» не имеет права её спрашивать.</p></details>
-<details><summary>Что такое сатоши?</summary><p>Минимальная единица биткоина: 1 BTC = 100 000 000 сатоши.</p></details>
+<section id="faq" aria-labelledby="faq-h"><div class="wrap">
+<h2 id="faq-h">Частые <span>вопросы</span></h2>
+<details class="faq-item"><summary>Что такое халвинг?</summary><p>Каждые 210 000 блоков (примерно раз в 4 года) награда майнерам за новый блок делится пополам. Так заложено в код биткоина: новых монет появляется всё меньше, пока к ~2140 году не будет добыт последний из 21 млн.</p></details>
+<details class="faq-item"><summary>Растёт ли цена после халвинга?</summary><p>Исторически после халвингов шли сильные рынки, но это не закон и не гарантия. Сегодня на цену сильнее влияют ETF, ставки ФРС и крупные инвесторы, чем в ранних циклах.</p></details>
+<details class="faq-item"><summary>Что значит HODL?</summary><p>Мем 2013 года: опечатка в слове hold на форуме Bitcointalk. Сейчас расшифровывают как «Hold On for Dear Life» — держать, несмотря на волатильность.</p></details>
+<details class="faq-item"><summary>Как безопасно хранить биткоин?</summary><p>Для крупных сумм — аппаратный кошелёк, сид-фраза только на бумаге или металле и никому никогда. Ни один сайт, сервис или «поддержка» не имеет права её спрашивать.</p></details>
+<details class="faq-item"><summary>Что такое сатоши?</summary><p>Минимальная единица биткоина: 1 BTC = 100 000 000 сатоши.</p></details>
 </div></section>
 
-<footer><div class="wrap">BTCHODL · Информация носит образовательный характер и не является инвестиционной рекомендацией.<br>Данные сети и цены — <a href="https://mempool.space/" target="_blank" rel="noopener">mempool.space</a></div></footer>
+</main>
 
+<footer role="contentinfo"><div class="wrap">BTCHODL · Информация носит образовательный характер и не является инвестиционной рекомендацией.<br>Данные сети и цены — <a href="https://mempool.space/" target="_blank" rel="noopener">mempool.space</a></div></footer>
+
+<script src="/analytics-config.js"></script>
+<script defer src="/analytics.js"></script>
 <script>
 const HB=1050000,EPOCH=210000;let target=null;
 const fmt=n=>n.toLocaleString('ru-RU');
