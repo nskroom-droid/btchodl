@@ -2,11 +2,15 @@
 (function(){
 'use strict';
 var d=document,root=d.documentElement;
-/* ---------- тема ---------- */
-function applyTheme(t){root.setAttribute('data-theme',t);var m=d.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#f5f6fa':'#0b0d12');}
-var saved=null;try{saved=localStorage.getItem('theme');}catch(e){}
-applyTheme(saved||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
-if(!saved&&window.matchMedia){try{matchMedia('(prefers-color-scheme: light)').addEventListener('change',function(e){applyTheme(e.matches?'light':'dark');d.dispatchEvent(new Event('themechange'));});}catch(e){}}
+/* ---------- тема: одна на весь сайт, хранится в localStorage ---------- */
+function applyTheme(t){root.setAttribute('data-theme',t);var m=d.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#ffffff':'#0b0e11');}
+function savedTheme(){try{var t=localStorage.getItem('theme');return (t==='light'||t==='dark')?t:null;}catch(e){return null;}}
+applyTheme(savedTheme()||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
+if(window.matchMedia){try{matchMedia('(prefers-color-scheme: light)').addEventListener('change',function(e){if(!savedTheme()){applyTheme(e.matches?'light':'dark');d.dispatchEvent(new Event('themechange'));}});}catch(e){}}
+/* синхронизация между открытыми вкладками */
+window.addEventListener('storage',function(e){if(e.key==='theme'&&(e.newValue==='light'||e.newValue==='dark')){applyTheme(e.newValue);d.dispatchEvent(new Event('themechange'));}});
+/* возврат по кнопке «назад» из кэша браузера */
+window.addEventListener('pageshow',function(){var t=savedTheme();if(t&&root.getAttribute('data-theme')!==t)applyTheme(t);});
 window.BH=window.BH||{};
 BH.fmt=function(n,dig){return Number(n).toLocaleString('ru-RU',{maximumFractionDigits:dig==null?0:dig,minimumFractionDigits:0});};
 BH.money=function(n,cur){var s=cur==='RUB'?' ₽':'';var p=cur==='USD'?'$':cur==='EUR'?'€':'';var a=Math.abs(n)>=100?0:2;return (n<0?'−':'')+p+BH.fmt(Math.abs(n),a)+s;};
@@ -34,7 +38,9 @@ function ready(fn){if(d.readyState!=='loading')fn();else d.addEventListener('DOM
 ready(function(){
   /* кнопка темы */
   var tb=d.getElementById('themeBtn');
-  if(tb)tb.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='light'?'dark':'light';applyTheme(t);try{localStorage.setItem('theme',t);}catch(e){}d.dispatchEvent(new Event('themechange'));});
+  if(tb){var lbl=function(){tb.setAttribute('aria-label',root.getAttribute('data-theme')==='light'?'Включить тёмную тему':'Включить светлую тему');};lbl();
+  tb.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='light'?'dark':'light';applyTheme(t);try{localStorage.setItem('theme',t);}catch(e){}lbl();d.dispatchEvent(new Event('themechange'));});}
+  requestAnimationFrame(function(){d.body.classList.add('ready');});
   /* поиск */
   var sm=d.getElementById('sm'),si=d.getElementById('smq'),sr=d.getElementById('smr'),idx=null,act=-1;
   function norm(s){return (s||'').toLowerCase().replace(/ё/g,'е');}
