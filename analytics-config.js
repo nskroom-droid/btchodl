@@ -9,6 +9,7 @@
 window.BTCHODL_ANALYTICS = {
   cfBeacon: '',
   gaId: '',
+  ymId: '115083733',
   endpoint: '/api/collect',
   sendToEndpoint: false,
   debug: false

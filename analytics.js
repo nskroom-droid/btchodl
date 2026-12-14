@@ -1,7 +1,8 @@
 /* BTC HODL — аналитика без cookies и без трекеров.
    События: pageview, section_view, faq_open, outbound_click, search, depth.
-   Куда уходит: Cloudflare Web Analytics (если задан токен в /analytics-config.js),
-   иначе GA4 (если задан G-ID), иначе собственный endpoint /api/collect. */
+   Куда уходит: Яндекс Метрика (если задан ymId), Cloudflare Web Analytics (cfBeacon),
+   GA4 (gaId) и/или собственный endpoint /api/collect.
+   Счётчик Метрики подключается отдельно в <head> каждой страницы. */
 
 (function () {
   var CFG = window.BTCHODL_ANALYTICS || {};
@@ -45,6 +46,27 @@
 
     if (DEBUG) { console.log('[btchodl:analytics]', payload); }
 
+    // 0) Яндекс Метрика — свои события как цели с метками
+    if (CFG.ymId && typeof window.ym === 'function') {
+      try {
+        if (payload.event === 'outbound_click') {
+          window.ym(CFG.ymId, 'click', {
+            clickType: 'external',
+            ...(payload.section ? { button: payload.section } : {}),
+            ...(payload.value ? { value: payload.value } : {})
+          });
+        } else if (payload.event === 'faq_open') {
+          window.ym(CFG.ymId, 'reachGoal', payload.section || 'faq_open', {
+            ...(payload.value ? { value: payload.value } : {})
+          });
+        } else {
+          window.ym(CFG.ymId, 'reachGoal', payload.event, {
+            ...(payload.section ? { goal: payload.section } : {}),
+            ...(payload.value ? { value: payload.value } : {})
+          });
+        }
+      } catch (e) {}
+    }
     // 1) Cloudflare Web Analytics
     if (CFG.cfBeacon) {
       try {
