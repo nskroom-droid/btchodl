@@ -1,0 +1,13 @@
+{
+  "name": "BTC HODL — биткоин по-русски",
+  "short_name": "BTC HODL",
+  "lang": "ru-RU",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "description": "Счётчик до халвинга, история биткоина и свежие новости.",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
