@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="format-detection" content="telephone=no">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
 <title>BTC HODL — биткоин по-русски: халвинг, история, новости</title>
 <meta name="description" content="Понятно о биткоине на русском: счётчик до халвинга в реальном времени, история биткоина, все халвинги и свежие новости.">
 <link rel="canonical" href="https://btchodl.ru/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<meta name="author" content="BTC HODL">
 <meta name="theme-color" content="#0b0d12">
+<meta name="color-scheme" content="dark light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BTC HODL">
 <meta property="og:locale" content="ru_RU">
@@ -23,31 +23,59 @@
 <meta name="twitter:title" content="BTC HODL — биткоин по-русски: халвинг, история, новости">
 <meta name="twitter:description" content="Понятно о биткоине на русском: счётчик до халвинга в реальном времени, история биткоина, все халвинги и свежие новости.">
 <meta name="twitter:image" content="https://btchodl.ru/og.jpg">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/icon.svg">
-<link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/style.css?v=2">
 <meta name="yandex-verification" content="9707eb456a3ff787">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btchodl.ru/#webpage", "url": "https://btchodl.ru/", "name": "BTC HODL — биткоин по-русски: халвинг, история, новости", "description": "Понятно о биткоине на русском: счётчик до халвинга в реальном времени, история биткоина, все халвинги и свежие новости.", "inLanguage": "ru-RU", "isPartOf": {"@id": "https://btchodl.ru/#website"}, "publisher": {"@id": "https://btchodl.ru/#publisher"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://btchodl.ru/"}]}, {"@type": "FAQPage", "@id": "https://btchodl.ru/#faq", "mainEntity": [{"@type": "Question", "name": "Когда следующий халвинг?", "acceptedAnswer": {"@type": "Answer", "text": "Пятый халвинг произойдёт на блоке 1 050 000, ориентировочно весной 2028 года. Точной даты нет: халвинг привязан к номеру блока, а блоки находятся в среднем раз в 10 минут."}}]}]}</script>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BTC HODL">
+<script>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preconnect" href="https://mempool.space" crossorigin>
+<link rel="stylesheet" href="/style-v3.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://btchodl.ru/#website", "url": "https://btchodl.ru/", "name": "BTC HODL", "inLanguage": "ru-RU", "publisher": {"@id": "https://btchodl.ru/#publisher"}}, {"@type": "Organization", "@id": "https://btchodl.ru/#publisher", "name": "BTC HODL", "url": "https://btchodl.ru/", "logo": {"@type": "ImageObject", "url": "https://btchodl.ru/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://btchodl.ru/"}]}, {"@type": "WebPage", "@id": "https://btchodl.ru/#webpage", "url": "https://btchodl.ru/", "name": "BTC HODL — биткоин по-русски", "inLanguage": "ru-RU", "isPartOf": {"@id": "https://btchodl.ru/#website"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
-<header><div class="wrap"><nav aria-label="Основная навигация"><a class="logo" href="/">BTC<b>HODL</b></a>
-<div class="menu"><a href="/halving/">Халвинг</a><a href="/istoriya-bitkoina/">История</a><a href="/novosti/">Новости</a><a href="/faq/">FAQ</a></div></nav></div></header>
+<header class="site"><div class="wrap"><nav class="top" aria-label="Основная навигация"><a class="logo" href="/" aria-label="BTC HODL — на главную"><i aria-hidden="true">₿</i><span>BTC<b>HODL</b></span></a><div class="menu"><a href="/halving/">Халвинг</a><a href="/novosti/">Новости</a><a href="/istoriya-bitkoina/">История</a><a href="/faq/">FAQ</a></div><div class="acts"><button class="ibtn" id="searchBtn" type="button" aria-label="Поиск по сайту"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="ibtn" id="themeBtn" type="button" aria-label="Сменить тему"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div></nav></div></header>
 <main id="main">
-<div class="wrap"><div class="pagetitle"><h1>Биткоин <span>по-русски</span>:<br>просто, честно, без хайпа</h1><p class="lead">Халвинг в реальном времени, история первой криптовалюты и главное за неделю</p></div></div><div class="wrap"><div class="stats"><div class="card"><div class="k">Цена BTC</div><div class="v o" id="price">…</div><div class="mut" id="priceeur"></div></div><div class="card"><div class="k">Текущий блок</div><div class="v" id="height">…</div><div class="mut">данные mempool.space</div></div><div class="card"><div class="k">Награда за блок</div><div class="v">3,125 BTC</div><div class="mut">после халвинга — 1,5625</div></div><div class="card"><div class="k">Всего будет</div><div class="v">21 000 000</div><div class="mut">и ни одним больше</div></div></div></div><div class="wrap"><div class="sectionnav"><a href="/halving/">Сколько дней до халвинга</a><a href="/istoriya-bitkoina/">Когда был последний халвинг</a><a href="/novosti/">Новости биткоина</a><a href="/faq/">Частые вопросы</a></div></div><div class="wrap"><h2>До <span>халвинга</span></h2>
-<div class="cd"><div><b id="d">—</b><small>дней</small></div><div><b id="h">—</b><small>часов</small></div><div><b id="m">—</b><small>минут</small></div><div><b id="s">—</b><small>секунд</small></div></div>
-<div class="bar"><i id="prog"></i></div>
-<p class="mut" id="halvinfo">Загружаем данные сети…</p>
-<p><a href="/halving/">Подробно о халвинге и календарь всех халвингов →</a></p></div>
-<div class="wrap"><h2>Главное <span>за неделю</span></h2><div class="artlist">
-<a class="card artcard" href="/novosti/bitkoin-zakryl-nedelyu-v-pluse/"><div class="date">13 декабря</div><h3>Биткоин закрыл неделю в плюсе после серии падений</h3><p>BTC завершил неделю около $47 500 (+4% за неделю) после девяти недель падения.</p></a>
-<a class="card artcard" href="/novosti/frs-podniala-stavku/"><div class="date">9 декабря</div><h3>ФРС подняла ставку до 4–4,25%</h3><p>Регулятор допускает ещё два-три повышения в 2027 году.</p></a>
-<a class="card artcard" href="/novosti/bitkoin-etf-prervali-shestnedel-otokov/"><div class="date">8–12 декабря</div><h3>Биткоин-ETF прервали шесть недель оттоков</h3><p>Спотовые фонды США получили +$571 млн за неделю.</p></a>
-</div><p style="margin-top:12px"><a href="/novosti/">Все новости →</a></p></div>
-<div class="wrap"><div class="card"><h3>Быстрые ответы</h3><p style="margin-top:10px">Пятый халвинг — на блоке <b>1 050 000</b>, ориентировочно <b>весной 2028</b>. Награда майнерам упадёт с 3,125 до 1,5625 BTC. Подробный счётчик — на странице <a href="/halving/">«Когда халвинг?»</a>.</p><p>Все четыре прошедших халвинга и даты — в <a href="/istoriya-bitkoina/">истории биткоина</a>. Что такое халвинг и растёт ли после него цена — в <a href="/faq/">FAQ</a>.</p></div></div><div class="wrap"><div class="sectionnav"><a href="/halving/">Халвинг</a><a href="/istoriya-bitkoina/">История</a><a href="/novosti/">Новости</a><a href="/faq/">FAQ</a></div></div>
+<div class="wrap"><section class="hero" aria-label="Главное">
+<div>
+<span class="badge"><span class="dot" aria-hidden="true"></span>Данные сети в реальном времени</span>
+<h1 style="margin-top:14px">Биткоин <span>по-русски</span>:<br>просто, честно, без хайпа</h1>
+<p class="lead">Халвинг в реальном времени, история первой криптовалюты и главное за неделю.</p>
+<div class="hero-price" aria-live="polite"><span class="big num sk" id="price">$00 000</span><span class="mut num sk" id="pricerub">0 000 000 ₽</span></div>
+<p class="mut" style="margin-top:6px">Цена 1 BTC · рубли по курсу ЦБ РФ</p>
+<div class="hero-cta"><a class="btn pri" href="/halving/">Сколько дней до халвинга</a><a class="btn gho" href="/novosti/">Новости недели</a></div>
+</div>
+<div class="halvcard">
+<div class="eyebrow">Пятый халвинг · блок 1 050 000</div>
+<div class="cd" role="timer" aria-label="Обратный отсчёт до халвинга"><div><b id="d">—</b><small>дней</small></div><div><b id="h">—</b><small>часов</small></div><div><b id="m">—</b><small>минут</small></div><div><b id="s">—</b><small>секунд</small></div></div>
+<div class="bar" role="progressbar" aria-label="Прогресс эпохи" aria-valuemin="0" aria-valuemax="100"><i id="prog"></i></div>
+<div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap" class="mut"><span>Эпоха пройдена: <b id="progtxt" style="color:var(--txt)">—</b></span><span>Осталось блоков: <b id="blocksleft" style="color:var(--txt)">—</b></span></div>
+<p class="mut" id="halvinfo" style="margin-top:10px;font-size:13px">Загружаем данные сети…</p>
+</div>
+</section></div>
+<div class="wrap"><div class="stats">
+<div class="card"><div class="k">Текущий блок</div><div class="v num sk" id="height">000 000</div><div class="sub">данные mempool.space</div></div>
+<div class="card"><div class="k">Награда за блок</div><div class="v">3,125 BTC</div><div class="sub">после халвинга — 1,5625</div></div>
+<div class="card"><div class="k">Расчётная дата</div><div class="v o" id="halvdate" style="font-size:clamp(18px,2.6vw,22px);padding-top:4px">весна 2028</div><div class="sub">пятого халвинга</div></div>
+<div class="card"><div class="k">Всего будет</div><div class="v">21 000 000</div><div class="sub">и ни одним больше</div></div>
+</div></div>
+<div class="wrap"><div class="sechead"><h2>Главное <span>за неделю</span></h2><a href="/novosti/">Все новости →</a></div>
+<div class="artlist"><a class="card artcard" href="/novosti/bitkoin-zakryl-nedelyu-v-pluse/"><div class="date">13 декабря</div><h3>Биткоин закрыл неделю в плюсе после серии падений</h3><p>BTC завершил неделю около $47 500 (+4% за неделю). Перед этим он падал девять недель подряд и потерял почти половину стоимости. Индекс страха и жадности — 7 из 100, «экстремальный страх».</p></a><a class="card artcard" href="/novosti/frs-podniala-stavku/"><div class="date">9 декабря</div><h3>ФРС подняла ставку до 4–4,25%</h3><p>Регулятор повысил ставку на 0,25 п.п. и дал понять, что в 2027 году возможны ещё два-три повышения. Высокие ставки обычно давят на рисковые активы, включая крипту.</p></a><a class="card artcard" href="/novosti/bitkoin-etf-prervali-shestnedel-otokov/"><div class="date">8–12 декабря</div><h3>Биткоин-ETF прервали шесть недель оттоков</h3><p>Американские спотовые фонды получили +$571 млн за неделю, но последние две сессии снова закончились оттоком. Основной приток дал FBTC от Fidelity.</p></a></div></div>
+<div class="wrap"><h2>Быстрые <span>ответы</span></h2>
+<div class="grid3">
+<a class="card tool" href="/halving/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span><h3>Когда халвинг?</h3><p>Пятый халвинг — на блоке <b>1 050 000</b>, ориентировочно <b>весной 2028</b>. Награда упадёт с 3,125 до 1,5625 BTC.</p><span class="go">Счётчик и календарь →</span></a>
+<a class="card tool" href="/istoriya-bitkoina/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2zM8 7h6M8 11h6"/></svg></span><h3>История биткоина</h3><p>Все четыре прошедших халвинга и главные события с 2008 года — от white paper до ETF.</p><span class="go">Читать хронологию →</span></a>
+<a class="card tool" href="/faq/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg></span><h3>Частые вопросы</h3><p>Что такое халвинг, растёт ли после него цена, что значит HODL и как хранить биткоин безопасно.</p><span class="go">Открыть FAQ →</span></a>
+</div></div>
+
 </main>
-<footer role="contentinfo"><div class="wrap">BTCHODL · Информация носит образовательный характер и не является инвестиционной рекомендацией.<br>Данные сети и цены — <a href="https://mempool.space/" target="_blank" rel="noopener">mempool.space</a></div></footer>
+<footer class="site" role="contentinfo"><div class="wrap"><div class="fgrid"><div><a class="logo" href="/"><i aria-hidden="true">₿</i><span>BTC<b>HODL</b></span></a><p class="mut" style="margin-top:12px;max-width:320px">Биткоин по-русски: живые данные сети и понятные объяснения без хайпа.</p></div><div><h4>Халвинг</h4><ul><li><a href="/halving/">Счётчик до халвинга</a></li><li><a href="/halving/">Все халвинги</a></li></ul></div><div><h4>Узнать</h4><ul><li><a href="/istoriya-bitkoina/">История</a></li><li><a href="/faq/">FAQ</a></li></ul></div><div><h4>Новости</h4><ul><li><a href="/novosti/">Все новости</a></li><li><a href="/sitemap.xml">Карта сайта</a></li></ul></div></div><div class="fnote">© 2026 BTC HODL · Материалы носят образовательный характер и не являются инвестиционной рекомендацией. Данные: <a href="https://mempool.space/" target="_blank" rel="noopener">mempool.space</a>, <a href="https://www.cbr.ru/" target="_blank" rel="noopener">ЦБ РФ</a>.</div></div></footer>
+<div class="sm" id="sm" role="dialog" aria-modal="true" aria-label="Поиск по сайту"><div class="smbox"><div class="smin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="smq" type="search" placeholder="Поиск: халвинг, сатоши, калькулятор…" autocomplete="off" aria-label="Поиск"><kbd>Esc</kbd></div><div class="smres" id="smr"></div></div></div>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -63,6 +91,7 @@
 <!-- /Yandex.Metrika counter -->
 <script src="/analytics-config.js"></script>
 <script defer src="/analytics.js"></script>
-<script defer src="/counter.js?v=2"></script>
+<script src="/app.js?v=1"></script>
+<script defer src="/counter-v3.js?v=1"></script>
 </body>
 </html>
