@@ -35,7 +35,7 @@ p,li,td,h1,h2,h3,dd{overflow-wrap:break-word}
 header.site{position:sticky;top:0;z-index:50;background:var(--hdr);-webkit-backdrop-filter:saturate(1.6) blur(16px);backdrop-filter:saturate(1.6) blur(16px);border-bottom:1px solid var(--line)}
 header.site .top{display:flex;align-items:center;gap:20px;height:64px}
 .logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--txt);white-space:nowrap;flex-shrink:0}
-.logo i{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-style:normal;font-size:18px;font-weight:800;box-shadow:0 4px 14px rgba(247,147,26,.35)}
+.logo i{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-style:normal;font-size:56%;font-weight:800;line-height:1;box-shadow:0 4px 14px rgba(247,147,26,.35)}
 .logo b{color:var(--acc);font-weight:800}
 .menu{display:flex;gap:4px;flex:1}
 .menu a{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:10px;color:var(--txt2);font-size:14.5px;font-weight:500;white-space:nowrap;transition:color .15s,background .15s}
@@ -74,7 +74,7 @@ main p{margin:12px 0}
 .badge .dot{width:7px;height:7px;border-radius:50%;background:currentColor;animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(14,203,129,.55)}70%{box-shadow:0 0 0 7px rgba(14,203,129,0)}100%{box-shadow:0 0 0 0 rgba(14,203,129,0)}}
 .hero-price{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);max-width:520px}
-.hero-price .coin{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-weight:800;font-size:22px;flex-shrink:0}
+.hero-price .coin{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-weight:800;font-size:50%;line-height:1;flex-shrink:0}
 .hero-price .pl{display:flex;flex-direction:column;min-width:0}
 .hero-price .pl small{color:var(--mut);font-size:12.5px;font-weight:500}
 .hero-price .big{font-size:clamp(26px,4vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
