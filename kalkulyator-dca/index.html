@@ -41,15 +41,16 @@
 <div class="wrap"><div class="pagetitle"><h1>Калькулятор <span>DCA</span></h1><p class="lead">Сколько бы вы накопили, если бы регулярно покупали биткоин на фиксированную сумму, вместо того чтобы угадывать точку входа.</p></div></div>
 <div class="wrap"><div class="card" style="padding:24px">
 <div class="grid3" style="margin-bottom:0">
-<label class="field"><span class="k">Сумма за раз</span><div class="inwrap"><input type="number" id="dcaAmount" value="100" min="1" step="1"><span class="suf">USD</span></div></label>
+<label class="field"><span class="k">Сумма за раз</span><div class="inwrap"><input type="number" id="dcaAmount" value="100" min="1" step="1"><span class="suf" id="dcaSuf">USD</span></div></label>
+<label class="field"><span class="k">Валюта</span><select id="dcaCur"><option value="USD" selected>USD</option><option value="RUB">RUB (₽)</option></select></label>
 <label class="field"><span class="k">Периодичность</span><select id="dcaFreq"><option value="7">раз в неделю</option><option value="30" selected>раз в месяц</option><option value="1">каждый день</option></select></label>
-<label class="field"><span class="k">Начать с</span><input type="date" id="dcaStart"></label>
 </div>
 <div class="grid3" style="margin-top:14px">
+<label class="field"><span class="k">Начать с</span><input type="date" id="dcaStart"></label>
 <label class="field"><span class="k">Закончить</span><input type="date" id="dcaEnd"></label>
 <div class="field"><span class="k">&nbsp;</span><button class="btn pri" id="dcaCalc" type="button" style="width:100%;justify-content:center">Посчитать</button></div>
 </div>
-<p class="mut" id="dcaStatus" style="margin-top:14px">Данные цены — mempool.space, дневные котировки с 2015 года.</p>
+<p class="mut" id="dcaStatus" style="margin-top:14px">Данные цены — mempool.space, дневные котировки.</p>
 </div></div>
 
 <div class="wrap" id="dcaResultsWrap" style="display:none">
@@ -88,6 +89,6 @@
 <script src="/analytics-config.js"></script>
 <script defer src="/analytics.js"></script>
 <script src="/app.js?v=5"></script>
-<script defer src="/dca.js?v=1"></script>
+<script defer src="/dca.js?v=2"></script>
 </body>
 </html>
