@@ -125,8 +125,8 @@ main p{margin:12px 0}
 
 /* ---------- countdown ---------- */
 .cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;text-align:center;margin:18px 0}
-.cd div{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 4px;min-width:0}
-.cd b{display:block;font-size:clamp(26px,5.4vw,40px);font-weight:700;letter-spacing:-.03em;color:var(--txt);line-height:1.15}
+.cd div{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 2px;min-width:0;overflow:hidden}
+.cd b{display:block;font-size:clamp(18px,5.2vw,40px);font-weight:700;letter-spacing:-.03em;color:var(--txt);line-height:1.15;white-space:nowrap}
 .cd small{color:var(--mut);font-size:12px;font-weight:500}
 .bar{height:8px;background:var(--chip);border-radius:8px;overflow:hidden;margin:14px 0 10px}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));border-radius:8px;transition:width .8s ease}
@@ -234,7 +234,7 @@ footer.site{margin-top:72px;border-top:1px solid var(--line);background:var(--bg
  .ic{width:38px;height:38px;border-radius:10px}.ic svg.i{width:19px;height:19px}
  .grid3{grid-template-columns:1fr}
  .halvcard{padding:18px;border-radius:18px}
- .cd{gap:6px}.cd div{padding:12px 2px;border-radius:12px}.cd small{font-size:11px}
+ .cd{gap:6px}.cd div{padding:12px 1px;border-radius:12px}.cd b{font-size:clamp(16px,6.5vw,30px)}.cd small{font-size:11px}
  .hero-price{padding:14px}
  .hero-price .rub{margin-left:0;text-align:left;flex-basis:100%;padding-left:58px;margin-top:-6px}
  .hero-cta .btn{flex:1}
