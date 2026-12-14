@@ -35,7 +35,7 @@ p,li,td,h1,h2,h3,dd{overflow-wrap:break-word}
 header.site{position:sticky;top:0;z-index:50;background:var(--hdr);-webkit-backdrop-filter:saturate(1.6) blur(16px);backdrop-filter:saturate(1.6) blur(16px);border-bottom:1px solid var(--line)}
 header.site .top{display:flex;align-items:center;gap:20px;height:64px}
 .logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--txt);white-space:nowrap;flex-shrink:0}
-.logo i{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-style:normal;font-size:56%;font-weight:800;line-height:1;box-shadow:0 4px 14px rgba(247,147,26,.35)}
+.logo i{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-style:normal;font-size:16px;font-weight:800;line-height:1;overflow:hidden;box-shadow:0 4px 14px rgba(247,147,26,.35)}
 .logo b{color:var(--acc);font-weight:800}
 .menu{display:flex;gap:4px;flex:1}
 .menu a{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:10px;color:var(--txt2);font-size:14.5px;font-weight:500;white-space:nowrap;transition:color .15s,background .15s}
@@ -74,7 +74,7 @@ main p{margin:12px 0}
 .badge .dot{width:7px;height:7px;border-radius:50%;background:currentColor;animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(14,203,129,.55)}70%{box-shadow:0 0 0 7px rgba(14,203,129,0)}100%{box-shadow:0 0 0 0 rgba(14,203,129,0)}}
 .hero-price{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);max-width:520px}
-.hero-price .coin{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-weight:800;font-size:50%;line-height:1;flex-shrink:0}
+.hero-price .coin{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-weight:800;font-size:20px;line-height:1;overflow:hidden;flex-shrink:0}
 .hero-price .pl{display:flex;flex-direction:column;min-width:0}
 .hero-price .pl small{color:var(--mut);font-size:12.5px;font-weight:500}
 .hero-price .big{font-size:clamp(26px,4vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
@@ -173,6 +173,9 @@ details p{margin:0;padding:0 20px 18px;color:var(--txt2)}
 .sectionnav a{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--txt2);font-size:14px;font-weight:500}
 .sectionnav a:hover{border-color:var(--line2);color:var(--txt);text-decoration:none!important}
 .sectionnav a svg.i{width:16px;height:16px;color:var(--acc)}
+.linklist{list-style:none;margin:0 0 32px;padding:0;display:flex;flex-direction:column;gap:8px}
+.linklist li a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--txt2);background:var(--card);font-size:15px;font-weight:500;transition:border-color .2s,color .2s}
+.linklist li a:hover{border-color:var(--line2);color:var(--txt);text-decoration:none!important}
 .nextprev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:40px 0 0}
 .nextprev a{display:block;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mut);background:var(--card);font-size:14px;transition:border-color .2s}
 .nextprev a:hover{border-color:var(--line2);text-decoration:none!important}
@@ -244,8 +247,12 @@ footer.site{margin-top:72px;border-top:1px solid var(--line);background:var(--bg
  table{font-size:14px}th,td{padding:11px 12px}
  summary{padding:16px 52px 16px 16px}details p{padding:0 16px 16px}
 }
-@media (max-width:380px){.stats{grid-template-columns:1fr}.stat{flex-direction:row}.logo{font-size:17px}.logo i{width:30px;height:30px}}
+@media (max-width:380px){.stats{grid-template-columns:1fr}.stat{flex-direction:row}.logo{font-size:17px}.logo i{width:30px;height:30px;font-size:15px}}
 @media (max-height:500px) and (orientation:landscape){header.site{position:static}}
 @media (hover:none){.tool:hover,.artcard:hover{transform:none;box-shadow:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header.site,footer.site,.sectionnav,.nextprev,.acts,.sm{display:none!important}body{background:#fff;color:#000}}
+
+/* icon text safety: glyph inside a fixed icon box never exceeds it, any orientation/zoom */
+.logo i,.hero-price .coin,.ic{overflow:hidden}
+.logo i,.hero-price .coin{line-height:1}
