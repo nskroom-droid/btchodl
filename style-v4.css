@@ -37,8 +37,8 @@ header.site .top{display:flex;align-items:center;gap:20px;height:64px}
 .logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--txt);white-space:nowrap;flex-shrink:0}
 .logo i{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#f7931a,#ffb547);color:#111;display:grid;place-items:center;font-style:normal;font-size:16px;font-weight:800;line-height:1;overflow:hidden;box-shadow:0 4px 14px rgba(247,147,26,.35)}
 .logo b{color:var(--acc);font-weight:800}
-.menu{display:flex;gap:4px;flex:1}
-.menu a{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:10px;color:var(--txt2);font-size:14.5px;font-weight:500;white-space:nowrap;transition:color .15s,background .15s}
+.menu{display:flex;gap:4px;flex:1;min-width:0;flex-wrap:wrap;justify-content:center;align-items:center}
+.menu a{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 14px;border-radius:10px;color:var(--txt2);font-size:14.5px;font-weight:500;white-space:nowrap;flex:0 0 auto;max-width:100%;box-sizing:border-box;text-align:center;line-height:1;transition:color .15s,background .15s}
 .menu a svg.i{width:18px;height:18px;opacity:.85}
 .menu a:hover{color:var(--txt);background:var(--chip)}
 .menu a[aria-current="page"]{color:var(--txt);background:var(--chip);font-weight:600}
@@ -217,7 +217,7 @@ footer.site{margin-top:72px;border-top:1px solid var(--line);background:var(--bg
 @media (max-width:860px){
  header.site .top{flex-wrap:wrap;height:auto;gap:0 10px;padding-top:10px}
  .logo{flex:1;height:44px}
- .menu{order:3;flex-basis:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -24px;padding:8px 20px 12px;gap:8px}
+ .menu{order:3;flex-basis:100%;flex-wrap:wrap;justify-content:center;overflow:visible;margin:0;padding:8px 0 12px;gap:8px}
  .menu::-webkit-scrollbar{display:none}
  .menu a{height:36px;padding:0 14px;border:1px solid var(--line);background:var(--card);border-radius:999px;font-size:14px}
  .menu a svg.i{display:inline-block;width:16px;height:16px}
@@ -228,7 +228,8 @@ footer.site{margin-top:72px;border-top:1px solid var(--line);background:var(--bg
 @media (max-width:600px){
  body{font-size:15.5px}
  .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
- .menu{margin:0 -16px;padding:8px 12px 12px}
+ .menu{margin:0;padding:8px 0 12px;gap:6px}
+ .menu a{padding:0 12px;font-size:13.5px}
  h2{margin:40px 0 14px}
  .sechead{margin:40px 0 14px}
  .card{padding:16px;border-radius:14px}
