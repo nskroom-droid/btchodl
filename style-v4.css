@@ -257,10 +257,10 @@ footer.site{margin-top:72px;border-top:1px solid var(--line);background:var(--bg
 /* ---------- lists: markers inside the card, aligned to the text column ---------- */
 main ul{list-style:none;margin:14px 0;padding:0}
 main ul>li{position:relative;padding-left:1.5em;margin:10px 0;line-height:1.6;min-width:0;overflow-wrap:anywhere}
-main ul>li::before{content:"";position:absolute;left:.15em;top:.68em;width:.42em;height:.42em;border-radius:50%;background:var(--acc)}
+main ul>li::before{content:"";position:absolute;left:.55em;top:.68em;width:.42em;height:.42em;border-radius:50%;background:var(--acc)}
 main ul ul{margin:8px 0 0;padding-left:.1em}
 main ul ul>li{padding-left:1.4em}
-main ul ul>li::before{left:.15em;background:var(--mut);width:.36em;height:.36em}
+main ul ul>li::before{left:.5em;background:var(--mut);width:.36em;height:.36em}
 main ol{margin:14px 0;padding-left:1.7em}
 main ol>li{margin:10px 0;padding-left:.35em;line-height:1.6;min-width:0;overflow-wrap:anywhere}
 main ol>li::marker{color:var(--acc);font-weight:600}
@@ -294,3 +294,13 @@ pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--chip);border-radius:4px;padding:1px 6px;font-size:.92em}
 pre code{background:none;padding:0}
 label{display:block}
+
+/* card lists: bullets sit inside the card padding, aligned with the card text */
+.card ul,.card ol,.halvcard ul,.halvcard ol{padding-left:.4em}
+.card ul>li,.halvcard ul>li{padding-left:1.55em}
+.card ul>li::before,.halvcard ul>li::before{left:.6em}
+.card ol>li,.halvcard ol>li{padding-left:.35em}
+@media (max-width:600px){
+ .card ul>li,.halvcard ul>li{padding-left:1.5em}
+ .card ul>li::before,.halvcard ul>li::before{left:.55em}
+}
