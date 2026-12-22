@@ -300,3 +300,18 @@ pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--chip);border-radius:4px;padding:1px 6px;font-size:.92em}
 pre code{background:none;padding:0}
 label{display:block}
+
+/* card rhythm: consistent vertical spacing between stacked blocks */
+.card>:first-child{margin-top:0}
+.card>:last-child{margin-bottom:0}
+.card>h2+p,.card>h2+ul,.card>h2+ol,.card>h2+.mut{margin-top:0}
+.card>p+p,.card>ul+p,.card>ol+p,.card>p+ul,.card>p+ol,.card>ul+ul,.card>ol+ol{margin-top:14px}
+.card>ul,.card>ol{margin:12px 0}
+.card>ul>li,.card>ol>li{margin:8px 0}
+.card>ul>li:first-child,.card>ol>li:first-child{margin-top:0}
+.card>ul>li:last-child,.card>ol>li:last-child{margin-bottom:0}
+.card>.mut{margin-top:12px}
+@media (max-width:600px){
+ .card>p+p,.card>ul+p,.card>ol+p,.card>p+ul,.card>p+ol{margin-top:12px}
+ .card>ul,.card>ol{margin:10px 0}
+}
