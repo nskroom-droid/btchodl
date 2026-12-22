@@ -338,6 +338,9 @@ header.site .logo{flex:0 0 auto}
 .msub .mt b{font-size:14.5px;font-weight:600;color:inherit;line-height:1.25}
 .msub .mt em{font-style:normal;font-size:12.5px;color:var(--mut);line-height:1.3}
 
+/* кнопка закрытия в панели */
+.navclose{display:none}
+
 /* кнопка-бургер */
 .burger{display:none;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--txt);cursor:pointer;flex:0 0 auto}
 .burger svg.i{width:20px;height:20px}
@@ -349,31 +352,36 @@ body.nav-open .burger .bars{display:none}
 /* планшет и уже: бургер + выезжающая панель */
 @media (max-width:1000px){
   /* шапка выше маски, но НЕ выше панели: панель начинается под шапкой */
-  header.site{z-index:130}
+  header.site{z-index:160}
   header.site .top{height:60px;gap:10px}
   .burger{display:inline-flex;order:2;margin-left:auto;position:relative;z-index:150}
   header.site .acts{order:3;margin-left:0;position:relative;z-index:150}
   /* панель: fixed, но с отступом сверху = высота шапки, чтобы логотип и бургер оставались видны */
-  .menu{position:fixed;top:0;right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:100vh;height:100dvh;margin:0;padding:calc(60px + env(safe-area-inset-top)) 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(102%);transition:transform .26s cubic-bezier(.4,0,.2,1);z-index:135}
+  .menu{position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:auto;margin:0;padding:14px 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(102%);transition:transform .26s cubic-bezier(.4,0,.2,1);z-index:140}
   body.nav-open .menu{transform:translateX(0)}
   .menu>*{width:100%;flex:0 0 auto}
   body.nav-open{overflow:hidden}
   .navmask{display:block;position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:120}
   body.nav-open .navmask{opacity:1;visibility:visible}
   .mgroup{display:block;position:static}
-  .mbtn,.mlink{width:100%;height:46px;justify-content:flex-start;padding:0 14px;border-radius:12px;font-size:15.5px;gap:12px}
+  .mbtn,.mlink{width:100%;height:48px;justify-content:flex-start;padding:0 14px;border-radius:12px;font-size:15.5px;gap:12px}
+  .menu>.mgroup+.mgroup,.menu>.mgroup+.mlink,.menu>.mlink+.mgroup{margin-top:4px}
   .mbtn svg.i,.mlink svg.i{width:20px;height:20px}
   .mbtn svg.chev{margin-left:auto;width:16px;height:16px}
   .mgroup.on>.mbtn,.mlink[aria-current="page"]{background:var(--accbg);color:var(--acc)}
-  .msub{position:static;min-width:0;width:auto;margin:2px 0 6px;padding:4px 0 4px 12px;border:0;border-left:2px solid var(--line);border-radius:0;background:transparent;box-shadow:none;opacity:1;visibility:visible;pointer-events:auto;transform:none;display:none}
+  .msub{position:static;min-width:0;width:auto;margin:6px 0 8px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:none;opacity:1;visibility:visible;pointer-events:auto;transform:none;display:none}
+  .msub a{display:flex;align-items:center;gap:12px;padding:10px 10px;border-radius:9px;min-height:44px}
+  .msub a+a{margin-top:2px}
+  .msub a:hover,.msub a:active{background:var(--chip)}
+  .msub a svg.i{width:20px;height:20px;flex:0 0 auto}
+  .msub .mt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
+  .msub .mt b{font-size:15px;line-height:1.25}
+  .msub .mt em{font-size:12.5px;line-height:1.3;white-space:normal}
   .mgroup.open>.msub{display:block;transform:none}
-  .msub a{padding:9px 10px;border-radius:10px}
-  .msub .mt b{font-size:15px}
-  .msub .mt em{font-size:12.5px}
 }
 @media (max-width:420px){
   header.site .top{height:56px}
-  .menu{width:min(320px,92vw);padding-top:calc(56px + env(safe-area-inset-top))}
+  .menu{top:calc(56px + env(safe-area-inset-top));width:min(320px,92vw)}
   .mbtn,.mlink{height:44px;font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){

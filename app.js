@@ -129,6 +129,8 @@ ready(function(){
     e.preventDefault();e.stopPropagation();
     setNav(!d.body.classList.contains('nav-open'));
   });
+  var closeBtn=d.getElementById('navClose');
+  if(closeBtn)closeBtn.addEventListener('click',function(e){e.preventDefault();setNav(false);});
   if(mask)mask.addEventListener('click',function(){setNav(false);});
   d.addEventListener('click',function(e){
     if(!e.target.closest('.mgroup'))closeAll(null);
