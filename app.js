@@ -76,5 +76,37 @@ ready(function(){
   d.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=d.getElementById(b.getAttribute('data-copy'));if(t)BH.copy(t.value||t.textContent);});});
   /* подсветка «сейчас» на главной и в шапке — цена в шапке не нужна */
 });
+
+/* ---------- группы в шапке: выпадающие подменю ---------- */
+(function navGroups(){
+  var groups=[].slice.call(d.querySelectorAll('.mgroup'));
+  if(!groups.length)return;
+  function closeAll(except){
+    groups.forEach(function(g){
+      if(g===except)return;
+      g.classList.remove('open');
+      var b=g.querySelector('.mbtn');if(b)b.setAttribute('aria-expanded','false');
+    });
+  }
+  groups.forEach(function(g){
+    var b=g.querySelector('.mbtn');
+    if(!b)return;
+    b.addEventListener('click',function(e){
+      e.preventDefault();e.stopPropagation();
+      var willOpen=!g.classList.contains('open');
+      closeAll(g);
+      g.classList.toggle('open',willOpen);
+      b.setAttribute('aria-expanded',willOpen?'true':'false');
+    });
+    g.addEventListener('mouseenter',function(){
+      if(window.matchMedia&&matchMedia('(hover:hover)').matches){closeAll(g);g.classList.add('open');b.setAttribute('aria-expanded','true');}
+    });
+    g.addEventListener('mouseleave',function(){
+      if(window.matchMedia&&matchMedia('(hover:hover)').matches){g.classList.remove('open');b.setAttribute('aria-expanded','false');}
+    });
+  });
+  d.addEventListener('click',function(e){if(!e.target.closest('.mgroup'))closeAll(null);});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});
+})();
 /* PWA подключится вместе с офлайн-страницей */
 })();
