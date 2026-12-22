@@ -19,7 +19,7 @@ var html=''+
  '<div style="display:flex;gap:8px;text-align:center" id="bh-w-cd">'+
    ['d','h','m','s'].map(function(k,i){var lbl=['дней','часов','минут','секунд'][i];
      return '<div style="flex:1;background:'+(dark?'#1e2229':'#f5f6f8')+';border-radius:8px;padding:8px 2px">'+
-       '<div style="font-size:18px;font-weight:800;font-variant-numeric:tabular-nums" data-k="'+k+'">—</div>'+
+       '<div style="font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;color:'+txt+'" data-k="'+k+'">—</div>'+
        '<div style="font-size:10px;color:'+mut+';margin-top:2px">'+lbl+'</div></div>';}).join('')+
  '</div>'+
  '<a href="https://btchodl.ru/halving/" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:12px;font-size:12px;color:'+acc+';text-decoration:none">Подробно на btchodl.ru →</a>'+
