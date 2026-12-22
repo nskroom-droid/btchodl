@@ -18,13 +18,32 @@ var html=''+
  'До халвинга биткоина</div>'+
  '<div style="display:flex;gap:8px;text-align:center" id="bh-w-cd">'+
    ['d','h','m','s'].map(function(k,i){var lbl=['дней','часов','минут','секунд'][i];
-     return '<div style="flex:1;background:'+(dark?'#1e2229':'#f5f6f8')+';border-radius:8px;padding:8px 2px">'+
+     return '<div style="flex:1;background:'+(dark?'#1e2229':'#f5f6f8')+';color:'+txt+';border-radius:8px;padding:8px 2px">'+
        '<div style="font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;color:'+txt+'" data-k="'+k+'">—</div>'+
        '<div style="font-size:10px;color:'+mut+';margin-top:2px">'+lbl+'</div></div>';}).join('')+
  '</div>'+
  '<a href="https://btchodl.ru/halving/" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:12px;font-size:12px;color:'+acc+';text-decoration:none">Подробно на btchodl.ru →</a>'+
  '</div>';
-root.innerHTML=html;
+function render(){root.innerHTML=html;}
+render();
+/* синхронизация с темой сайта-хоста: data-theme на html/body или событие themechange */
+function hostTheme(){
+  var el=document.documentElement, b=document.body;
+  var t=(el&&el.getAttribute('data-theme'))||(b&&b.getAttribute('data-theme'));
+  if(t==='light'||t==='dark')return t;
+  return (window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';
+}
+function syncTheme(){
+  var t=hostTheme(), d2=t!=='light';
+  if(d2===dark)return;
+  dark=d2;bg=dark?'#16191e':'#ffffff';line=dark?'#262b33':'#e8eaee';txt=dark?'#eaecef':'#14171c';mut=dark?'#848e9c':'#707a8a';
+  style='font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:'+bg+';border:1px solid '+line+';border-radius:14px;padding:18px;max-width:340px;color:'+txt+';box-sizing:border-box';
+  html=''+'<div style="'+style+'">'+'<div style="display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin-bottom:10px">'+'<span style="width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#f7931a,#ffb547);display:inline-flex;align-items:center;justify-content:center;color:#111;font-size:12px">₿</span>'+'До халвинга биткоина</div>'+'<div style="display:flex;gap:8px;text-align:center" id="bh-w-cd">'+['d','h','m','s'].map(function(k,i){var lbl=['дней','часов','минут','секунд'][i];return '<div style="flex:1;background:'+(dark?'#1e2229':'#f5f6f8')+';color:'+txt+';border-radius:8px;padding:8px 2px">'+'<div style="font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;color:'+txt+'" data-k="'+k+'">—</div>'+'<div style="font-size:10px;color:'+mut+';margin-top:2px">'+lbl+'</div></div>';}).join('')+'</div>'+'<a href="https://btchodl.ru/halving/" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:12px;font-size:12px;color:'+acc+';text-decoration:none">Подробно на btchodl.ru →</a>'+'</div>';
+  render(); if(target)tick();
+}
+if(window.addEventListener){window.addEventListener('themechange',syncTheme);}
+if(window.matchMedia){try{matchMedia('(prefers-color-scheme: light)').addEventListener('change',syncTheme);}catch(e){}}
+if(window.MutationObserver&&document.documentElement){try{new MutationObserver(syncTheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});}catch(e){}}
 function set(k,v){var e=root.querySelector('[data-k="'+k+'"]');if(e)e.textContent=v;}
 function pad(n){return String(n).padStart(2,'0');}
 var target=null;
