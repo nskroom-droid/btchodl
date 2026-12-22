@@ -107,7 +107,9 @@ main p{margin:12px 0}
 /* ---------- cards ---------- */
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;min-width:0;overflow:hidden}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:28px 0 0}
-.stat{display:flex;gap:14px;align-items:flex-start}
+.stat{display:flex;gap:14px;align-items:flex-start;min-width:0;overflow:hidden}
+.stat>div{min-width:0;max-width:100%}
+.stat .v{max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex-shrink:0;background:var(--accbg);color:var(--acc)}
 .ic svg.i{width:22px;height:22px}
 .ic.b{background:var(--bluebg);color:var(--blue)}.ic.g{background:var(--grnbg);color:var(--grn)}.ic.r{background:var(--redbg);color:var(--red)}
@@ -115,7 +117,7 @@ main p{margin:12px 0}
 .v{font-size:clamp(20px,2.6vw,24px);font-weight:700;letter-spacing:-.02em;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
 .v.o{color:var(--acc)}
 .sub{color:var(--mut);font-size:13px;margin-top:2px}
-.sk{display:inline-block;min-width:5ch;max-width:100%;width:100%;box-sizing:border-box;border-radius:8px;background:linear-gradient(90deg,var(--chip),var(--line2),var(--chip));background-size:200% 100%;animation:sk 1.2s infinite;color:transparent!important}
+.sk{display:inline-block;min-width:5ch;max-width:100%;overflow:hidden;width:100%;box-sizing:border-box;border-radius:8px;background:linear-gradient(90deg,var(--chip),var(--line2),var(--chip));background-size:200% 100%;animation:sk 1.2s infinite;color:transparent!important}
 @keyframes sk{to{background-position:-200% 0}}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .tool{display:flex;flex-direction:column;gap:10px;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
