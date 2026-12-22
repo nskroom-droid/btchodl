@@ -357,11 +357,11 @@ body.nav-open .burger .bars{display:none!important}
   .burger{display:inline-flex;order:2;margin-left:auto;position:relative;z-index:150}
   header.site .acts{order:3;margin-left:0;position:relative;z-index:150}
   /* панель: fixed, выезжает справа, скрыта за экраном */
-  .menu{position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:auto;margin:0;padding:12px 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(100%);transition:transform .26s cubic-bezier(.4,0,.2,1);z-index:140}
+  .menu{position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:auto;margin:0;padding:12px 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(100%);transition:transform .26s cubic-bezier(.4,0,.2,1);z-index:200}
   body.nav-open .menu{transform:translateX(0)}
   .menu>*{width:100%;flex:0 0 auto}
   body.nav-open{overflow:hidden}
-  .navmask{display:block;position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:120}
+  .navmask{display:block;position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:190}
   .navmask[hidden]{display:block}
   body.nav-open .navmask{opacity:1;visibility:visible}
   .navclose{display:flex;align-items:center;justify-content:space-between;width:100%;height:44px;margin:0 0 8px;padding:0 12px;border:0;border-radius:10px;background:var(--chip);color:var(--txt);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
