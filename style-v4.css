@@ -364,22 +364,30 @@ body.nav-open .burger .bars{display:none!important}
   .navmask{display:block;position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:190}
   .navmask[hidden]{display:block}
   body.nav-open .navmask{opacity:1;visibility:visible}
-  .navclose{display:flex;align-items:center;justify-content:space-between;width:100%;height:44px;margin:0 0 8px;padding:0 12px;border:0;border-radius:10px;background:var(--chip);color:var(--txt);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
-  .navclose svg.i{width:18px;height:18px}
+  /* заголовок панели — плоский, без вида кнопки */
+  .navclose{display:flex;align-items:center;justify-content:flex-start;width:100%;height:auto;margin:0 0 10px;padding:4px 8px 14px;border:0;border-bottom:1px solid rgba(255,255,255,.06);border-radius:0;background:transparent;color:rgba(255,255,255,.45);font:inherit;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;cursor:default}
+  .navclose svg.i{display:none}
   .mgroup{display:block;position:static}
-  .mbtn,.mlink{width:100%;height:48px;justify-content:flex-start;padding:0 14px;border-radius:12px;font-size:15.5px;gap:12px}
-  .mbtn svg.i,.mlink svg.i{width:20px;height:20px}
-  .mbtn svg.chev{margin-left:auto;width:16px;height:16px}
-  .mgroup.on>.mbtn,.mlink[aria-current="page"]{background:var(--accbg);color:var(--acc)}
-  .msub{position:static;min-width:0;width:auto;margin:6px 0 8px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:none;opacity:1;visibility:visible;pointer-events:auto;transform:none;display:none}
-  .msub a{display:flex;align-items:center;gap:12px;padding:10px 10px;border-radius:9px;min-height:44px}
-  .msub a+a{margin-top:2px}
-  .msub a:hover,.msub a:active{background:var(--chip)}
-  .msub a svg.i{width:20px;height:20px;flex:0 0 auto}
-  .msub .mt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
-  .msub .mt b{font-size:15px;line-height:1.25}
-  .msub .mt em{font-size:12.5px;line-height:1.3;white-space:normal}
-  .mgroup.open>.msub{display:block;transform:none}
+  /* основные разделы — плоские строки, текст слева */
+  .mbtn,.mlink{width:100%;height:auto;min-height:48px;justify-content:flex-start;text-align:left;padding:12px;border-radius:12px;font-size:15px;font-weight:500;gap:12px;background:transparent;border:0;color:var(--txt)}
+  .mbtn svg.i,.mlink svg.i{width:20px;height:20px;flex:0 0 auto;color:var(--acc);opacity:1}
+  .mbtn svg.chev{margin-left:auto;width:15px;height:15px;opacity:.4;color:var(--mut)}
+  .mbtn:active,.mlink:active,.mgroup.open>.mbtn{background:rgba(255,255,255,.05)}
+  .mgroup.on>.mbtn,.mlink[aria-current="page"]{background:rgba(255,255,255,.05);color:var(--txt);font-weight:600}
+  /* подсписок — лёгкая поверхность без тяжёлой рамки */
+  .msub{position:static;min-width:0;width:auto;margin:6px 0 12px;padding:6px;border:1px solid rgba(255,255,255,.05);border-radius:14px;background:rgba(255,255,255,.03);box-shadow:none;opacity:1;visibility:visible;pointer-events:auto;transform:none;display:none;flex-direction:column;gap:2px}
+  .msub a{display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;min-height:44px;text-align:left;text-decoration:none}
+  .msub a+a{margin-top:0}
+  .msub a:hover,.msub a:active{background:rgba(255,255,255,.06)}
+  /* мягкая подложка под иконку */
+  .msub .mi{width:36px;height:36px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;border-radius:10px;background:rgba(247,147,26,.12);color:var(--acc)}
+  .msub .mi svg.i{width:19px;height:19px;opacity:1;color:inherit}
+  .msub .mt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto;text-align:left;align-items:flex-start}
+  .msub .mt b{font-size:14px;font-weight:600;line-height:1.25;color:var(--txt)}
+  .msub .mt em{font-style:normal;font-size:12px;line-height:1.3;color:var(--mut);white-space:normal;margin-top:2px}
+  .msub svg.arw{width:15px;height:15px;flex:0 0 auto;opacity:.3;color:var(--mut)}
+  .mgroup.open>.msub{display:flex;transform:none}
+
 }
 @media (max-width:420px){
   header.site .top{height:56px}
