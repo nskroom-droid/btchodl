@@ -15,7 +15,7 @@
  --hdr:rgba(255,255,255,.85);--shadow:0 12px 32px rgba(20,25,35,.08);--ring:rgba(232,133,12,.3);--menu-muted:rgba(17,24,39,.55);--menu-border:rgba(17,24,39,.1);--menu-hover:rgba(17,24,39,.05);--menu-sub:rgba(17,24,39,.03);--menu-subline:rgba(17,24,39,.07);color-scheme:light}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
-html,body{overflow-x:clip}
+html,html,body{overflow-x:clip}
 body{font-family:var(--font);font-feature-settings:"cv11","ss03","calt";background:var(--bg);color:var(--txt);line-height:1.6;font-size:16px;font-weight:400;min-height:100vh;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
 body.ready{transition:background-color .2s,color .2s}
 button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit}
@@ -107,7 +107,9 @@ main p{margin:12px 0}
 /* ---------- cards ---------- */
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;min-width:0;overflow:hidden}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:28px 0 0}
-.stat{display:flex;gap:14px;align-items:flex-start}
+.stat{display:flex;gap:14px;align-items:flex-start;min-width:0;overflow:hidden}
+.stat>div{min-width:0;max-width:100%}
+.stat .v{max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex-shrink:0;background:var(--accbg);color:var(--acc)}
 .ic svg.i{width:22px;height:22px}
 .ic.b{background:var(--bluebg);color:var(--blue)}.ic.g{background:var(--grnbg);color:var(--grn)}.ic.r{background:var(--redbg);color:var(--red)}
@@ -115,7 +117,7 @@ main p{margin:12px 0}
 .v{font-size:clamp(20px,2.6vw,24px);font-weight:700;letter-spacing:-.02em;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
 .v.o{color:var(--acc)}
 .sub{color:var(--mut);font-size:13px;margin-top:2px}
-.sk{display:inline-block;min-width:5ch;max-width:100%;border-radius:8px;background:linear-gradient(90deg,var(--chip),var(--line2),var(--chip));background-size:200% 100%;animation:sk 1.2s infinite;color:transparent!important}
+.sk{display:inline-block;min-width:5ch;max-width:100%;overflow:hidden;border-radius:8px;background:linear-gradient(90deg,var(--chip),var(--line2),var(--chip));background-size:200% 100%;animation:sk 1.2s infinite;color:transparent!important}
 @keyframes sk{to{background-position:-200% 0}}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .tool{display:flex;flex-direction:column;gap:10px;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
@@ -360,7 +362,7 @@ body.nav-open .burger .bars{display:none!important}
   .burger{display:inline-flex;order:2;margin-left:auto;position:relative;z-index:150}
   header.site .acts{order:3;margin-left:0;position:relative;z-index:150}
   /* панель: fixed, выезжает справа, скрыта за экраном */
-  .menu{position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:auto;margin:0;padding:12px 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:none;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(100%);visibility:hidden;pointer-events:none;transition:transform .26s cubic-bezier(.4,0,.2,1),box-shadow .26s ease,visibility .26s;z-index:200}
+  .menu{position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:auto;margin:0;padding:12px 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:none;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(100%);visibility:hidden;pointer-events:none;box-shadow:none;transition:transform .26s cubic-bezier(.4,0,.2,1),box-shadow .26s ease,visibility .26s;z-index:200}
   body.nav-open .menu{transform:translateX(0);box-shadow:-18px 0 40px rgba(0,0,0,.45);visibility:visible;pointer-events:auto}
   .menu>*{width:100%;flex:0 0 auto}
   body.nav-open{overflow:hidden}
