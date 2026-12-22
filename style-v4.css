@@ -355,13 +355,15 @@ body.nav-open .burger .bars{display:none}
 
 /* планшет и уже: бургер + выезжающая панель */
 @media (max-width:1000px){
+  header.site{z-index:130}
+  header.site{z-index:130}
   header.site .top{height:60px;gap:10px}
   .burger{display:inline-flex;order:2;margin-left:auto}
   header.site .acts{order:3;margin-left:0}
-  .menu{position:fixed;top:0;right:0;bottom:0;width:min(340px,86vw);max-width:100%;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;padding:calc(60px + env(safe-area-inset-top)) 14px calc(20px + env(safe-area-inset-bottom));background:var(--bg2);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(102%);transition:transform .26s cubic-bezier(.4,0,.2,1);z-index:120}
-  body.nav-open .menu{transform:translateX(0)}
+  .menu{position:fixed!important;top:0;right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:100vh;height:100dvh;margin:0;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;padding:calc(60px + env(safe-area-inset-top)) 14px calc(20px + env(safe-area-inset-bottom));background:var(--bg2);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(102%);transition:transform .26s cubic-bezier(.4,0,.2,1);z-index:120;visibility:visible;opacity:1}
+  body.nav-open .menu{transform:translateX(0);visibility:visible;opacity:1}
   body.nav-open{overflow:hidden}
-  .navmask{display:block;position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:110}
+  .navmask{display:block;position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:115}
   body.nav-open .navmask{opacity:1;visibility:visible}
   .menu>*{width:100%}
   .mgroup{display:block;position:static}
