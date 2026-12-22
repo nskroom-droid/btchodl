@@ -221,11 +221,6 @@ footer.site{margin-top:72px;border-top:1px solid var(--line);background:var(--bg
 @media (max-width:860px){
  header.site .top{flex-wrap:wrap;height:auto;gap:0 10px;padding-top:10px;padding-bottom:0}
  .logo{flex:1 1 auto;height:44px;min-width:0}
- .menu{order:3;flex:1 1 100%;flex-basis:100%;width:100%;max-width:100%;flex-wrap:wrap;justify-content:center;align-items:center;overflow:visible;margin:0;padding:8px 0 12px;gap:8px}
- .menu::-webkit-scrollbar{display:none}
- .menu a{height:36px;padding:0 14px;border:1px solid var(--line);background:var(--card);border-radius:999px;font-size:14px;flex:0 1 auto;max-width:100%}
- .menu a svg.i{display:inline-block;width:16px;height:16px}
- .menu a[aria-current="page"]{background:var(--accbg);border-color:transparent;color:var(--acc)}
  .hero{grid-template-columns:1fr;gap:28px;padding-top:28px}
  .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -234,8 +229,6 @@ footer.site{margin-top:72px;border-top:1px solid var(--line);background:var(--bg
  .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
  .wrap+.wrap{margin-top:20px}
  .card>h2{font-size:20px;margin-bottom:12px}
- .menu{margin:0;padding:8px 0 12px;gap:6px;justify-content:center}
- .menu a{padding:0 11px;font-size:13px;height:34px}
  h2{margin:40px 0 14px}
  .sechead{margin:40px 0 14px}
  .card{padding:16px;border-radius:14px}
@@ -355,16 +348,18 @@ body.nav-open .burger .bars{display:none}
 
 /* планшет и уже: бургер + выезжающая панель */
 @media (max-width:1000px){
+  /* шапка выше маски, но НЕ выше панели: панель начинается под шапкой */
   header.site{z-index:130}
   header.site .top{height:60px;gap:10px}
-  .burger{display:inline-flex;order:2;margin-left:auto;position:relative;z-index:140}
-  header.site .acts{order:3;margin-left:0;position:relative;z-index:140}
-  .menu{position:fixed!important;top:0;right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:100vh;height:100dvh;margin:0;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;padding:calc(60px + env(safe-area-inset-top)) 14px calc(20px + env(safe-area-inset-bottom));background:var(--bg2);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(102%);transition:transform .26s cubic-bezier(.4,0,.2,1);z-index:135;visibility:visible;opacity:1}
-  body.nav-open .menu{transform:translateX(0);visibility:visible;opacity:1}
+  .burger{display:inline-flex;order:2;margin-left:auto;position:relative;z-index:150}
+  header.site .acts{order:3;margin-left:0;position:relative;z-index:150}
+  /* панель: fixed, но с отступом сверху = высота шапки, чтобы логотип и бургер оставались видны */
+  .menu{position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:auto;margin:0;padding:12px 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(102%);transition:transform .26s cubic-bezier(.4,0,.2,1);z-index:140}
+  body.nav-open .menu{transform:translateX(0)}
+  .menu>*{width:100%;flex:0 0 auto}
   body.nav-open{overflow:hidden}
-  .navmask{display:block;position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:125}
+  .navmask{display:block;position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:120}
   body.nav-open .navmask{opacity:1;visibility:visible}
-  .menu>*{width:100%}
   .mgroup{display:block;position:static}
   .mbtn,.mlink{width:100%;height:46px;justify-content:flex-start;padding:0 14px;border-radius:12px;font-size:15.5px;gap:12px}
   .mbtn svg.i,.mlink svg.i{width:20px;height:20px}
@@ -378,7 +373,7 @@ body.nav-open .burger .bars{display:none}
 }
 @media (max-width:420px){
   header.site .top{height:56px}
-  .menu{width:min(320px,92vw);padding-top:calc(56px + env(safe-area-inset-top))}
+  .menu{top:calc(56px + env(safe-area-inset-top));width:min(320px,92vw);padding-top:10px}
   .mbtn,.mlink{height:44px;font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){
