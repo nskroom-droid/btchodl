@@ -10,6 +10,7 @@ function load(){
   if(!$('d')&&!$('height')&&!$('price'))return;
   BH.rates().then(function(r){
     if(r&&r.USD){set('price','$'+BH.fmt(r.USD));if(r.RUB)set('pricerub',BH.fmt(r.RUB)+' ₽');}
+    else{var p=$('price'),q=$('pricerub');if(p&&p.classList.contains('sk')){p.textContent='курс недоступен';p.classList.remove('sk');}if(q&&q.classList.contains('sk')){q.textContent='—';q.classList.remove('sk');}}
   });
   Promise.allSettled([BH.get('https://mempool.space/api/blocks/tip/height',false),BH.get('https://mempool.space/api/v1/difficulty-adjustment')]).then(function(r){
     if(r[0].status!=='fulfilled'){set('height','—');fallback();return;}
