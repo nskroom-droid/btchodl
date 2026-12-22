@@ -95,7 +95,7 @@ ready(function(){
   function setNav(open){
     d.body.classList.toggle('nav-open',open);
     if(btn)btn.setAttribute('aria-expanded',open?'true':'false');
-    if(mask){mask.hidden=!open;}
+    if(mask){mask.hidden=false;}
     if(!open)closeAll(null);
   }
   function alignSub(g){
