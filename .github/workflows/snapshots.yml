@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "btchodl-bot"
           git config user.email "bot@btchodl.ru"
-          git add index.html set.html metriki.html derivativy.html sezon-altkoinov.html sitemap.xml
+          git add index.html set/index.html metriki/index.html derivativy/index.html sezon-altkoinov/index.html sitemap.xml
           if git diff --cached --quiet; then
             echo "no changes"
           else

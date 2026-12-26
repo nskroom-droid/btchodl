@@ -79,7 +79,7 @@ def main():
     open('index.html', 'w', encoding='utf-8').write(idx)
 
     # --- /set/ ---
-    st = open('set.html', encoding='utf-8').read()
+    st = open('set/index.html', encoding='utf-8').read()
     f = data.get('fees') or {}
     if f:
         st, _ = setid(st, 'feeFast', str(f.get('fastestFee', '—')) + ' сат/вБ')
@@ -104,10 +104,10 @@ def main():
     if fg:
         st, _ = setid(st, 'fng', str(fg.get('value', '—')))
         st, _ = setid(st, 'fngLabel', FNG_RU.get(fg.get('value_classification'), fg.get('value_classification', '')))
-    open('set.html', 'w', encoding='utf-8').write(st)
+    open('set/index.html', 'w', encoding='utf-8').write(st)
 
     # --- /metriki/ ---
-    mt = open('metriki.html', encoding='utf-8').read()
+    mt = open('metriki/index.html', encoding='utf-8').read()
     if fg:
         mt, _ = setid(mt, 'fng', str(fg.get('value', '—')))
         mt, _ = setid(mt, 'fngLabel', FNG_RU.get(fg.get('value_classification'), '') + ' · alternative.me')
@@ -118,10 +118,10 @@ def main():
         mt, _ = setid(mt, 'btcdom', f"{gd['market_cap_percentage']['btc']:.1f}".replace('.', ',') + '%')
         mt, _ = setid(mt, 'ethdom', 'ETH ' + f"{gd['market_cap_percentage']['eth']:.1f}".replace('.', ',') + '%')
         mt, _ = setid(mt, 'vol24', money(gd['total_volume']['usd']))
-    open('metriki.html', 'w', encoding='utf-8').write(mt)
+    open('metriki/index.html', 'w', encoding='utf-8').write(mt)
 
     # --- /derivativy/ ---
-    dv = open('derivativy.html', encoding='utf-8').read()
+    dv = open('derivativy/index.html', encoding='utf-8').read()
     tk = (data.get('okx_tickers') or {}).get('data') or []
     if tk:
         vol = sum(float(x.get('volCcy24h') or 0) * float(x.get('last') or 0)
@@ -135,10 +135,10 @@ def main():
     oi = (data.get('okx_oi') or {}).get('data') or []
     if oi:
         dv, _ = setid(dv, 'dOiBtc', money(float(oi[0]['oiUsd'])))
-    open('derivativy.html', 'w', encoding='utf-8').write(dv)
+    open('derivativy/index.html', 'w', encoding='utf-8').write(dv)
 
     # --- /sezon-altkoinov/ ---
-    sz = open('sezon-altkoinov.html', encoding='utf-8').read()
+    sz = open('sezon-altkoinov/index.html', encoding='utf-8').read()
     mk = data.get('markets') or []
     if mk:
         btc = next((x for x in mk if x.get('id') == 'bitcoin'), None)
@@ -150,7 +150,7 @@ def main():
         sz, _ = setid(sz, 'asIndex', str(idxv))
         sz, _ = setid(sz, 'asBeat', f'{beat} из {len(alts)}')
         sz, _ = setid(sz, 'asVerdict', 'Сезон альткоинов' if idxv >= 75 else ('Сезон биткоина' if idxv < 25 else 'Смешанный рынок'))
-    open('sezon-altkoinov.html', 'w', encoding='utf-8').write(sz)
+    open('sezon-altkoinov/index.html', 'w', encoding='utf-8').write(sz)
 
     print('snapshot', stamp, '| errors:', len(errors))
     for e in errors:
