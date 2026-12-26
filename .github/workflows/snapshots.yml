@@ -1,0 +1,41 @@
+name: Snapshots
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshots
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update HTML snapshots
+        run: python3 scripts/snapshots.py
+
+      - name: Update sitemap lastmod
+        run: python3 scripts/sitemap.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "btchodl-bot"
+          git config user.email "bot@btchodl.ru"
+          git add index.html set.html metriki.html derivativy.html sezon-altkoinov.html sitemap.xml
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "snapshot: live price and network data $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
