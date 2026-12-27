@@ -1,0 +1,38 @@
+name: Daily Archive
+
+on:
+  schedule:
+    - cron: '10 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Append daily row to data/history/
+        run: python3 scripts/archive-daily.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "btchodl-bot"
+          git config user.email "bot@btchodl.ru"
+          git add data/history/btc-daily.csv data/history/btc-daily.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "archive: daily BTC snapshot $(date -u +'%Y-%m-%d')"
+            git push
+          fi

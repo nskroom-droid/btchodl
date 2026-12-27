@@ -3,3 +3,5 @@ Allow: /
 Disallow: /api/
 
 Sitemap: https://btchodl.ru/sitemap.xml
+# AI / LLM index: https://btchodl.ru/llms.txt
+# RSS 2.0 feed: https://btchodl.ru/feed.xml

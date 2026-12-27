@@ -1,0 +1,26 @@
+{
+  "updatedAt": "2026-12-27T01:29:28Z",
+  "count": 1,
+  "fields": [
+    "date",
+    "btc_usd",
+    "btc_rub",
+    "block_height",
+    "ahr999",
+    "ma200w",
+    "mayer",
+    "fng"
+  ],
+  "rows": [
+    {
+      "date": "2026-12-27",
+      "btc_usd": "49413",
+      "btc_rub": "4047122",
+      "block_height": "981727",
+      "ahr999": "",
+      "ma200w": "",
+      "mayer": "",
+      "fng": "16"
+    }
+  ]
+}

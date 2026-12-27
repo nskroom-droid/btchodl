@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-12-26T20:00:00Z",
+  "count": 6,
+  "items": [
+    {
+      "title": "Индекс страха и жадности упал до 14 из 100",
+      "url": "/novosti/indeks-straha-i-zhadnosti-14/",
+      "source": "BTC HODL",
+      "lang": "ru",
+      "date": "2026-12-21T12:00:00Z",
+      "dateLabel": "21.12.2026",
+      "summary": "Индекс держится в зоне экстремального страха. Разбираем, что он показывает и как вёл себя раньше."
+    },
+    {
+      "title": "Биткоин закрыл неделю в плюсе после серии падений",
+      "url": "/novosti/bitkoin-zakryl-nedelyu-v-pluse/",
+      "source": "BTC HODL",
+      "lang": "ru",
+      "date": "2026-12-13T18:00:00Z",
+      "dateLabel": "13.12.2026",
+      "summary": "BTC завершил неделю около $47 500 (+4% за неделю). Индекс страха и жадности опускался до 7 из 100."
+    },
+    {
+      "title": "ФРС подняла ставку до 4–4,25%",
+      "url": "/novosti/frs-podniala-stavku/",
+      "source": "BTC HODL",
+      "lang": "ru",
+      "date": "2026-12-09T19:00:00Z",
+      "dateLabel": "09.12.2026",
+      "summary": "Регулятор повысил ставку на 0,25 п.п. и обозначил вероятность новых шагов в 2027 году."
+    },
+    {
+      "title": "Биткоин-ETF прервали шесть недель оттоков",
+      "url": "/novosti/bitkoin-etf-prervali-shestnedel-otokov/",
+      "source": "BTC HODL",
+      "lang": "ru",
+      "date": "2026-12-12T20:00:00Z",
+      "dateLabel": "08–12.12.2026",
+      "summary": "Американские спотовые фонды получили +$571 млн за неделю. Основной приток дал FBTC от Fidelity."
+    },
+    {
+      "title": "SEC предложила новые правила хранения криптоактивов",
+      "url": "/novosti/sec-predlozhila-novye-pravila-hraneniya/",
+      "source": "BTC HODL",
+      "lang": "ru",
+      "date": "2026-12-08T15:00:00Z",
+      "dateLabel": "08.12.2026",
+      "summary": "Брокеры-дилеры смогут хранить обычные бумаги, токенизированные активы и крипту в одной структуре."
+    },
+    {
+      "title": "Квантовая угроза: разработчики за постквантовые подписи",
+      "url": "/novosti/kvantovaya-ugroza-postkvantovye-podpisi/",
+      "source": "BTC HODL",
+      "lang": "ru",
+      "date": "2026-12-03T10:00:00Z",
+      "dateLabel": "03.12.2026",
+      "summary": "Девять разработчиков Bitcoin Core призвали сделать постквантовую защиту приоритетом."
+    }
+  ]
+}

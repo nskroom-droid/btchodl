@@ -32,10 +32,10 @@ jobs:
         run: |
           git config user.name "btchodl-bot"
           git config user.email "bot@btchodl.ru"
-          git add index.html set/index.html metriki/index.html derivativy/index.html sezon-altkoinov/index.html sitemap.xml
+          git add index.html halving/index.html set/index.html metriki/index.html derivativy/index.html sezon-altkoinov/index.html sitemap.xml data/price.json data/indicators.json
           if git diff --cached --quiet; then
             echo "no changes"
           else
-            git commit -m "snapshot: live price and network data $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git commit -m "snapshot: live price, halving and indicators $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
           fi

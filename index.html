@@ -9,9 +9,9 @@
 <meta name="keywords" content="биткоин, BTC, халвинг, халвинг биткоина, курс биткоина, история биткоина, биткоин по-русски, счётчик халвинга, новости биткоина, DCA">
 <link rel="canonical" href="https://btchodl.ru/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<meta name="theme-color" content="#0b0e11">
+<meta name="theme-color" content="#060608">
 <meta name="color-scheme" content="dark light">
-<script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}d.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#ffffff':'#0b0e11');})();</script>
+<script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}d.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#FFFFFF':'#060608');})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BTC HODL">
 <meta property="og:locale" content="ru_RU">
@@ -31,56 +31,180 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/jetbrains-mono-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://mempool.space" crossorigin>
-<link rel="stylesheet" href="/style-v4.css?v=26">
+<link rel="stylesheet" href="/style-v4.css?v=29">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://btchodl.ru/#website", "url": "https://btchodl.ru/", "name": "BTC HODL", "inLanguage": "ru-RU", "publisher": {"@id": "https://btchodl.ru/#publisher"}}, {"@type": "Organization", "@id": "https://btchodl.ru/#publisher", "name": "BTC HODL", "url": "https://btchodl.ru/", "logo": {"@type": "ImageObject", "url": "https://btchodl.ru/icon-512.png"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://btchodl.ru/"}]}, {"@type": "WebPage", "@id": "https://btchodl.ru/#webpage", "url": "https://btchodl.ru/", "name": "BTC HODL — биткоин по-русски", "inLanguage": "ru-RU", "isPartOf": {"@id": "https://btchodl.ru/#website"}}]}</script>
 <link rel="stylesheet" href="/consent.css?v=1">
+<link rel="stylesheet" href="/terminal.css?v=9">
+<link rel="alternate" type="application/rss+xml" title="BTC HODL — Live Wire" href="/feed.xml">
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
-<header class="site"><div class="wrap"><nav class="top" aria-label="Основная навигация"><a class="logo" href="/" aria-label="BTC HODL — на главную"><i aria-hidden="true">₿</i><span>BTC<b>HODL</b></span></a><button class="burger" id="navBtn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="siteMenu"><svg class="i bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="acts"><button class="ibtn" id="searchBtn" type="button" aria-label="Поиск по сайту"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span class="lbl">Поиск</span><kbd>Ctrl K</kbd></button><button class="ibtn" id="themeBtn" type="button" aria-label="Переключить тему: светлая или тёмная"><svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.1A8.5 8.5 0 1 1 9.9 3.5a6.6 6.6 0 0 0 10.6 10.6z"/></svg><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button></div></nav></div></header><div class="menu" id="siteMenu"><button class="navclose" id="navClose" type="button" aria-label="Закрыть меню"><span>Меню</span></button><div class="mgroup"><button class="mbtn" type="button" aria-expanded="false" aria-haspopup="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Рынок</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="msub" role="menu"><a href="/metriki/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="mt"><b>Метрики</b><em>Цена, объёмы, доминация</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/derivativy/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg></span><span class="mt"><b>Деривативы</b><em>Фандинг, открытый интерес</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/sezon-altkoinov/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 7v6h-6"/></svg></span><span class="mt"><b>Альты</b><em>Сезон альткоинов</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/kalendar-makro/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></span><span class="mt"><b>Макро</b><em>Календарь событий</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></div><div class="mgroup"><button class="mbtn" type="button" aria-expanded="false" aria-haspopup="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.1 2.1 0 0 1-3-3z"/><path d="M6 3l1.5 3L11 7.5 7.5 9 6 12 4.5 9 1 7.5 4.5 6z"/></svg><span>Инструменты</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="msub" role="menu"><a href="/halving/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9.5 2h5"/><path d="M19 5l1.5 1.5"/></svg></span><span class="mt"><b>Халвинг</b><em>Счётчик до следующего</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/set/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></svg></span><span class="mt"><b>Сеть</b><em>Сложность и хешрейт</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/kalkulyator-dca/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z"/><path d="M8 9h8M8 13h3M8 17h3M14 13h2M14 17h2"/></svg></span><span class="mt"><b>DCA</b><em>Калькулятор усреднения</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/vidzhet/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 14h3"/></svg></span><span class="mt"><b>Виджет</b><em>Курс на свой сайт</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></div><a class="mlink" href="/novosti/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13a1 1 0 0 1 1 1v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M18 9h2a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2"/><path d="M8 9h6M8 13h6M8 17h3"/></svg><span>Новости</span></a><div class="mgroup"><button class="mbtn" type="button" aria-expanded="false" aria-haspopup="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M19 19v3H6.5"/><path d="M9 7h6"/></svg><span>База знаний</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="msub" role="menu"><a href="/istoriya-bitkoina/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M19 19v3H6.5"/><path d="M9 7h6"/></svg></span><span class="mt"><b>История</b><em>От white paper до наших дней</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/glossariy/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M19 19v3H6.5"/></svg></span><span class="mt"><b>Глоссарий</b><em>Термины простыми словами</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/faq/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17.2v.1"/></svg></span><span class="mt"><b>FAQ</b><em>Частые вопросы</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></div></div>
+<header class="site"><div class="wrap"><nav class="top" aria-label="Основная навигация"><a class="logo" href="/" aria-label="BTC HODL — на главную"><i aria-hidden="true">B</i><span>BTC<b>HODL</b></span></a><button class="burger" id="navBtn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="siteMenu"><svg class="i bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="acts"><button class="ibtn" id="searchBtn" type="button" aria-label="Поиск по сайту"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span class="lbl">Поиск</span><kbd>Ctrl K</kbd></button><button class="ibtn" id="themeBtn" type="button" aria-label="Переключить тему: светлая или тёмная"><svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.1A8.5 8.5 0 1 1 9.9 3.5a6.6 6.6 0 0 0 10.6 10.6z"/></svg><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button></div></nav></div></header><div class="menu" id="siteMenu"><button class="navclose" id="navClose" type="button" aria-label="Закрыть меню"><span>Меню</span></button><div class="mgroup"><button class="mbtn" type="button" aria-expanded="false" aria-haspopup="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Рынок</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="msub" role="menu"><a href="/metriki/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="mt"><b>Метрики</b><em>Цена, объёмы, доминация</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/derivativy/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg></span><span class="mt"><b>Деривативы</b><em>Фандинг, открытый интерес</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/sezon-altkoinov/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 7v6h-6"/></svg></span><span class="mt"><b>Альты</b><em>Сезон альткоинов</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/kalendar-makro/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></span><span class="mt"><b>Макро</b><em>Календарь событий</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></div><div class="mgroup"><button class="mbtn" type="button" aria-expanded="false" aria-haspopup="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.1 2.1 0 0 1-3-3z"/><path d="M6 3l1.5 3L11 7.5 7.5 9 6 12 4.5 9 1 7.5 4.5 6z"/></svg><span>Инструменты</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="msub" role="menu"><a href="/halving/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9.5 2h5"/><path d="M19 5l1.5 1.5"/></svg></span><span class="mt"><b>Халвинг</b><em>Счётчик до следующего</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/set/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></svg></span><span class="mt"><b>Сеть</b><em>Сложность и хешрейт</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/kalkulyator-dca/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z"/><path d="M8 9h8M8 13h3M8 17h3M14 13h2M14 17h2"/></svg></span><span class="mt"><b>DCA</b><em>Калькулятор усреднения</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/vidzhet/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 14h3"/></svg></span><span class="mt"><b>Виджет</b><em>Курс на свой сайт</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></div><a class="mlink" href="/novosti/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13a1 1 0 0 1 1 1v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M18 9h2a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2"/><path d="M8 9h6M8 13h6M8 17h3"/></svg><span>Новости</span></a><div class="mgroup"><button class="mbtn" type="button" aria-expanded="false" aria-haspopup="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M19 19v3H6.5"/><path d="M9 7h6"/></svg><span>База знаний</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="msub" role="menu"><a href="/istoriya-bitkoina/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M19 19v3H6.5"/><path d="M9 7h6"/></svg></span><span class="mt"><b>История</b><em>От white paper до наших дней</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/glossariy/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M19 19v3H6.5"/></svg></span><span class="mt"><b>Глоссарий</b><em>Термины простыми словами</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/bitkoin-282-fz/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="mt"><b>282-ФЗ</b><em>Закон и правила в РФ</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="/faq/" role="menuitem"><span class="mi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17.2v.1"/></svg></span><span class="mt"><b>FAQ</b><em>Частые вопросы</em></span><svg class="i arw" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></div></div>
 <div class="navmask" id="navMask" hidden></div><main id="main">
-<div class="wrap"><section class="hero" aria-label="Главное">
-<div>
-<span class="badge"><span class="dot" aria-hidden="true"></span>Данные сети в реальном времени</span>
-<h1>Биткоин <span>по-русски</span>:<br>просто, честно, без хайпа</h1>
-<p class="lead">Халвинг в реальном времени, история первой криптовалюты и главное за неделю.</p>
-<div class="hero-price" aria-live="polite"><span class="coin" aria-hidden="true">₿</span><div class="pl"><small>Bitcoin · BTC/USD</small><span class="big num" id="price">$49 256</span></div><div class="rub"><small>в рублях по курсу ЦБ</small><span class="num" id="pricerub">4 034 263 ₽</span></div></div>
-<div class="hero-cta"><a class="btn pri" href="/halving/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9.5 2h5"/><path d="M19 5l1.5 1.5"/></svg>Сколько дней до халвинга</a><a class="btn gho" href="/novosti/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13a1 1 0 0 1 1 1v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M18 9h2a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2"/><path d="M8 9h6M8 13h6M8 17h3"/></svg>Новости недели</a></div>
+<div class="wrap">
+  <div class="tm-grid">
+    <!-- Main Price + Heavy Interactive Chart (8 col) -->
+    <div class="tm-c s8">
+      <div class="tm-lbl">
+        <span><i class="tm-live-dot" aria-hidden="true"></i>BTC / USD · SPOT COMPOSITE <span class="tm-ws-badge" id="tmWsBadge">SNAPSHOT</span></span>
+        <div class="tm-ctrl-row">
+          <div class="tm-tabs" data-grp="ov" role="group" aria-label="Индикаторы графика">
+            <button type="button" id="ovSma" title="Скользящая средняя SMA 20">SMA20</button>
+            <button type="button" id="ovEma" title="Экспоненциальная средняя EMA 9">EMA9</button>
+            <button type="button" id="ov200" title="200-недельная скользящая средняя (из data/indicators.json)">200W</button>
+            <button type="button" id="ovLog" title="Логарифмическая шкала">LOG</button>
+          </div>
+          <div class="tm-tabs" data-grp="tf" role="group" aria-label="Период графика">
+            <button type="button" class="on" data-r="7d">7D</button>
+            <button type="button" data-r="30d">30D</button>
+            <button type="button" data-r="90d">90D</button>
+            <button type="button" data-r="1y">1Y</button>
+          </div>
+        </div>
+      </div>
+      <div class="tm-price-row">
+        <div class="tm-big" id="price">$49,413</div>
+        <div class="tm-delta pos" id="tmDelta">+4.0% (7D)</div>
+        <div class="tm-rub" id="pricerub">4 047 122 ₽ · ЦБ РФ</div>
+      </div>
+      <div class="tm-ohlc" id="tmOhlc">
+        <span>26 DEC</span><span>OPEN <b>$47,500</b></span><span>HI <b>$49,413</b></span><span>LO <b>$47,500</b></span><span>VAL <b>$49,413</b></span><span class="up">Δ +4.03%</span><span class="src">SNAPSHOT</span>
+      </div>
+      <div class="tm-chart-wrap">
+        <div class="tm-tip" id="tmTip">26 DEC · $49,413</div>
+        <svg id="tmSvg" viewBox="0 0 760 250" preserveAspectRatio="none" role="img" aria-label="Интерактивный график цены BTC/USD"></svg>
+      </div>
+      <div class="tm-kbd-hint">
+        <span><span class="tm-kbd">1</span>–<span class="tm-kbd">4</span> таймфреймы</span>
+        <span><span class="tm-kbd">T</span> тема</span>
+        <span><span class="tm-kbd">G</span>+<span class="tm-kbd">M</span> метрики</span>
+        <span><span class="tm-kbd">G</span>+<span class="tm-kbd">F</span> 282-ФЗ</span>
+        <span>наведите или проведите пальцем по графику для точного замера</span>
+      </div>
+    </div>
+
+    <!-- Halving + Cycle Signals (4 col) -->
+    <div class="tm-c s4" style="display:flex;flex-direction:column;justify-content:space-between">
+      <div>
+        <div class="tm-lbl"><span>HALVING · #1,050,000</span><span id="progtxt">67.5%</span></div>
+        <div class="tm-halv-val"><span id="d">474</span><small>d</small><span id="h">02</span><small>h</small><span id="m">50</span><small>m</small><span id="s" style="display:none">00</span></div>
+        <div class="bar" role="progressbar" aria-label="Прогресс эпохи"><i id="prog" style="width:67.5%"></i></div>
+        <div class="tm-sub"><span id="blocksleft">68 273</span> блоков до 1,5625 BTC · <span id="halvinfo">~13 апр 2028</span></div>
+      </div>
+      <div style="margin-top:20px;border-top:1px solid var(--line);padding-top:14px">
+        <div class="tm-lbl"><span>CYCLE SIGNALS</span><span>STATUS</span></div>
+        <div class="tm-rows">
+          <div class="tm-row"><span class="n">Fear &amp; Greed</span><span class="v" id="tmFng">15 / 100</span><span class="tg ok" id="tmFngSt">FEAR</span></div>
+          <div class="tm-row"><span class="n">BTC Dominance</span><span class="v" id="tmDom">55.4%</span><span class="tg">MARKET</span></div>
+          <div class="tm-row"><span class="n">ETF Weekly</span><span class="v" style="color:var(--grn)">+$571M</span><span class="tg ok">INFLOW</span></div>
+          <div class="tm-row"><span class="n">AHR999</span><span class="v" id="tmAhr">—</span><span class="tg" id="tmAhrSt">DCA</span></div>
+        </div>
+        <div style="margin-top:14px">
+          <a class="btn gho" style="width:100%;justify-content:center" href="/metriki/">Полная матрица циклов →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 KPI Cells -->
+    <div class="tm-c s3">
+      <div class="tm-lbl"><span>HEIGHT</span><span>MAINNET</span></div>
+      <div class="tm-kpi" id="height">981,727</div>
+      <div class="tm-sub">последний блок сети</div>
+    </div>
+    <div class="tm-c s3">
+      <div class="tm-lbl"><span>REWARD</span><span>EPOCH 4</span></div>
+      <div class="tm-kpi">3.125 BTC</div>
+      <div class="tm-sub">после халвинга — 1.5625</div>
+    </div>
+    <a class="tm-c s3 tm-c-link" href="/bitkoin-282-fz/">
+      <div class="tm-lbl"><span>282-FZ LIMIT</span><span>RU · NON-QUAL</span></div>
+      <div class="tm-kpi">300 000 ₽</div>
+      <div class="tm-sub">лимит / год → гид и налог</div>
+    </a>
+    <div class="tm-c s3">
+      <div class="tm-lbl"><span>SUPPLY CAP</span><span>FIXED</span></div>
+      <div class="tm-kpi">21,000,000</div>
+      <div class="tm-sub">жёсткий лимит эмиссии</div>
+    </div>
+
+    <!-- Mempool Fee Matrix (7 col) + Market Watchlist (5 col) -->
+    <div class="tm-c s7">
+      <div class="tm-lbl"><span>MEMPOOL FEE MATRIX · SAT/VB</span><span>LIVE · MEMPOOL.SPACE</span></div>
+      <div class="tm-fees">
+        <div class="tm-fee"><div class="fl">HIGH PRIORITY</div><b id="feeFast">—</b><span>~10 мин</span></div>
+        <div class="tm-fee"><div class="fl">MEDIUM · 30M</div><b id="fee30">—</b><span>~30 мин</span></div>
+        <div class="tm-fee"><div class="fl">LOW · 1H</div><b id="fee60">—</b><span>~60 мин</span></div>
+        <div class="tm-fee"><div class="fl">ECONOMY</div><b id="feeEco">—</b><span>без спешки</span></div>
+      </div>
+      <div class="tm-lbl" style="margin-top:16px"><span>RECENT BLOCKS</span><span>~10 MIN AVG</span></div>
+      <div class="tm-blocks" id="tmBlocks">
+        <div class="tm-blk"><b>#981,727</b><span>3.125 BTC · ~4m</span></div>
+        <div class="tm-blk"><b>#981,726</b><span>3.125 BTC · ~12m</span></div>
+        <div class="tm-blk"><b>#981,725</b><span>3.125 BTC · ~21m</span></div>
+        <div class="tm-blk"><b>#981,724</b><span>3.125 BTC · ~34m</span></div>
+        <div class="tm-blk"><b>#981,723</b><span>3.125 BTC · ~42m</span></div>
+        <div class="tm-blk"><b>#981,722</b><span>3.125 BTC · ~55m</span></div>
+      </div>
+    </div>
+
+    <div class="tm-c s5">
+      <div class="tm-lbl"><span>MARKET WATCHLIST · TOP 5</span><span id="tmWlSrc">SNAPSHOT</span></div>
+      <table class="tm-wl" aria-label="Топ-5 криптовалют">
+        <thead><tr><th>Asset</th><th>Price</th><th>24H</th><th>MCap</th></tr></thead>
+        <tbody id="tmWlBody">
+          <tr><td><span class="sym">BTC</span><span class="nm">Bitcoin</span></td><td>$49,413</td><td class="up">+4.00%</td><td>$978B</td></tr>
+          <tr><td><span class="sym">ETH</span><span class="nm">Ethereum</span></td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td><span class="sym">SOL</span><span class="nm">Solana</span></td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td><span class="sym">BNB</span><span class="nm">BNB</span></td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td><span class="sym">USDT</span><span class="nm">Tether</span></td><td>$1.00</td><td>0.00%</td><td>—</td></tr>
+        </tbody>
+      </table>
+      <div style="margin-top:12px;text-align:right">
+        <a style="font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--txt2)" href="/metriki/">Топ-10 и потоки ETF →</a>
+      </div>
+    </div>
+
+    <!-- 282-FZ Feature Strip -->
+    <div class="tm-c s12">
+      <div class="tm-cta-strip">
+        <p><b>Регулирование в РФ (№ 282-ФЗ):</b> с 1 сентября 2026 года действуют правила ЦБ — обязательный тест, перечень BTC/ETH/USDT и годовой лимит 300 000 ₽ для неквалифицированных инвесторов.</p>
+        <a class="btn pri" href="/bitkoin-282-fz/">Открыть гид и калькулятор →</a>
+      </div>
+    </div>
+  </div>
 </div>
-<div class="halvcard">
-<div class="hc-top"><span class="eyebrow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></svg>Пятый халвинг · блок 1 050 000</span></div>
-<div class="cd" role="timer" aria-label="Обратный отсчёт до халвинга"><div><b id="d">—</b><small>дней</small></div><div><b id="h">—</b><small>часов</small></div><div><b id="m">—</b><small>минут</small></div><div><b id="s">—</b><small>секунд</small></div></div>
-<div class="bar" role="progressbar" aria-label="Прогресс эпохи" aria-valuemin="0" aria-valuemax="100"><i id="prog"></i></div>
-<div class="hc-meta"><span>Эпоха пройдена: <b id="progtxt">—</b></span><span>Осталось блоков: <b id="blocksleft">—</b></span></div>
-<p class="mut" id="halvinfo" style="margin-top:12px;font-size:13px">Загружаем данные сети…</p>
-</div>
-</section></div>
-<div class="wrap"><div class="stats">
-<div class="card stat"><span class="ic b"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7v10l-8 4.2L4 17V7z"/><path d="M4 7l8 4.2L20 7M12 11.2v10"/></svg></span><div><div class="k">Текущий блок</div><div class="v num" id="height">981 774</div><div class="sub">данные mempool.space</div></div></div>
-<div class="card stat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5 4 17l3 3L17.5 9.5"/><path d="M12 4.2c3-1.6 6.3-1.4 8.8.9-2.3-1.1-5-.9-7 .6"/><path d="M19.8 11.9c1.6-3 1.4-6.3-.9-8.8 1.1 2.3.9 5-.6 7"/></svg></span><div><div class="k">Награда за блок</div><div class="v">3,125 BTC</div><div class="sub">после халвинга — 1,5625</div></div></div>
-<div class="card stat"><span class="ic g"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M8 14h2M14 14h2M8 17.5h2"/></svg></span><div><div class="k">Расчётная дата</div><div class="v o" id="halvdate">весна 2028</div><div class="sub">пятого халвинга</div></div></div>
-<div class="card stat"><span class="ic r"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v4c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M3 11v4c0 1.7 2.7 3 6 3 1.2 0 2.3-.2 3.2-.5"/><circle cx="17" cy="16" r="4.5"/></svg></span><div><div class="k">Всего будет</div><div class="v">21 000 000</div><div class="sub">и ни одним больше</div></div></div>
-</div></div>
-<div class="wrap"><div class="sechead"><h2>Главное <span>за неделю</span></h2><a href="/novosti/">Все новости<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="artlist"><a class="card artcard" href="/novosti/bitkoin-zakryl-nedelyu-v-pluse/"><span class="date"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M8 14h2M14 14h2M8 17.5h2"/></svg>13 декабря</span><h3>Биткоин закрыл неделю в плюсе после серии падений</h3><p>BTC завершил неделю около $47 500 (+4% за неделю). Перед этим он падал девять недель подряд и потерял почти половину стоимости. Индекс страха и жадности — 7 из 100, «экстремальный страх».</p></a><a class="card artcard" href="/novosti/frs-podniala-stavku/"><span class="date"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M8 14h2M14 14h2M8 17.5h2"/></svg>9 декабря</span><h3>ФРС подняла ставку до 4–4,25%</h3><p>Регулятор повысил ставку на 0,25 п.п. и дал понять, что в 2027 году возможны ещё два-три повышения. Высокие ставки обычно давят на рисковые активы, включая крипту.</p></a><a class="card artcard" href="/novosti/bitkoin-etf-prervali-shestnedel-otokov/"><span class="date"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M8 14h2M14 14h2M8 17.5h2"/></svg>8–12 декабря</span><h3>Биткоин-ETF прервали шесть недель оттоков</h3><p>Американские спотовые фонды получили +$571 млн за неделю, но последние две сессии снова закончились оттоком. Основной приток дал FBTC от Fidelity.</p></a></div></div>
-<div class="wrap"><div class="sechead"><h2>Быстрые <span>ответы</span></h2></div>
-<div class="grid3">
-<a class="card tool" href="/halving/"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9.5 2h5"/><path d="M19 5l1.5 1.5"/></svg></span><h3>Когда халвинг?</h3><p>Пятый халвинг — на блоке <b>1 050 000</b>, ориентировочно <b>весной 2028</b>. Награда упадёт с 3,125 до 1,5625 BTC.</p><span class="go">Счётчик и календарь<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a class="card tool" href="/istoriya-bitkoina/"><span class="ic b"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M19 19v3H6.5"/><path d="M9 7h6"/></svg></span><h3>История биткоина</h3><p>Все четыре прошедших халвинга и главные события с 2008 года — от white paper до ETF.</p><span class="go">Читать хронологию<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a class="card tool" href="/faq/"><span class="ic g"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17.2v.1"/></svg></span><h3>Частые вопросы</h3><p>Что такое халвинг, растёт ли после него цена, что значит HODL и как хранить биткоин безопасно.</p><span class="go">Открыть FAQ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+
+<div class="wrap"><div class="sechead"><h2>Live Wire <span>· лента новостей</span></h2><a href="/novosti/"><span id="tmWireUpd">AUTO 6H</span> · Все →</a></div>
+<div class="tm-wire" id="tmWire" data-limit="6">
+<a class="tm-wire-row" href="/novosti/indeks-straha-i-zhadnosti-14/"><span class="tm-wire-dt">21.12.2026</span><span class="tm-wire-src">BTC HODL</span><span class="tm-wire-ttl">Индекс страха и жадности упал до 14 из 100</span><span class="tm-wire-arw">→</span></a>
+<a class="tm-wire-row" href="/novosti/bitkoin-zakryl-nedelyu-v-pluse/"><span class="tm-wire-dt">13.12.2026</span><span class="tm-wire-src">BTC HODL</span><span class="tm-wire-ttl">Биткоин закрыл неделю в плюсе после серии падений</span><span class="tm-wire-arw">→</span></a>
+<a class="tm-wire-row" href="/novosti/bitkoin-etf-prervali-shestnedel-otokov/"><span class="tm-wire-dt">08–12.12.2026</span><span class="tm-wire-src">BTC HODL</span><span class="tm-wire-ttl">Биткоин-ETF прервали шесть недель оттоков (+$571 млн)</span><span class="tm-wire-arw">→</span></a>
 </div></div>
 
+<div class="wrap"><div class="sechead"><h2>Разборы <span>редакции</span></h2><a href="/novosti/">Все новости →</a></div>
+<div class="artlist"><a class="card artcard" href="/novosti/bitkoin-zakryl-nedelyu-v-pluse/"><span class="date">13 дек 2026</span><h3>Биткоин закрыл неделю в плюсе после серии падений</h3><p>BTC завершил неделю около $47 500 (+4% за неделю). Индекс страха и жадности опускался до 7 из 100.</p></a><a class="card artcard" href="/novosti/frs-podniala-stavku/"><span class="date">9 дек 2026</span><h3>ФРС подняла ставку до 4–4,25%</h3><p>Регулятор повысил ставку на 0,25 п.п. и обозначил вероятность новых шагов в 2027 году.</p></a><a class="card artcard" href="/novosti/bitkoin-etf-prervali-shestnedel-otokov/"><span class="date">8–12 дек 2026</span><h3>Биткоин-ETF прервали шесть недель оттоков</h3><p>Американские спотовые фонды получили +$571 млн за неделю. Основной приток дал FBTC от Fidelity.</p></a></div></div>
+
+<div class="wrap"><div class="sechead"><h2>Инструменты <span>и база</span></h2></div>
+<div class="grid3">
+<a class="card tool" href="/metriki/"><h3>Метрики и циклы</h3><p>AHR999, 200W MA, Mayer Multiple, Pi Cycle, потоки ETF и индекс страха и жадности.</p><span class="go">Открыть терминал →</span></a>
+<a class="card tool" href="/kalkulyator-dca/"><h3>Калькулятор DCA</h3><p>Посчитайте накопление биткоина на фиксированную сумму с графиком доходности.</p><span class="go">Рассчитать →</span></a>
+<a class="card tool" href="/halving/"><h3>Халвинг и история</h3><p>Полный календарь всех халвингов и хронология биткоина с 2008 года до ETF.</p><span class="go">Смотреть →</span></a>
+</div></div>
 </main>
-<footer class="site" role="contentinfo"><div class="wrap"><div class="fgrid"><div><a class="logo" href="/"><i aria-hidden="true">₿</i><span>BTC<b>HODL</b></span></a><p style="margin-top:14px;max-width:340px">Биткоин по-русски: живые данные сети и понятные объяснения без хайпа.</p></div><div><h4>Инструменты</h4><ul><li><a href="/halving/">Счётчик до халвинга</a></li><li><a href="/set/">Панель сети</a></li><li><a href="/kalkulyator-dca/">Калькулятор DCA</a></li><li><a href="/metriki/">Метрики рынка</a></li><li><a href="/derivativy/">Деривативы</a></li><li><a href="/sezon-altkoinov/">Сезон альткоинов</a></li><li><a href="/kalendar-makro/">Календарь макро</a></li><li><a href="/vidzhet/">Виджет для сайта</a></li></ul></div><div><h4>Узнать</h4><ul><li><a href="/istoriya-bitkoina/">История</a></li><li><a href="/glossariy/">Глоссарий</a></li><li><a href="/faq/">FAQ</a></li></ul></div><div><h4>Новости</h4><ul><li><a href="/novosti/">Все новости</a></li><li><a href="/karta-sayta/">Карта сайта</a></li><li><a href="/privacy/">Политика конфиденциальности</a></li></ul></div></div><div class="fnote">© 2026 BTC HODL · Материалы носят образовательный характер и не являются инвестиционной рекомендацией. Данные: <a href="https://mempool.space/" target="_blank" rel="noopener">mempool.space</a>, <a href="https://www.cbr.ru/" target="_blank" rel="noopener">ЦБ РФ</a>, <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">alternative.me</a>.</div></div></footer>
+<footer class="site" role="contentinfo"><div class="wrap"><div class="fgrid"><div><a class="logo" href="/"><i aria-hidden="true">B</i><span>BTC<b>HODL</b></span></a><p style="margin-top:14px;max-width:340px">Биткоин по-русски: живые данные сети и понятные объяснения без хайпа.</p></div><div><h4>Инструменты</h4><ul><li><a href="/halving/">Счётчик до халвинга</a></li><li><a href="/set/">Панель сети</a></li><li><a href="/kalkulyator-dca/">Калькулятор DCA</a></li><li><a href="/metriki/">Метрики рынка</a></li><li><a href="/derivativy/">Деривативы</a></li><li><a href="/sezon-altkoinov/">Сезон альткоинов</a></li><li><a href="/kalendar-makro/">Календарь макро</a></li><li><a href="/vidzhet/">Виджет для сайта</a></li></ul></div><div><h4>Узнать</h4><ul><li><a href="/istoriya-bitkoina/">История</a></li><li><a href="/glossariy/">Глоссарий</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/bitkoin-282-fz/">Биткоин по 282-ФЗ</a></li></ul></div><div><h4>Новости</h4><ul><li><a href="/novosti/">Все новости</a></li><li><a href="/karta-sayta/">Карта сайта</a></li><li><a href="/privacy/">Политика конфиденциальности</a></li></ul></div></div><div class="fnote">© 2026 BTC HODL · Материалы носят образовательный характер и не являются инвестиционной рекомендацией. Данные: <a href="https://mempool.space/" target="_blank" rel="noopener">mempool.space</a>, <a href="https://www.cbr.ru/" target="_blank" rel="noopener">ЦБ РФ</a>, <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">alternative.me</a>.</div></div></footer>
 
 <div class="sm" id="sm" role="dialog" aria-modal="true" aria-label="Поиск по сайту"><div class="smbox"><div class="smin"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="smq" type="search" placeholder="Поиск: халвинг, сатоши, ETF…" autocomplete="off" aria-label="Поиск"><kbd>Esc</kbd></div><div class="smres" id="smr"></div></div></div>
 
 <script src="/analytics-config.js"></script>
 <script defer src="/analytics.js"></script>
-<script src="/app.js?v=21"></script>
+<script src="/app.js?v=22"></script>
 <script defer src="/counter-v4.js?v=5"></script>
+<script defer src="/pulse.js?v=1"></script>
 <div class="cc" id="cc" role="dialog" aria-live="polite" aria-label="Согласие на использование cookie"><div class="ccw"><p>Мы используем cookie для аналитики, чтобы понимать, какие материалы полезны. Счётчики подключаются только после вашего согласия. Подробнее — в <a href="/privacy/">политике конфиденциальности</a>.</p><div class="ccb"><button type="button" id="ccDecline">Отказаться</button><button type="button" class="pri" id="ccAccept">Принять</button></div></div></div>
 <script defer src="/consent.js?v=1"></script>
+<script defer src="/terminal.js?v=5"></script>
 </body>
 </html>

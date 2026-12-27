@@ -3,7 +3,8 @@
 'use strict';
 var HB=1050000,EPOCH=210000;
 var cur=document.currentScript;
-var theme=(cur&&cur.getAttribute('data-theme'))||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
+var explicitTheme=(cur&&cur.getAttribute('data-theme'));
+var theme=(explicitTheme==='light'||explicitTheme==='dark')?explicitTheme:(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
 var targetId=(cur&&cur.getAttribute('data-target'))||'bh-halving-widget';
 var host=document.getElementById(targetId);
 if(!host){host=document.createElement('div');host.id=targetId;if(cur&&cur.parentNode)cur.parentNode.insertBefore(host,cur);}
@@ -34,6 +35,7 @@ function hostTheme(){
   return (window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';
 }
 function syncTheme(){
+  if(explicitTheme==='light'||explicitTheme==='dark')return;
   var t=hostTheme(), d2=t!=='light';
   if(d2===dark)return;
   dark=d2;bg=dark?'#16191e':'#ffffff';line=dark?'#262b33':'#e8eaee';txt=dark?'#eaecef':'#14171c';mut=dark?'#848e9c':'#707a8a';
@@ -41,7 +43,7 @@ function syncTheme(){
   html=''+'<div style="'+style+'">'+'<div style="display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin-bottom:10px">'+'<span style="width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#f7931a,#ffb547);display:inline-flex;align-items:center;justify-content:center;color:#111;font-size:12px">₿</span>'+'До халвинга биткоина</div>'+'<div style="display:flex;gap:8px;text-align:center" id="bh-w-cd">'+['d','h','m','s'].map(function(k,i){var lbl=['дней','часов','минут','секунд'][i];return '<div style="flex:1;background:'+(dark?'#1e2229':'#f5f6f8')+';color:'+txt+';border-radius:8px;padding:8px 2px">'+'<div style="font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;color:'+txt+'" data-k="'+k+'">—</div>'+'<div style="font-size:10px;color:'+mut+';margin-top:2px">'+lbl+'</div></div>';}).join('')+'</div>'+'<a href="https://btchodl.ru/halving/" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:12px;font-size:12px;color:'+acc+';text-decoration:none">Подробно на btchodl.ru →</a>'+'</div>';
   render(); if(target)tick();
 }
-if(window.addEventListener){window.addEventListener('themechange',syncTheme);}
+if(window.addEventListener){window.addEventListener('themechange',syncTheme);document.addEventListener('themechange',syncTheme);}
 if(window.matchMedia){try{matchMedia('(prefers-color-scheme: light)').addEventListener('change',syncTheme);}catch(e){}}
 if(window.MutationObserver&&document.documentElement){try{new MutationObserver(syncTheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});}catch(e){}}
 function set(k,v){var e=root.querySelector('[data-k="'+k+'"]');if(e)e.textContent=v;}

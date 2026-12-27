@@ -3,9 +3,15 @@
 import datetime, re
 
 TODAY = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d')
-LIVE = {'https://btchodl.ru/', 'https://btchodl.ru/set/', 'https://btchodl.ru/metriki/',
-        'https://btchodl.ru/derivativy/', 'https://btchodl.ru/sezon-altkoinov/',
-        'https://btchodl.ru/halving/'}
+LIVE = {
+    'https://btchodl.ru/',
+    'https://btchodl.ru/set/',
+    'https://btchodl.ru/metriki/',
+    'https://btchodl.ru/derivativy/',
+    'https://btchodl.ru/sezon-altkoinov/',
+    'https://btchodl.ru/halving/',
+    'https://btchodl.ru/bitkoin-282-fz/',
+}
 
 xml = open('sitemap.xml', encoding='utf-8').read()
 

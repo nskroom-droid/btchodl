@@ -362,12 +362,12 @@ body.nav-open .burger .bars{display:none!important}
   .burger{display:inline-flex;order:2;margin-left:auto;position:relative;z-index:150}
   header.site .acts{order:3;margin-left:0;position:relative;z-index:150}
   /* панель: fixed, выезжает справа, скрыта за экраном */
-  .menu{position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:auto;margin:0;padding:12px 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:none;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateX(100%);visibility:hidden;pointer-events:none;transition:transform .26s cubic-bezier(.4,0,.2,1),box-shadow .26s ease,visibility .26s;z-index:200}
-  body.nav-open .menu{transform:translateX(0);box-shadow:-18px 0 40px rgba(0,0,0,.45);visibility:visible;pointer-events:auto}
+  .menu{position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:auto;width:min(340px,86vw);max-width:100%;height:auto;margin:0;padding:12px 14px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;flex-wrap:nowrap;background:var(--bg2);border-left:1px solid var(--line);box-shadow:none!important;opacity:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translate3d(100%,0,0);visibility:hidden;pointer-events:none;transition:transform .26s cubic-bezier(.4,0,.2,1),opacity .2s ease,visibility .26s;z-index:200}
+  body.nav-open .menu{transform:translate3d(0,0,0);opacity:1;box-shadow:-18px 0 40px rgba(0,0,0,.38)!important;visibility:visible;pointer-events:auto}
+  [data-theme="light"] body.nav-open .menu,body.nav-open [data-theme="light"] .menu{box-shadow:-18px 0 40px rgba(20,25,35,.14)!important}
   .menu>*{width:100%;flex:0 0 auto}
   body.nav-open{overflow:hidden}
   .navmask{display:block;position:fixed;top:calc(60px + env(safe-area-inset-top));right:0;bottom:0;left:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s;z-index:190}
-  .navmask[hidden]{display:block}
   body.nav-open .navmask{opacity:1;visibility:visible}
   /* заголовок панели — плоский, без вида кнопки */
   .navclose{display:flex;align-items:center;justify-content:flex-start;width:100%;height:auto;margin:0 0 10px;padding:4px 8px 14px;border:0;border-bottom:1px solid var(--menu-border);border-radius:0;background:transparent;color:var(--menu-muted);font:inherit;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;cursor:default}
@@ -403,3 +403,97 @@ body.nav-open .burger .bars{display:none!important}
   .menu,.navmask,.msub,.mbtn svg.chev{transition:none}
 }
 @media print{.menu,.burger,.navmask{display:none!important}}
+
+/* ---------- cycle indicators & legal guide callout ---------- */
+.zone-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;margin-top:6px}
+.zone-pill.z-buy{background:var(--grnbg);color:var(--grn)}
+.zone-pill.z-dca{background:var(--accbg);color:var(--acc)}
+.zone-pill.z-wait{background:var(--bluebg);color:var(--blue)}
+.zone-pill.z-hot{background:var(--redbg);color:var(--red)}
+.callout{background:var(--card2);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:14px;padding:16px 18px;margin:18px 0;color:var(--txt2);font-size:14.5px;line-height:1.6}
+.callout b{color:var(--txt)}
+[data-theme="light"] header.site .menu,.menu{background-color:var(--bg2)}
+
+/* ---------- market pulse bar ---------- */
+.pulsebar{border-bottom:1px solid var(--line);background:var(--bg2);overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.pulsebar::-webkit-scrollbar{display:none}
+.pulsein{display:flex;align-items:center;gap:18px;height:40px;font-size:13px;white-space:nowrap;color:var(--mut)}
+.pulsein .pi{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto}
+.pulsein .pi b{color:var(--txt);font-weight:600;font-variant-numeric:tabular-nums}
+.pulsein .pi.ok b{color:var(--grn)}
+.pulsein .pi.warn b{color:var(--acc)}
+.pulsein .pi.bad b{color:var(--red)}
+.pulsein .sep{width:1px;height:14px;background:var(--line2);flex:0 0 auto}
+
+/* ---------- 282-FZ interactive calculator ---------- */
+.fz-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.fz-res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.fz-box{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.fz-box .k{font-size:12.5px;color:var(--mut);font-weight:500}
+.fz-box .v{font-size:clamp(18px,2.8vw,22px);margin-top:4px;white-space:normal}
+.fz-check{display:flex;align-items:center;gap:10px;margin-top:6px;font-size:14px;color:var(--txt2);cursor:pointer}
+.fz-check input{width:18px;height:18px;accent-color:var(--acc);cursor:pointer}
+@media (max-width:760px){.fz-grid,.fz-res{grid-template-columns:1fr}}
+
+/* quiet-luxury-v1 */
+:root{
+  --bg:#07090C;--bg2:#0C0F14;--card:#10141B;--card2:#151A23;--chip:#171D27;
+  --line:rgba(255,255,255,.06);--line2:rgba(255,255,255,.12);
+  --txt:#F2F4F7;--txt2:#B0B7C3;--mut:#7C8594;
+  --acc:#E5A14B;--acc2:#F0B66B;--accbg:rgba(229,161,75,.11);
+  --blue:#5B8DEF;--bluebg:rgba(91,141,239,.11);
+  --grn:#17B26A;--grnbg:rgba(23,178,106,.11);
+  --red:#F04438;--redbg:rgba(240,68,56,.11);
+  --hdr:rgba(7,9,12,.82);--shadow:0 20px 48px rgba(0,0,0,.42);--ring:rgba(229,161,75,.28);
+  --r:14px;--r2:10px;
+}
+[data-theme="light"]{
+  --bg:#FAFBFC;--bg2:#F3F4F6;--card:#FFFFFF;--card2:#F8F9FB;--chip:#F2F4F7;
+  --line:rgba(16,24,40,.08);--line2:rgba(16,24,40,.14);
+  --txt:#101828;--txt2:#475467;--mut:#667085;
+  --acc:#C47B1E;--acc2:#D98D2B;--accbg:rgba(196,123,30,.10);
+  --grn:#067647;--grnbg:rgba(6,118,71,.09);
+  --red:#B42318;--redbg:rgba(180,35,24,.09);
+  --hdr:rgba(250,251,252,.86);--shadow:0 16px 36px rgba(16,24,40,.06);--ring:rgba(196,123,30,.24);
+}
+h1,h2,h3{letter-spacing:-.028em}
+h1{font-weight:600}
+h2{font-weight:600}
+.hero h1{font-weight:600;line-height:1.06;letter-spacing:-.035em}
+.logo{font-weight:700;letter-spacing:-.02em}
+.logo i{width:30px;height:30px;border-radius:9px;background:#10141B;border:1px solid rgba(229,161,75,.38);box-shadow:none;display:grid;place-items:center}
+[data-theme="light"] .logo i{background:#FFFFFF;border-color:rgba(196,123,30,.35)}
+.btn{border-radius:10px;height:44px;padding:0 20px;font-weight:600;font-size:14.5px;letter-spacing:-.01em}
+.btn.pri{background:var(--acc);color:#0B0D10}
+.btn.pri:hover{background:var(--acc2);box-shadow:0 8px 24px rgba(229,161,75,.22)}
+.halvcard{border-radius:16px;box-shadow:none;border:1px solid var(--line)}
+.halvcard::before{background:radial-gradient(circle,rgba(229,161,75,.09),transparent 65%)}
+.hero-price{max-width:560px;flex-direction:column;align-items:stretch;gap:12px;border-radius:16px;padding:18px 20px}
+.hp-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hero-price .coin{width:40px;height:40px;background:var(--accbg);color:var(--acc);border:1px solid rgba(229,161,75,.28)}
+.hero-price .big{font-weight:600;letter-spacing:-.028em}
+.hp-spark{border-top:1px solid var(--line);padding-top:12px}
+.hp-spark-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;font-size:12px;color:var(--mut)}
+.sp-tabs{display:inline-flex;gap:4px;background:var(--bg2);padding:2px;border-radius:8px;border:1px solid var(--line)}
+.sp-tabs button{border:0;background:transparent;color:var(--mut);font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:6px;cursor:pointer}
+.sp-tabs button.on{background:var(--card2);color:var(--txt)}
+.hp-spark svg{width:100%;height:68px;display:block}
+.fresh-line{font-size:12.5px;color:var(--mut);margin-top:12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fresh-line i{width:6px;height:6px;border-radius:50%;background:var(--grn);display:inline-block}
+.badge{background:var(--card);border:1px solid var(--line);color:var(--txt2);font-weight:500}
+.badge .dot{background:var(--grn)}
+.card{border-radius:14px}
+.pulsebar{background:var(--bg)}
+.pulsein{height:38px;font-size:12.5px;gap:16px}
+.pulsein .sep{height:12px;background:var(--line)}
+
+/* Visual gauge scale for DCA / cycle indicators */
+.gauge{margin-top:10px;width:100%}
+.gauge-track{position:relative;height:6px;border-radius:999px;background:linear-gradient(90deg,var(--grn) 0%,var(--acc) 55%,var(--red) 100%);opacity:.85}
+.gauge-dot{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;background:var(--txt);border:2px solid var(--card);transform:translate(-50%,-50%);box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.gauge-lbl{display:flex;justify-content:space-between;font-size:10.5px;color:var(--mut);margin-top:4px;font-variant-numeric:tabular-nums}
+@media (max-width:600px){
+  .hero h1{font-size:clamp(30px,8vw,40px)}
+  .hero-price .rub{padding-left:0;margin-top:0;flex-basis:auto;margin-left:auto;text-align:right}
+  .hero-cta .btn{height:44px;font-size:14px;padding:0 14px}
+}
