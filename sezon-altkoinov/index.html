@@ -76,7 +76,7 @@ function money(n){if(n>=1e9)return "$"+fmt(n/1e9,2)+" млрд";if(n>=1e6)return
 function pct(n){return (n>=0?"+":"")+fmt(n,2)+"%";}
 function set(id,v){var e=document.getElementById(id);if(e)e.textContent=v;}
 function load(){
- fetch("https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d,30d").then(function(r){return r.json();}).then(function(j){
+ fetch("https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d,30d").then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(function(j){if(!Array.isArray(j)||!j.length)throw new Error("empty");
   var btc=j.find(function(x){return x.id==="bitcoin";});
   var btc30=btc?btc.price_change_percentage_30d_in_currency:0;
   set("asBtc",pct(btc30));
@@ -97,7 +97,7 @@ function load(){
     '<td class="num" style="color:'+(diff>=0?"#3ddc84":"#ff5c5c")+'">'+pct(diff)+'</td>';
    tb.appendChild(tr);
   });
- }).catch(function(){set("asVerdict","нет данных");});
+}).catch(function(){var cur=parseInt((document.getElementById("asIndex")||{}).textContent,10);if(!isNaN(cur))set("asVerdict",cur>=75?"Сезон альткоинов":(cur<25?"Сезон биткоина":"Смешанный рынок"));var tb=document.querySelector("#asTable tbody");if(tb)tb.innerHTML='<tr><td colspan="6" class="mut" style="padding:14px">CoinGecko временно ограничил запросы — обновите страницу через минуту.</td></tr>';});
 }
 load();setInterval(load,300000);
 })();
