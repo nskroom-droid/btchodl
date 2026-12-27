@@ -764,3 +764,4 @@ body{font-size:14px;letter-spacing:-.015em}
   #siteMenu .msub a:hover{background:var(--card2)!important}
   #siteMenu .msub a:hover .arw{color:var(--txt)!important}
 }
+@media(min-width:1001px){header.site .burger{display:none!important}}
