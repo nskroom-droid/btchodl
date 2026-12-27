@@ -1,60 +1,150 @@
 {
-  "updatedAt": "2026-12-26T20:00:00Z",
-  "count": 6,
+  "updatedAt": "2026-12-27T03:38:28Z",
+  "count": 16,
   "items": [
     {
-      "title": "Индекс страха и жадности упал до 14 из 100",
-      "url": "/novosti/indeks-straha-i-zhadnosti-14/",
-      "source": "BTC HODL",
-      "lang": "ru",
-      "date": "2026-12-21T12:00:00Z",
-      "dateLabel": "21.12.2026",
-      "summary": "Индекс держится в зоне экстремального страха. Разбираем, что он показывает и как вёл себя раньше."
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-26T18:00:00Z",
+      "dateLabel": "26.12 18:00 UTC",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
     },
     {
-      "title": "Биткоин закрыл неделю в плюсе после серии падений",
-      "url": "/novosti/bitkoin-zakryl-nedelyu-v-pluse/",
-      "source": "BTC HODL",
-      "lang": "ru",
-      "date": "2026-12-13T18:00:00Z",
-      "dateLabel": "13.12.2026",
-      "summary": "BTC завершил неделю около $47 500 (+4% за неделю). Индекс страха и жадности опускался до 7 из 100."
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-26T17:30:00Z",
+      "dateLabel": "26.12 17:30 UTC",
+      "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer…"
     },
     {
-      "title": "ФРС подняла ставку до 4–4,25%",
-      "url": "/novosti/frs-podniala-stavku/",
-      "source": "BTC HODL",
+      "title": "Ирландия привлекла представителей Ripple, BlackRock и Kraken к разработке политики в сфере цифровых активов",
+      "url": "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov",
+      "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-09T19:00:00Z",
-      "dateLabel": "09.12.2026",
-      "summary": "Регулятор повысил ставку на 0,25 п.п. и обозначил вероятность новых шагов в 2027 году."
+      "date": "2026-12-26T13:15:00Z",
+      "dateLabel": "26.12 13:15 UTC",
+      "summary": "Министр финансовых услуг Ирландии Роберт Трой назначил 15 экспертов в новую консультативную группу по цифровым активам. Среди них — представители Ripple, BlackRock…"
     },
     {
-      "title": "Биткоин-ETF прервали шесть недель оттоков",
-      "url": "/novosti/bitkoin-etf-prervali-shestnedel-otokov/",
-      "source": "BTC HODL",
-      "lang": "ru",
-      "date": "2026-12-12T20:00:00Z",
-      "dateLabel": "08–12.12.2026",
-      "summary": "Американские спотовые фонды получили +$571 млн за неделю. Основной приток дал FBTC от Fidelity."
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-26T12:30:00Z",
+      "dateLabel": "26.12 12:30 UTC",
+      "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak…"
     },
     {
-      "title": "SEC предложила новые правила хранения криптоактивов",
-      "url": "/novosti/sec-predlozhila-novye-pravila-hraneniya/",
-      "source": "BTC HODL",
+      "title": "Оператор Lido отключил 1164 валидатора Ethereum после взлома инфраструктуры",
+      "url": "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury",
+      "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-08T15:00:00Z",
-      "dateLabel": "08.12.2026",
-      "summary": "Брокеры-дилеры смогут хранить обычные бумаги, токенизированные активы и крипту в одной структуре."
+      "date": "2026-12-26T12:04:23Z",
+      "dateLabel": "26.12 12:04 UTC",
+      "summary": "Инфраструктурный провайдер Launchnodes начал вывод всех валидаторов Ethereum, которыми управляет для протокола ликвидного стейкинга Lido, после инцидента с безопасностью."
     },
     {
-      "title": "Квантовая угроза: разработчики за постквантовые подписи",
-      "url": "/novosti/kvantovaya-ugroza-postkvantovye-podpisi/",
-      "source": "BTC HODL",
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-26T12:00:00Z",
+      "dateLabel": "26.12 12:00 UTC",
+      "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
+    },
+    {
+      "title": "В Японии планируют добывать биткоин на газе из горячих источников",
+      "url": "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov",
+      "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-03T10:00:00Z",
-      "dateLabel": "03.12.2026",
-      "summary": "Девять разработчиков Bitcoin Core призвали сделать постквантовую защиту приоритетом."
+      "date": "2026-12-26T10:36:25Z",
+      "dateLabel": "26.12 10:36 UTC",
+      "summary": "Японская компания Agile Energy X планирует использовать природный газ, который выходит на поверхность вместе с водой из горячих источников в городе Тоетоми на острове…"
+    },
+    {
+      "title": "Итоги 2026 года для биткоина и нейросетей. Чего ждать дальше?",
+      "url": "https://forklog.com/news/itogi-2026-goda-dlya-bitkoina-i-nejrosetej-chego-zhdat-dalshe",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-26T09:14:26Z",
+      "dateLabel": "26.12 09:14 UTC",
+      "summary": "Текстовая версия свежей «Деконструкции»."
+    },
+    {
+      "title": "Биткоин-майнеры запустили 1,5 ГВт мощностей для ИИ. Но контракты пока опережают выручку",
+      "url": "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-26T08:27:24Z",
+      "dateLabel": "26.12 08:27 UTC",
+      "summary": "Десять публичных компаний, работающих в сфере майнинга биткоина и дата-центров, ввели в коммерческую эксплуатацию около 1,5 ГВт мощностей для искусственного интеллекта…"
+    },
+    {
+      "title": "Фейковые новогодние корпоративы, утечка данных клиентов Coinbase и другие события кибербезопасности",
+      "url": "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-26T04:00:00Z",
+      "dateLabel": "26.12 04:00 UTC",
+      "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю."
+    },
+    {
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-26T02:00:00Z",
+      "dateLabel": "26.12 02:00 UTC",
+      "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles…"
+    },
+    {
+      "title": "Санта-Клаус проехал мимо: вот что происходит с крипторынком",
+      "url": "https://bits.media/santa-klaus-proekhal-mimo-vot-chto-proiskhodit-s-kriptorynkom/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T22:27:32Z",
+      "dateLabel": "25.12 22:27 UTC",
+      "summary": "Последняя полная неделя уходящего года принесла позитив — но не по-праздничному мало. Крипторынок сначала пережил распродажу, затем резко отскочил. К концу семидневки…"
+    },
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-25T21:50:46Z",
+      "dateLabel": "25.12 21:50 UTC",
+      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
+    },
+    {
+      "title": "Биткоин на российских биржах — дороже мирового рынка",
+      "url": "https://bits.media/bitkoin-na-rossiyskikh-birzhakh-dorozhe-mirovogo-rynka/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T20:51:54Z",
+      "dateLabel": "25.12 20:51 UTC",
+      "summary": "Биткоин на регулируемых российским государством площадках стоит дороже, чем на международных. Первые две недели торгов разница достигала 25%, затем сокращалась до 5%, но…"
+    },
+    {
+      "title": "Артур Хейс ждет к марту биткоин по $90 000",
+      "url": "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T19:19:37Z",
+      "dateLabel": "25.12 19:19 UTC",
+      "summary": "Биткоин уже достиг дна и впереди рост, верит сооснователь биржи криптодеривативов BitMEX и инвестфонда Maelstrom Артур Хейс (Arthur Hayes). Предприниматель и инвестор…"
+    },
+    {
+      "title": "Банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
+      "url": "https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T18:03:57Z",
+      "dateLabel": "25.12 18:03 UTC",
+      "summary": "Российские банки с июля обязаны отказывать в переводе денег, если решат, что клиент переводит их криптообменнику или криптоброкеру, которых нет в госреестре…"
     }
   ]
 }
