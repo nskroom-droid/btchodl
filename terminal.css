@@ -703,3 +703,64 @@ body{font-size:14px;letter-spacing:-.015em}
   #siteMenu .msub .mt b{font-size:12.5px}
   #siteMenu .msub .mt em{font-size:11px}
 }
+/* ========== v16 Desktop Dropdown Alignment, Solid Surface & Hover Bridge ========== */
+@media(min-width:1001px){
+  #siteMenu .msub{
+    top:100%!important;
+    margin-top:0!important;
+    min-width:308px!important;
+    padding:6px!important;
+    background:var(--bg)!important;
+    border:1px solid var(--line2)!important;
+    box-shadow:0 12px 32px rgba(0,0,0,.35)!important;
+    z-index:80!important;
+  }
+  [data-theme="light"] #siteMenu .msub{
+    box-shadow:0 12px 28px rgba(9,9,11,.10)!important;
+  }
+  #siteMenu .msub::before{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    top:-14px;
+    height:14px;
+  }
+  #siteMenu .msub a{
+    width:100%!important;
+    height:auto!important;
+    min-height:48px!important;
+    padding:9px 10px!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    text-align:left!important;
+    gap:11px!important;
+    border-radius:2px!important;
+    white-space:normal!important;
+  }
+  #siteMenu .msub .mi{
+    width:30px;
+    height:30px;
+    flex:0 0 30px;
+    display:grid;
+    place-items:center;
+    border:1px solid var(--line);
+    border-radius:2px;
+    background:var(--card2);
+  }
+  #siteMenu .msub .mt{
+    flex:1 1 auto;
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    text-align:left;
+    gap:2px;
+  }
+  #siteMenu .msub .mt b{font-size:12.5px;font-weight:600;color:var(--txt);line-height:1.25}
+  #siteMenu .msub .mt em{font-size:11px;color:var(--mut);line-height:1.3}
+  #siteMenu .msub .arw{margin-left:auto!important;width:14px;height:14px;flex:0 0 14px;color:var(--mut)!important}
+  #siteMenu .msub a:hover{background:var(--card2)!important}
+  #siteMenu .msub a:hover .arw{color:var(--txt)!important}
+}
