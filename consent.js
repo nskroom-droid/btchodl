@@ -2,6 +2,7 @@
 (function () {
   var KEY = 'bth_consent';
   var YM_ID = '115083733';
+  var GA_ID = (window.BTCHODL_ANALYTICS && window.BTCHODL_ANALYTICS.gaId) || '';
 
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -18,16 +19,24 @@
     ym(YM_ID, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce: true, trackLinks: true });
   }
 
-  function showBanner() {
-    var el = document.getElementById('cc');
-    if (el) el.classList.add('on');
-  }
-  function hideBanner() {
-    var el = document.getElementById('cc');
-    if (el) el.classList.remove('on');
+  function loadGA4() {
+    if (!GA_ID || window.__bthGaLoaded) return;
+    window.__bthGaLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID, { anonymize_ip: true });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+    document.head.appendChild(s);
   }
 
-  function accept() { set('granted'); hideBanner(); loadMetrika(); }
+  function loadAll() { loadMetrika(); loadGA4(); }
+  function showBanner() { var el = document.getElementById('cc'); if (el) el.classList.add('on'); }
+  function hideBanner() { var el = document.getElementById('cc'); if (el) el.classList.remove('on'); }
+
+  function accept() { set('granted'); hideBanner(); loadAll(); }
   function decline() { set('denied'); hideBanner(); }
 
   window.bthCookieSettings = function () {
@@ -40,7 +49,7 @@
     if (a) a.addEventListener('click', accept);
     if (d) d.addEventListener('click', decline);
     var s = get();
-    if (s === 'granted') { loadMetrika(); }
+    if (s === 'granted') { loadAll(); }
     else if (s !== 'denied') { showBanner(); }
   });
 })();
