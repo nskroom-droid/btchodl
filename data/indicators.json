@@ -1,0 +1,17 @@
+{
+  "priceUsd": 49213.0,
+  "ahr999": 0.181,
+  "ahr999Zone": "Зона дна",
+  "ma200d": 70273,
+  "ma200w": 68522,
+  "ma200wDevPct": -28.2,
+  "mayerMultiple": 0.7,
+  "mayerZone": "Недооценка",
+  "pi111d": 74723,
+  "pi350dX2": 146194,
+  "piGapPct": -48.9,
+  "piSignal": "Без сигнала пика",
+  "fairValueModel": 192054,
+  "updatedAt": "2026-12-27T03:16:32.021359Z",
+  "source": "blockchain.info / mempool.space"
+}
