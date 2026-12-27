@@ -6,9 +6,10 @@
    endpoint  — свой сервер сбора (если есть).
    debug     — true, чтобы видеть события в консоли браузера. */
 
+/* Настройки аналитики BTC HODL. */
 window.BTCHODL_ANALYTICS = {
   cfBeacon: '',
-  gaId: '',
+  gaId: 'G-ELX2QCKGQ1',
   ymId: '115083733',
   endpoint: '/api/collect',
   sendToEndpoint: false,
