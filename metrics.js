@@ -40,7 +40,7 @@ ready(function(){
   if(!d.getElementById('fng'))return;
   BH.get('https://api.alternative.me/fng/?limit=365').then(function(j){
     var it=j.data[0];
-    set('fng',it.value);
+    set('fng',it.value);var fd=d.getElementById('fngDot');if(fd)fd.style.left=Math.max(2,Math.min(98,parseInt(it.value,10)))+'%';
     var lbl={'Extreme Fear':'Экстремальный страх','Fear':'Страх','Neutral':'Нейтрально','Greed':'Жадность','Extreme Greed':'Экстремальная жадность'}[it.value_classification]||it.value_classification;
     set('fngLabel',lbl+' · alternative.me');
     var series=j.data.slice().reverse().map(function(x){
@@ -66,5 +66,48 @@ ready(function(){
       return '<tr><td><b>'+c.symbol.toUpperCase()+'</b> <span class="mut">'+c.name+'</span></td><td>$'+p+'</td><td style="color:'+(c24>=0?'#3fb950':'#e5484d')+'">'+pct(c24)+'</td><td style="color:'+(c7>=0?'#3fb950':'#e5484d')+'">'+pct(c7)+'</td><td>'+money(c.market_cap)+'</td></tr>';
     }).join('');
   }).catch(function(){var tb=d.getElementById('topBody');if(tb)tb.innerHTML='<tr><td colspan="5" class="mut">Не удалось загрузить данные.</td></tr>';});
+
+  /* Индикаторы цикла (AHR999, 200W MA, Mayer Multiple, Pi Cycle) из data/indicators.json */
+  if(d.getElementById('ahr999')){
+    BH.get('/data/indicators.json').then(function(ind){
+      if(!ind)return;
+      if(ind.ahr999!=null){
+        set('ahr999',String(ind.ahr999).replace('.',','));var ad=d.getElementById('ahrDot');if(ad)ad.style.left=Math.max(2,Math.min(98,ind.ahr999/3*100))+'%';
+        var az=d.getElementById('ahr999Zone');
+        if(az){az.textContent=ind.ahr999Zone||'';az.className='zone-pill '+(ind.ahr999<0.45?'z-buy':ind.ahr999<=1.2?'z-dca':'z-wait');}
+      }
+      if(ind.ma200w!=null){
+        set('ma200w','$'+BH.fmt(ind.ma200w,0));
+        if(ind.ma200wDevPct!=null)set('ma200wDev',(ind.ma200wDevPct>0?'+':'')+String(ind.ma200wDevPct).replace('.',',')+'% к цене');
+      }
+      if(ind.mayerMultiple!=null){
+        set('mayer',String(ind.mayerMultiple).replace('.',','));var md=d.getElementById('mayDot');if(md)md.style.left=Math.max(2,Math.min(98,(ind.mayerMultiple-0.4)/2.4*100))+'%';
+        var mz=d.getElementById('mayerZone');
+        if(mz){mz.textContent=ind.mayerZone||'';mz.className='zone-pill '+(ind.mayerMultiple<0.8?'z-buy':ind.mayerMultiple>2.4?'z-hot':'z-dca');}
+      }
+      if(ind.piGapPct!=null){
+        set('piSignal',(ind.piGapPct>0?'+':'')+String(ind.piGapPct).replace('.',',')+'%');
+        set('piSub',ind.piSignal||'');
+      }
+      if(d.getElementById('sgAhr')&&ind.ahr999!=null){set('sgAhr',String(ind.ahr999).replace('.',','));var s1=d.getElementById('sgAhrSt');if(s1)s1.innerHTML='<span class="zone-pill '+(ind.ahr999<0.45?'z-buy':ind.ahr999<=1.2?'z-dca':'z-wait')+'">'+ind.ahr999Zone+'</span>';}
+      if(d.getElementById('sgMay')&&ind.mayerMultiple!=null){set('sgMay',String(ind.mayerMultiple).replace('.',','));var s2=d.getElementById('sgMaySt');if(s2)s2.innerHTML='<span class="zone-pill '+(ind.mayerMultiple<0.8?'z-buy':ind.mayerMultiple>2.4?'z-hot':'z-dca')+'">'+ind.mayerZone+'</span>';}
+      if(d.getElementById('sg200')&&ind.ma200w!=null){set('sg200','$'+BH.fmt(ind.ma200w,0));var s3=d.getElementById('sg200St');if(s3&&ind.ma200wDevPct!=null)s3.innerHTML='<span class="zone-pill '+(ind.ma200wDevPct<=15?'z-buy':ind.ma200wDevPct>=200?'z-hot':'z-dca')+'">'+(ind.ma200wDevPct>0?'+':'')+String(ind.ma200wDevPct).replace('.',',')+'%</span>';}
+      if(d.getElementById('sgPi')&&ind.piGapPct!=null){set('sgPi',(ind.piGapPct>0?'+':'')+String(ind.piGapPct).replace('.',',')+'%');var s4=d.getElementById('sgPiSt');if(s4)s4.innerHTML='<span class="zone-pill '+(ind.piGapPct>=0?'z-hot':'z-buy')+'">'+ind.piSignal+'</span>';}
+      var up=d.getElementById('indUpdated');
+      if(up&&ind.updatedAt){up.textContent='Обновлено: '+ind.updatedAt.slice(0,16).replace('T',' ')+' UTC · '+ind.source;}
+    }).catch(function(){});
+  }
+  /* Таблица потоков в спотовые BTC ETF из data/etf-flows.json */
+  if(d.getElementById('etfBody')){
+    BH.get('/data/etf-flows.json').then(function(etf){
+      var tb=d.getElementById('etfBody');if(!tb||!etf||!etf.rows)return;
+      tb.innerHTML=etf.rows.map(function(r){
+        var pos=String(r.netFlow||'').indexOf('+')===0;
+        return '<tr><td><b>'+r.period+'</b></td><td style="color:'+(pos?'var(--grn)':'var(--red)')+';font-weight:600">'+r.netFlow+'</td><td>'+r.leader+'</td><td>'+r.comment+(r.sourceUrl?' · <a href="'+r.sourceUrl+'">Разбор</a>':'')+'</td></tr>';
+      }).join('');
+      var en=d.getElementById('etfNote');
+      if(en&&etf.sourceNote)en.textContent=etf.sourceNote;
+    }).catch(function(){});
+  }
 });
 })();

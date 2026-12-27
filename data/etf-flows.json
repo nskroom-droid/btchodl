@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2026-12-13",
+  "sourceNote": "Срез по материалам новостей BTC HODL; живые дневные таблицы доступны на Farside Investors и SoSoValue.",
+  "summary": {
+    "period": "8–12 декабря 2026",
+    "netFlowUsdM": 571,
+    "leader": "FBTC (Fidelity)",
+    "note": "Американские спотовые фонды прервали серию из шести недель оттоков, но последние две сессии недели снова закрылись оттоком."
+  },
+  "rows": [
+    {
+      "period": "8–12 декабря 2026",
+      "netFlow": "+$571 млн",
+      "leader": "FBTC (Fidelity)",
+      "comment": "Прервана серия из 6 недель оттоков",
+      "sourceUrl": "/novosti/bitkoin-etf-prervali-shestnedel-otokov/"
+    }
+  ]
+}
