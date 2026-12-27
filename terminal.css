@@ -627,3 +627,6 @@ body{font-size:14px;letter-spacing:-.015em}
 html,body,h1,h2,h3,h4,p,a,button,input,select,textarea,summary,.mbtn,.mlink,.msub b,.msub em,.btn,.card{font-family:var(--mono)!important}
 body{font-size:14px;letter-spacing:-.015em}
 .sectionnav a,.subnav a,.kwlist a{border-radius:2px}
+/* ========== v13 DCA Form & 3-Card Results Fix ========== */
+.card .grid3{background:transparent!important;border:0!important;gap:12px!important}
+.stats>.stat:last-child:nth-child(odd){grid-column:1/-1}
