@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-27T03:38:28Z",
+  "updatedAt": "2026-12-27T12:51:21Z",
   "count": 16,
   "items": [
+    {
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-27T12:00:00Z",
+      "dateLabel": "27.12 12:00 UTC",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
+    },
     {
       "title": "US crypto regulation: The year in review and what’s at stake in 2027",
       "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -21,15 +30,6 @@
       "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer…"
     },
     {
-      "title": "Ирландия привлекла представителей Ripple, BlackRock и Kraken к разработке политики в сфере цифровых активов",
-      "url": "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-26T13:15:00Z",
-      "dateLabel": "26.12 13:15 UTC",
-      "summary": "Министр финансовых услуг Ирландии Роберт Трой назначил 15 экспертов в новую консультативную группу по цифровым активам. Среди них — представители Ripple, BlackRock…"
-    },
-    {
       "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
       "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
       "source": "CoinDesk",
@@ -39,15 +39,6 @@
       "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak…"
     },
     {
-      "title": "Оператор Lido отключил 1164 валидатора Ethereum после взлома инфраструктуры",
-      "url": "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-26T12:04:23Z",
-      "dateLabel": "26.12 12:04 UTC",
-      "summary": "Инфраструктурный провайдер Launchnodes начал вывод всех валидаторов Ethereum, которыми управляет для протокола ликвидного стейкинга Lido, после инцидента с безопасностью."
-    },
-    {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
       "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -55,42 +46,6 @@
       "date": "2026-12-26T12:00:00Z",
       "dateLabel": "26.12 12:00 UTC",
       "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
-    },
-    {
-      "title": "В Японии планируют добывать биткоин на газе из горячих источников",
-      "url": "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-26T10:36:25Z",
-      "dateLabel": "26.12 10:36 UTC",
-      "summary": "Японская компания Agile Energy X планирует использовать природный газ, который выходит на поверхность вместе с водой из горячих источников в городе Тоетоми на острове…"
-    },
-    {
-      "title": "Итоги 2026 года для биткоина и нейросетей. Чего ждать дальше?",
-      "url": "https://forklog.com/news/itogi-2026-goda-dlya-bitkoina-i-nejrosetej-chego-zhdat-dalshe",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-26T09:14:26Z",
-      "dateLabel": "26.12 09:14 UTC",
-      "summary": "Текстовая версия свежей «Деконструкции»."
-    },
-    {
-      "title": "Биткоин-майнеры запустили 1,5 ГВт мощностей для ИИ. Но контракты пока опережают выручку",
-      "url": "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-26T08:27:24Z",
-      "dateLabel": "26.12 08:27 UTC",
-      "summary": "Десять публичных компаний, работающих в сфере майнинга биткоина и дата-центров, ввели в коммерческую эксплуатацию около 1,5 ГВт мощностей для искусственного интеллекта…"
-    },
-    {
-      "title": "Фейковые новогодние корпоративы, утечка данных клиентов Coinbase и другие события кибербезопасности",
-      "url": "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-26T04:00:00Z",
-      "dateLabel": "26.12 04:00 UTC",
-      "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю."
     },
     {
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
@@ -109,15 +64,6 @@
       "date": "2026-12-25T22:27:32Z",
       "dateLabel": "25.12 22:27 UTC",
       "summary": "Последняя полная неделя уходящего года принесла позитив — но не по-праздничному мало. Крипторынок сначала пережил распродажу, затем резко отскочил. К концу семидневки…"
-    },
-    {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-25T21:50:46Z",
-      "dateLabel": "25.12 21:50 UTC",
-      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
     },
     {
       "title": "Биткоин на российских биржах — дороже мирового рынка",
@@ -145,6 +91,60 @@
       "date": "2026-12-25T18:03:57Z",
       "dateLabel": "25.12 18:03 UTC",
       "summary": "Российские банки с июля обязаны отказывать в переводе денег, если решат, что клиент переводит их криптообменнику или криптоброкеру, которых нет в госреестре…"
+    },
+    {
+      "title": "Комиссии сети Биткоина подешевели до шестилетнего рекорда",
+      "url": "https://bits.media/komissii-seti-bitkoina-podesheveli-do-shestiletnego-rekorda/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T15:14:08Z",
+      "dateLabel": "25.12 15:14 UTC",
+      "summary": "В сети Биткоина объем комиссий упал до $127 700, самого низкого уровня с апреля 2020 года, обратили внимание специалисты платформы аналитики рынка цифровых активов…"
+    },
+    {
+      "title": "С Coinbase вывели $86 млн — биржа подтвердила инцидент",
+      "url": "https://bits.media/s-coinbase-vyveli-86-mln-birzha-podtverdila-intsident/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T13:23:30Z",
+      "dateLabel": "25.12 13:23 UTC",
+      "summary": "Криптобиржа Coinbase в ночь на Рождество стала жертвой хакеров, воспользовавшихся уязвимостью платформы. С крупнейшей американской криптоплощадки неизвестные вывели…"
+    },
+    {
+      "title": "На бирже DeDust в сети TON стали недоступными пулы ликвидности",
+      "url": "https://bits.media/na-birzhe-dedust-v-seti-ton-stali-nedostupnymi-puly-likvidnosti/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T11:20:19Z",
+      "dateLabel": "25.12 11:20 UTC",
+      "summary": "У децентрализованной бирже DeDust на блокчейне TON стали полностью недоступны 3099 пулов ликвидности, а еще 7376 площадка сама отключила в клиентском интерфейсе."
+    },
+    {
+      "title": "Описаны масштабы обслуживающей русскоязычный даркнет сети криптопереводов",
+      "url": "https://bits.media/opisany-masshtaby-obsluzhivayushchey-russkoyazychnyy-darknet-seti-kriptoperevodov/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T08:51:05Z",
+      "dateLabel": "25.12 08:51 UTC",
+      "summary": "Русскоязычный даркнет-маркетплейс OMG!OMG! в день закрытия главного конкурента, даркнет-площадки Hydra, получил биткоины на примерно $480 млн. Это следы подпольной…"
+    },
+    {
+      "title": "Минфин США определился с правилами надзора властей штатов за стейблкоинами",
+      "url": "https://bits.media/minfin-ssha-opredelilsya-s-pravilami-nadzora-vlastey-shtatov-za-steyblkoinami/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T07:34:52Z",
+      "dateLabel": "25.12 07:34 UTC",
+      "summary": "Министерство финансов США опубликовало правила государственного регулирования платежных стейблкоинов. Действовать новые требования будут на уровне штатов, но в рамках…"
+    },
+    {
+      "title": "Власти Беларуси хотят собирать больше сведений о криптооперациях",
+      "url": "https://bits.media/vlasti-belarusi-khotyat-sobirat-bolshe-svedeniy-o-kriptooperatsiyakh/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-25T06:30:49Z",
+      "dateLabel": "25.12 06:30 UTC",
+      "summary": "Белорусские криптоплощадки будут обязаны передавать республиканскому Министерству по налогам и сборам информацию не только об операциях физических лиц, но и юридических…"
     }
   ]
 }
