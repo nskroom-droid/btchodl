@@ -630,3 +630,11 @@ body{font-size:14px;letter-spacing:-.015em}
 /* ========== v13 DCA Form & 3-Card Results Fix ========== */
 .card .grid3{background:transparent!important;border:0!important;gap:12px!important}
 .stats>.stat:last-child:nth-child(odd){grid-column:1/-1}
+/* ========== v14 DCA Terminal Polish ========== */
+.stat .ic{display:none!important}
+.card .field:has(#dcaCalc) .k{display:none}
+#dcaResultsWrap .stats>.stat{padding:16px!important}
+#dcaResultsWrap .stats>.stat:last-child>div{display:grid;grid-template-columns:1fr auto;align-items:baseline;column-gap:12px}
+#dcaResultsWrap .stats>.stat:last-child .k{grid-column:1;margin:0}
+#dcaResultsWrap .stats>.stat:last-child .v{grid-column:2;grid-row:1/3;text-align:right;font-size:24px}
+#dcaResultsWrap .stats>.stat:last-child .sub{grid-column:1;margin-top:2px}
