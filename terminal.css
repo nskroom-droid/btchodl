@@ -610,3 +610,11 @@ header.site .acts{
 details summary{padding:14px 52px 14px 16px;position:relative;line-height:1.4}
 summary::after{right:16px;border-radius:2px;background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FAFAFA' stroke-width='2' stroke-linecap='square'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") center/13px no-repeat}
 [data-theme="light"] summary::after{background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2309090B' stroke-width='2' stroke-linecap='square'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") center/13px no-repeat}
+/* ========== v11 Mobile Header Alignment Fix ========== */
+@media(max-width:1000px){
+  header.site .top{flex-wrap:nowrap;justify-content:flex-start;gap:6px}
+  header.site .logo{margin-right:auto}
+  header.site .acts{order:2;margin-left:0;gap:6px}
+  header.site .burger{order:3;margin-left:0}
+  header.site .ibtn,header.site .burger{width:34px;height:34px;min-height:34px}
+}
