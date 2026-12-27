@@ -765,3 +765,11 @@ body{font-size:14px;letter-spacing:-.015em}
   #siteMenu .msub a:hover .arw{color:var(--txt)!important}
 }
 @media(min-width:1001px){header.site .burger{display:none!important}}
+/* ========== v17 DCA Desktop 3-Column Grid & Full-Width Chart ========== */
+@media(min-width:769px){
+  #dcaResultsWrap .stats{grid-template-columns:repeat(3,1fr)!important}
+  #dcaResultsWrap .stats>.stat:last-child{grid-column:auto!important}
+  #dcaResultsWrap .stats>.stat:last-child>div{display:block!important}
+  #dcaResultsWrap .stats>.stat:last-child .v{text-align:left!important;font-size:inherit!important}
+  #dcaChart{width:100%!important;height:280px!important;display:block}
+}
