@@ -1,0 +1,38 @@
+name: News Wire
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-wire
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update data/news-feed.json
+        run: python3 scripts/update-news.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "btchodl-bot"
+          git config user.email "bot@btchodl.ru"
+          git add data/news-feed.json feed.xml
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "news: update live wire $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
