@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily-archive
+  group: main-bot-push
   cancel-in-progress: false
 
 jobs:
@@ -34,5 +34,6 @@ jobs:
             echo "no changes"
           else
             git commit -m "archive: daily BTC snapshot $(date -u +'%Y-%m-%d')"
+            git pull --rebase --autostash origin main
             git push
           fi
