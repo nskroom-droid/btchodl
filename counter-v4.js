@@ -22,7 +22,7 @@ function load(){
     var bar=$('prog');if(bar){bar.style.width=pr.toFixed(1)+'%';bar.parentNode.setAttribute('aria-valuenow',pr.toFixed(1));}
     set('progtxt',pr.toFixed(1)+'%');set('blocksleft',BH.fmt(left));
     var dt=new Date(target).toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'});
-    set('halvinfo','Осталось '+BH.fmt(left)+' блоков · средний блок '+(bt/60).toFixed(1)+' мин · расчётная дата ≈ '+dt);
+    set('halvinfo',(document.getElementById('blocksleft')?'':'Осталось '+BH.fmt(left)+' блоков · ')+'средний блок '+(bt/60).toFixed(1)+' мин · расчётная дата ≈ '+dt);
     set('nextdate','≈ '+dt);set('halvdate',dt);
     tick();
   });
