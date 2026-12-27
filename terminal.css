@@ -622,3 +622,8 @@ summary::after{right:16px;border-radius:2px;background:var(--chip) url("data:ima
 :root,[data-theme="light"]{--font:var(--mono)}
 html,body,h1,h2,h3,h4,p,a,button,input,select,textarea,summary,.mbtn,.mlink,.msub b,.msub em,.btn,.card{font-family:var(--mono)!important}
 body{font-size:14px;letter-spacing:-.015em}
+/* ========== v12 Full JetBrains Mono + Sharp Pills ========== */
+:root,[data-theme="light"]{--font:var(--mono)}
+html,body,h1,h2,h3,h4,p,a,button,input,select,textarea,summary,.mbtn,.mlink,.msub b,.msub em,.btn,.card{font-family:var(--mono)!important}
+body{font-size:14px;letter-spacing:-.015em}
+.sectionnav a,.subnav a,.kwlist a{border-radius:2px}
