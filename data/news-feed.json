@@ -1,150 +1,150 @@
 {
-  "updatedAt": "2026-12-29T01:36:07Z",
+  "updatedAt": "2026-12-29T14:43:56Z",
   "count": 16,
   "items": [
     {
-      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Россиянка продала дом ради криптоинвестиций и потеряла 50 млн рублей",
+      "url": "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-29T14:24:51Z",
+      "dateLabel": "29.12 14:24 UTC",
+      "summary": "Жительница села Михайловка Волгоградской области решила заработать с помощью криптовалют и зарегистрировалась на инвестиционной платформе. Россиянка вложила в общей…"
+    },
+    {
+      "title": "В Калифорнии запретят игрушки с ИИ-компаньонами",
+      "url": "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-29T14:00:00Z",
+      "dateLabel": "29.12 14:00 UTC",
+      "summary": "С 1 января в Калифорнии запретят производить и продавать игрушки с ИИ-компаньонами, которые имитируют живое общение и выстраивают отношения с пользователем. Ограничение…"
+    },
+    {
+      "title": "Число транзакций в сети биткоина впервые превысило 1 млн за сутки",
+      "url": "https://forklog.com/news/chislo-tranzaktsij-v-seti-bitkoina-vpervye-prevysilo-1-mln-za-sutki",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-29T13:56:02Z",
+      "dateLabel": "29.12 13:56 UTC",
+      "summary": "28 декабря, по данным Coin Metrics, майнеры биткоина впервые обработали 1 007 961 транзакций за сутки. Предыдущий максимум — 966 414 — зафиксирован 15 ноября. С запуска…"
+    },
+    {
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "lang": "en",
-      "date": "2026-12-29T00:20:45Z",
-      "dateLabel": "29.12 00:20 UTC",
-      "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit."
+      "date": "2026-12-29T13:46:45Z",
+      "dateLabel": "29.12 13:46 UTC",
+      "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin."
     },
     {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "lang": "en",
-      "date": "2026-12-28T21:59:07Z",
-      "dateLabel": "28.12 21:59 UTC",
+      "date": "2026-12-29T13:28:28Z",
+      "dateLabel": "29.12 13:28 UTC",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-28T21:14:45Z",
-      "dateLabel": "28.12 21:14 UTC",
-      "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers."
-    },
-    {
-      "title": "Bitmine продолжила покупать эфир",
-      "url": "https://bits.media/bitmine-prodolzhila-pokupat-efir/",
-      "source": "Bits.media",
+      "title": "Anthropic удалила из Claude Desktop скрытый модуль сбора данных о компьютерах",
+      "url": "https://forklog.com/news/ai/anthropic-udalila-iz-claude-desktop-skrytyj-modul-sbora-dannyh-o-kompyuterah",
+      "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-28T20:58:26Z",
-      "dateLabel": "28.12 20:58 UTC",
-      "summary": "Компания Bitmine Immersion Technologies, самый крупный держатель эфира из торгующихся на фондовой бирже, продолжила покупать вторую по капитализации криптовалюту. Однако…"
+      "date": "2026-12-29T13:10:25Z",
+      "dateLabel": "29.12 13:10 UTC",
+      "summary": "Anthropic отключила и удалила из Claude Desktop модуль Umber Finch, который собирал сведения об устройствах пользователей. Компания признала, что код позволял получать…"
     },
     {
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-28T20:56:12Z",
-      "dateLabel": "28.12 20:56 UTC",
-      "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
+      "title": "Artemis закрыла криптовалютное направление после сделки с Token Terminal",
+      "url": "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-29T13:00:00Z",
+      "dateLabel": "29.12 13:00 UTC",
+      "summary": "28 декабря аналитическая компания Artemis прекратила работу сервисов Classic Terminal, Artemis Sheets Plugin, API и Snowflake. Криптовалютное подразделение…"
     },
     {
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+      "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
       "source": "CoinDesk",
       "lang": "en",
-      "date": "2026-12-28T20:34:24Z",
-      "dateLabel": "28.12 20:34 UTC",
-      "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges…"
+      "date": "2026-12-29T12:58:52Z",
+      "dateLabel": "29.12 12:58 UTC",
+      "summary": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs."
     },
     {
-      "title": "На GitHub распространяют поддельные инструменты для ИИ-агентов Bitget Wallet",
-      "url": "https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-28T20:12:41Z",
-      "dateLabel": "28.12 20:12 UTC",
-      "summary": "Неизвестные выложили на Github код пяти пакетов на языке Python, выдающих себя за инструменты с открытым исходным кодом для ИИ-агента Bitget Wallet. Программы…"
-    },
-    {
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "lang": "en",
-      "date": "2026-12-28T19:40:06Z",
-      "dateLabel": "28.12 19:40 UTC",
-      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
+      "date": "2026-12-29T12:51:46Z",
+      "dateLabel": "29.12 12:51 UTC",
+      "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading."
     },
     {
-      "title": "Стала известна дата вступления в силу уголовного наказания за майнинг",
-      "url": "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-28T18:16:41Z",
-      "dateLabel": "28.12 18:16 UTC",
-      "summary": "Российский президент Владимир Путин подписал закон об уголовной ответственности за майнинг криптовалют без разрешения государства. Максимальное наказание, согласно…"
-    },
-    {
-      "title": "Strive довела биткоин-резерв до 44 444 BTC",
-      "url": "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc",
+      "title": "В Lido представили план перехода на постквантовую криптографию",
+      "url": "https://forklog.com/news/v-lido-predstavili-plan-perehoda-na-postkvantovuyu-kriptografiyu",
       "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-28T17:13:26Z",
-      "dateLabel": "28.12 17:13 UTC",
-      "summary": "С 19 по 24 декабря Strive купила 94 BTC в среднем по $48 344 за монету с учетом комиссий и расходов. На 24 декабря компания владела 44 444 BTC."
+      "date": "2026-12-29T12:47:30Z",
+      "dateLabel": "29.12 12:47 UTC",
+      "summary": "Разработчик протокола ликвидного стейкинга Lido Дмитрий Гусаков представил двухэтапный план перехода на постквантовые цифровые подписи в рамках подготовки к обновлению…"
     },
     {
-      "title": "SCEX стала первой лицензированной криптобиржей Вьетнама",
-      "url": "https://forklog.com/news/scex-stala-pervoj-litsenzirovannoj-kriptobirzhej-vetnama",
+      "title": "Эксперты заподозрили взлом биржи Brasil Bitcoin на $4 млн",
+      "url": "https://forklog.com/eksperty-zapodozrili-vzlom-birzhi-brasil-bitcoin-na-4-mln",
       "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-28T17:11:47Z",
-      "dateLabel": "28.12 17:11 UTC",
-      "summary": "Минфин Вьетнама выдал SCEX первую в стране лицензию на организацию торгов криптоактивами. У местных инвесторов есть полгода на переход к лицензированным операторам."
+      "date": "2026-12-29T12:30:00Z",
+      "dateLabel": "29.12 12:30 UTC",
+      "summary": "Из горячих кошельков бразильской криптобиржи Brasil Bitcoin вывели криптоактивы на сумму более $4 млн. По данным Scam Sniffer, подозрительные транзакции затронули 15…"
     },
     {
-      "title": "Майнер попытался спрятать ферму в собственном магазине",
-      "url": "https://bits.media/mayner-popytalsya-spryatat-fermu-v-sobstvennom-magazine/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-28T17:02:30Z",
-      "dateLabel": "28.12 17:02 UTC",
-      "summary": "В селе Сылва Пермского муниципального округа Пермского края местный житель оборудовал майнинговую ферму. Мужчина-предприниматель добывал криптовалюту, спрятав…"
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-29T12:11:54Z",
+      "dateLabel": "29.12 12:11 UTC",
+      "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear."
     },
     {
-      "title": "В Velo Finance заявили о компрометации 733 кошельков с токенами VELO",
-      "url": "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo",
+      "title": "Парламент Азербайджана принял закон о рынке криптоактивов",
+      "url": "https://forklog.com/news/parlament-azerbajdzhana-prinyal-zakon-o-rynke-kriptoaktivov",
       "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-28T16:00:00Z",
-      "dateLabel": "28.12 16:00 UTC",
-      "summary": "Команда Velo Finance сообщила о несанкционированных переводах из пользовательских кошельков. По предварительным данным, инцидент затронул 733 адреса, с которых вывели…"
+      "date": "2026-12-29T12:02:06Z",
+      "dateLabel": "29.12 12:02 UTC",
+      "summary": "28 декабря Милли Меджлис принял в третьем чтении законопроект «О рынке криптоактивов». Документ предусматривает лицензирование участников отрасли, защиту прав…"
     },
     {
-      "title": "Strategy приостановила покупки биткоина после восьми недель накопления",
-      "url": "https://forklog.com/strategy-priostanovila-pokupki-bitkoina-posle-vosmi-nedel-nakopleniya",
+      "title": "Южная Корея смягчит ограничения на использование блокчейна финансовыми компаниями",
+      "url": "https://forklog.com/yuzhnaya-koreya-smyagchit-ogranicheniya-na-ispolzovanie-blokchejna-finansovymi-kompaniyami",
       "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-28T15:30:00Z",
-      "dateLabel": "28.12 15:30 UTC",
-      "summary": "С 21 по 27 декабря Strategy не приобретала биткоины, прервав серию из восьми недель подряд с покупками первой криптовалюты. Резервы компании остались на уровне 855 000…"
+      "date": "2026-12-29T12:00:00Z",
+      "dateLabel": "29.12 12:00 UTC",
+      "summary": "С января 2027 года Комиссия по финансовым услугам начнет отбор блокчейн-сервисов для тестирования в регуляторной песочнице. Участникам предоставят исключения из…"
     },
     {
-      "title": "Bitmine достигла цели по накоплению 5% предложения Ethereum",
-      "url": "https://forklog.com/bitmine-nakopila-5-vseh-ethereum-za-17-mesyatsev",
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-29T11:15:28Z",
+      "dateLabel": "29.12 11:15 UTC",
+      "summary": "The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound."
+    },
+    {
+      "title": "СМИ: крупнейшие госбанки Китая увеличат расходы на кибербезопасность",
+      "url": "https://forklog.com/smi-krupnejshie-gosbanki-kitaya-uvelichat-rashody-na-kiberbezopasnost",
       "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-28T15:00:00Z",
-      "dateLabel": "28.12 15:00 UTC",
-      "summary": "Запасы Bitmine Immersion Technologies за неделю выросли на 1106 ETH — до 6 117 059 ETH. Это примерно 5% от общего предложения второй по капитализации криптовалюты…"
-    },
-    {
-      "title": "Strategy прекратила покупки биткоинов",
-      "url": "https://bits.media/strategy-prekratila-pokupki-bitkoinov/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-28T14:33:14Z",
-      "dateLabel": "28.12 14:33 UTC",
-      "summary": "Компания Strategy перестала покупать биткоины — на прошлой неделе крупнейший публичный держатель первой криптовалюты не приобрел ни одной цифровой монеты. Напротив…"
+      "date": "2026-12-29T11:00:00Z",
+      "dateLabel": "29.12 11:00 UTC",
+      "summary": "ICBC, Agricultural Bank of China и China Construction Bank планируют увеличить соответствующие бюджеты в 2027 году на 10–15%, сообщили источники Reuters. Средства…"
     }
   ]
 }
