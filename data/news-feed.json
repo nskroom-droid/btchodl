@@ -1,7 +1,124 @@
 {
-  "updatedAt": "2026-12-28T15:52:59Z",
+  "updatedAt": "2026-12-29T01:36:07Z",
   "count": 16,
   "items": [
+    {
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-29T00:20:45Z",
+      "dateLabel": "29.12 00:20 UTC",
+      "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-28T21:59:07Z",
+      "dateLabel": "28.12 21:59 UTC",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-28T21:14:45Z",
+      "dateLabel": "28.12 21:14 UTC",
+      "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers."
+    },
+    {
+      "title": "Bitmine продолжила покупать эфир",
+      "url": "https://bits.media/bitmine-prodolzhila-pokupat-efir/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-28T20:58:26Z",
+      "dateLabel": "28.12 20:58 UTC",
+      "summary": "Компания Bitmine Immersion Technologies, самый крупный держатель эфира из торгующихся на фондовой бирже, продолжила покупать вторую по капитализации криптовалюту. Однако…"
+    },
+    {
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-28T20:56:12Z",
+      "dateLabel": "28.12 20:56 UTC",
+      "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
+    },
+    {
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-28T20:34:24Z",
+      "dateLabel": "28.12 20:34 UTC",
+      "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges…"
+    },
+    {
+      "title": "На GitHub распространяют поддельные инструменты для ИИ-агентов Bitget Wallet",
+      "url": "https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-28T20:12:41Z",
+      "dateLabel": "28.12 20:12 UTC",
+      "summary": "Неизвестные выложили на Github код пяти пакетов на языке Python, выдающих себя за инструменты с открытым исходным кодом для ИИ-агента Bitget Wallet. Программы…"
+    },
+    {
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-28T19:40:06Z",
+      "dateLabel": "28.12 19:40 UTC",
+      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
+    },
+    {
+      "title": "Стала известна дата вступления в силу уголовного наказания за майнинг",
+      "url": "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-28T18:16:41Z",
+      "dateLabel": "28.12 18:16 UTC",
+      "summary": "Российский президент Владимир Путин подписал закон об уголовной ответственности за майнинг криптовалют без разрешения государства. Максимальное наказание, согласно…"
+    },
+    {
+      "title": "Strive довела биткоин-резерв до 44 444 BTC",
+      "url": "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-28T17:13:26Z",
+      "dateLabel": "28.12 17:13 UTC",
+      "summary": "С 19 по 24 декабря Strive купила 94 BTC в среднем по $48 344 за монету с учетом комиссий и расходов. На 24 декабря компания владела 44 444 BTC."
+    },
+    {
+      "title": "SCEX стала первой лицензированной криптобиржей Вьетнама",
+      "url": "https://forklog.com/news/scex-stala-pervoj-litsenzirovannoj-kriptobirzhej-vetnama",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-28T17:11:47Z",
+      "dateLabel": "28.12 17:11 UTC",
+      "summary": "Минфин Вьетнама выдал SCEX первую в стране лицензию на организацию торгов криптоактивами. У местных инвесторов есть полгода на переход к лицензированным операторам."
+    },
+    {
+      "title": "Майнер попытался спрятать ферму в собственном магазине",
+      "url": "https://bits.media/mayner-popytalsya-spryatat-fermu-v-sobstvennom-magazine/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-28T17:02:30Z",
+      "dateLabel": "28.12 17:02 UTC",
+      "summary": "В селе Сылва Пермского муниципального округа Пермского края местный житель оборудовал майнинговую ферму. Мужчина-предприниматель добывал криптовалюту, спрятав…"
+    },
+    {
+      "title": "В Velo Finance заявили о компрометации 733 кошельков с токенами VELO",
+      "url": "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-28T16:00:00Z",
+      "dateLabel": "28.12 16:00 UTC",
+      "summary": "Команда Velo Finance сообщила о несанкционированных переводах из пользовательских кошельков. По предварительным данным, инцидент затронул 733 адреса, с которых вывели…"
+    },
     {
       "title": "Strategy приостановила покупки биткоина после восьми недель накопления",
       "url": "https://forklog.com/strategy-priostanovila-pokupki-bitkoina-posle-vosmi-nedel-nakopleniya",
@@ -28,123 +145,6 @@
       "date": "2026-12-28T14:33:14Z",
       "dateLabel": "28.12 14:33 UTC",
       "summary": "Компания Strategy перестала покупать биткоины — на прошлой неделе крупнейший публичный держатель первой криптовалюты не приобрел ни одной цифровой монеты. Напротив…"
-    },
-    {
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-28T14:17:03Z",
-      "dateLabel": "28.12 14:17 UTC",
-      "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance."
-    },
-    {
-      "title": "CoinW запустила новогоднюю кампанию с призовым фондом 1 млн USDT",
-      "url": "https://forklog.com/news/coinw-zapustila-novogodnyuyu-kampaniyu-s-prizovym-fondom-1-mln-usdt",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-28T13:54:20Z",
-      "dateLabel": "28.12 13:54 UTC",
-      "summary": "Пользователи криптобиржи CoinW могут побороться за 1 млн USDT в двух торговых турнирах: командном и индивидуальном. В акцию «Рождественские и новогодние приключения»…"
-    },
-    {
-      "title": "Vietnam grants first crypto exchange license to SCEX",
-      "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-28T13:48:41Z",
-      "dateLabel": "28.12 13:48 UTC",
-      "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license."
-    },
-    {
-      "title": "Google ограничила возможности Gemini для взлома криптографии",
-      "url": "https://forklog.com/news/ai/google-ogranichila-vozmozhnosti-gemini-dlya-vzloma-kriptografii",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-28T13:44:09Z",
-      "dateLabel": "28.12 13:44 UTC",
-      "summary": "Google начала внедрять ограничения, которые должны помешать использовать ИИ-продукты Gemini для взлома распространенных криптографических алгоритмов. Новые меры…"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-28T13:30:05Z",
-      "dateLabel": "28.12 13:30 UTC",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-      "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-28T13:02:24Z",
-      "dateLabel": "28.12 13:02 UTC",
-      "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography."
-    },
-    {
-      "title": "Nomura продаст криптоподразделение Laser Digital британской компании Marex",
-      "url": "https://forklog.com/nomura-prodast-kriptopodrazdelenie-laser-digital-britanskoj-kompanii-marex",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-28T13:00:00Z",
-      "dateLabel": "28.12 13:00 UTC",
-      "summary": "Японская финансовая группа Nomura договорилась о продаже 100% своей доли в криптовалютном подразделении Laser Digital британской компании Marex. Сделку планируют закрыть…"
-    },
-    {
-      "title": "Южная Корея представила план защиты финансового сектора от квантовых угроз",
-      "url": "https://forklog.com/news/yuzhnaya-koreya-predstavila-plan-zashhity-finansovogo-sektora-ot-kvantovyh-ugroz",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-28T12:36:19Z",
-      "dateLabel": "28.12 12:36 UTC",
-      "summary": "28 декабря Комиссия по финансовым услугам Южной Кореи (FSC) представила план перехода финансового сектора на постквантовую криптографию. Инициатива охватывает банки…"
-    },
-    {
-      "title": "Китайские исследователи обнаружили троян для скрытого майнинга и кражи данных ИИ-разработчиков",
-      "url": "https://forklog.com/news/kitajskie-issledovateli-obnaruzhili-troyan-dlya-skrytogo-majninga-i-krazhi-dannyh-ii-razrabotchikov",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-28T12:10:04Z",
-      "dateLabel": "28.12 12:10 UTC",
-      "summary": "Китайские специалисты предупредили о вредоносной программе, которая использует ресурсы зараженных компьютеров для добычи более 30 криптовалют, а также крадет учетные…"
-    },
-    {
-      "title": "Can crypto self-custody survive the next decade?",
-      "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-28T12:00:00Z",
-      "dateLabel": "28.12 12:00 UTC",
-      "summary": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases."
-    },
-    {
-      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-      "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-28T11:39:47Z",
-      "dateLabel": "28.12 11:39 UTC",
-      "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025."
-    },
-    {
-      "title": "Крупные биткоин-инвесторы избавляются от активов — многие с убытками",
-      "url": "https://bits.media/krupnye-bitkoin-investory-izbavlyayutsya-ot-monet-mnogie-s-ubytkami/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-28T11:35:35Z",
-      "dateLabel": "28.12 11:35 UTC",
-      "summary": "Крупные держатели биткоинов продолжают избавляться от первой криптовалюты, в том числе с многомиллионными убытками — транзакции фиксируют аналитики Lookonchain."
-    },
-    {
-      "title": "Трамп назвал нападение Китая на Тайвань «неизбежным» из-за ограничений на экспорт чипов",
-      "url": "https://forklog.com/news/ai/tramp-nazval-napadenie-kitaya-na-tajvan-neizbezhnym-iz-za-ogranichenij-na-eksport-chipov",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-28T11:19:39Z",
-      "dateLabel": "28.12 11:19 UTC",
-      "summary": "Президент США Дональд Трамп предупредил республиканцев в Конгрессе, что ужесточение ограничений на поставки ИИ-чипов в Китай может привести к Третьей мировой войне. Об…"
     }
   ]
 }
