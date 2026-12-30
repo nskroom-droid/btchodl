@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-29T23:15:13Z",
+  "updatedAt": "2026-12-30T05:33:04Z",
   "count": 16,
   "items": [
+    {
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-30T05:04:37Z",
+      "dateLabel": "30.12 05:04 UTC",
+      "summary": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against…"
+    },
+    {
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-30T04:50:01Z",
+      "dateLabel": "30.12 04:50 UTC",
+      "summary": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC…"
+    },
     {
       "title": "21Shares to shutter 9 US crypto ETFs in January",
       "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -10,15 +28,6 @@
       "date": "2026-12-29T23:02:40Z",
       "dateLabel": "29.12 23:02 UTC",
       "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-29T22:19:46Z",
-      "dateLabel": "29.12 22:19 UTC",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
@@ -48,13 +57,13 @@
       "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools."
     },
     {
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-29T21:25:13Z",
-      "dateLabel": "29.12 21:25 UTC",
-      "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing."
+      "title": "Биткоины Сатоши Накамото удастся разблокировать — Джон Д'Агостино",
+      "url": "https://bits.media/bitkoiny-satoshi-nakamoto-udastsya-razblokirovat-dzhon-d-agostino/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-29T20:55:46Z",
+      "dateLabel": "29.12 20:55 UTC",
+      "summary": "Исполнительный директор криптобиржи Coinbase Джон Д'Агостино (John D'Agostino) выступил против заморозки биткоинов, принадлежащих анонимному создателю биткоина Сатоши…"
     },
     {
       "title": "Биткоин впервые преодолел планку в 1 млн ежедневных транзакций",
@@ -136,15 +145,6 @@
       "date": "2026-12-29T14:24:51Z",
       "dateLabel": "29.12 14:24 UTC",
       "summary": "Жительница села Михайловка Волгоградской области решила заработать с помощью криптовалют и зарегистрировалась на инвестиционной платформе. Россиянка вложила в общей…"
-    },
-    {
-      "title": "В Калифорнии запретят игрушки с ИИ-компаньонами",
-      "url": "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-29T14:00:00Z",
-      "dateLabel": "29.12 14:00 UTC",
-      "summary": "С 1 января в Калифорнии запретят производить и продавать игрушки с ИИ-компаньонами, которые имитируют живое общение и выстраивают отношения с пользователем. Ограничение…"
     }
   ]
 }
