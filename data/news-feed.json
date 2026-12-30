@@ -1,150 +1,150 @@
 {
-  "updatedAt": "2026-12-30T05:33:04Z",
+  "updatedAt": "2026-12-30T13:51:28Z",
   "count": 16,
   "items": [
     {
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "title": "Неизвестный заявил о доказательстве части программы Ленглендса",
+      "url": "https://forklog.com/news/ai/neizvestnyj-zayavil-o-dokazatelstve-chasti-programmy-lenglendsa",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-30T13:46:59Z",
+      "dateLabel": "30.12 13:46 UTC",
+      "summary": "Анонимный пользователь GitHub под ником constantterm опубликовал репозиторий gln с 18,2 млн строк кода на Lean. Автор заявил о доказательстве взаимности Ленглендса для…"
+    },
+    {
+      "title": "Гендиректор Strategy объяснил отсутствие желания покупать новые биткоины",
+      "url": "https://bits.media/fong-le-obyasnil-pochemu-strategy-ne-speshit-pokupat-btc/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-30T13:29:05Z",
+      "dateLabel": "30.12 13:29 UTC",
+      "summary": "Генеральный директор Strategy Фонг Ле ( Phong Le) заявил, что компании следует сохранить больше денег от продажи привилегированных акций и пока не покупать биткоины…"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-30T13:20:30Z",
+      "dateLabel": "30.12 13:20 UTC",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-30T13:03:00Z",
+      "dateLabel": "30.12 13:03 UTC",
+      "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down"
+    },
+    {
+      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
       "source": "CoinDesk",
       "lang": "en",
-      "date": "2026-12-30T05:04:37Z",
-      "dateLabel": "30.12 05:04 UTC",
-      "summary": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against…"
+      "date": "2026-12-30T13:01:01Z",
+      "dateLabel": "30.12 13:01 UTC",
+      "summary": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
     },
     {
-      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "title": "Solana отчиталась о $6 трлн переводов в стейблкоинах",
+      "url": "https://forklog.com/news/solana-otchitalas-o-6-trln-perevodov-v-stejblkoinah",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-30T12:51:26Z",
+      "dateLabel": "30.12 12:51 UTC",
+      "summary": "Solana Foundation опубликовала годовой отчет о состоянии и производительности блокчейна за 2026 год. По данным аналитиков, годовой объем переводов в стейблкоинах через…"
+    },
+    {
+      "title": "Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км",
+      "url": "https://forklog.com/uchenye-iz-gonkonga-ispytali-set-kvantovogo-shifrovaniya-protyazhennostyu-150-km",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-30T12:00:00Z",
+      "dateLabel": "30.12 12:00 UTC",
+      "summary": "29 декабря Гонконгский политехнический университет объявил о создании сети шифрования на квантовых чипах. Она связала кампус вуза с дата-центрами на востоке и западе…"
+    },
+    {
+      "title": "«Люди такие глупые»: глава ИИ-направления Meta извинился за высказывания на закрытой встрече",
+      "url": "https://forklog.com/news/ai/lyudi-takie-glupye-glava-ii-napravleniya-meta-izvinilsya-za-vyskazyvaniya-na-zakrytoj-vstreche",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-30T11:59:09Z",
+      "dateLabel": "30.12 11:59 UTC",
+      "summary": "Директор Meta по искусственному интеллекту Александр Ванг принес извинения за оскорбительные высказывания о людях на закрытой встрече с основателями стартапов. Поводом…"
+    },
+    {
+      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
       "source": "CoinDesk",
       "lang": "en",
-      "date": "2026-12-30T04:50:01Z",
-      "dateLabel": "30.12 04:50 UTC",
-      "summary": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC…"
+      "date": "2026-12-30T11:55:26Z",
+      "dateLabel": "30.12 11:55 UTC",
+      "summary": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details."
     },
     {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "На Кузбассе энергетики уничтожили девять тайных майнинговых ферм",
+      "url": "https://bits.media/na-kuzbasse-energetiki-unichtozhili-devyat-taynykh-mayningovykh-ferm/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-30T11:52:56Z",
+      "dateLabel": "30.12 11:52 UTC",
+      "summary": "В деревне Мозжуха и соседнем селении Улус под городом Кемерово энергетики компании «Россети» обошли вместе с полицией 14 жилых домов и нашли девять микроферм на 238…"
+    },
+    {
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "lang": "en",
-      "date": "2026-12-29T23:02:40Z",
-      "dateLabel": "29.12 23:02 UTC",
-      "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup."
+      "date": "2026-12-30T11:44:23Z",
+      "dateLabel": "30.12 11:44 UTC",
+      "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto."
     },
     {
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "NYT раскрыла детали отношений главы Nvidia с топ-менеджером Megaspeed",
+      "url": "https://forklog.com/nyt-raskryla-detali-otnoshenij-glavy-nvidia-s-top-menedzherom-megaspeed",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-30T11:00:00Z",
+      "dateLabel": "30.12 11:00 UTC",
+      "summary": "29 декабря The New York Times раскрыла детали сделок сингапурской Megaspeed, обвиняемой в незаконной передаче серверов с чипами Nvidia. В конце 2023 года Дженсен Хуанг…"
+    },
+    {
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "lang": "en",
-      "date": "2026-12-29T22:12:43Z",
-      "dateLabel": "29.12 22:12 UTC",
-      "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin."
+      "date": "2026-12-30T11:00:00Z",
+      "dateLabel": "30.12 11:00 UTC",
+      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape…"
     },
     {
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-29T22:09:54Z",
-      "dateLabel": "29.12 22:09 UTC",
-      "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue."
-    },
-    {
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-29T21:59:45Z",
-      "dateLabel": "29.12 21:59 UTC",
-      "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools."
-    },
-    {
-      "title": "Биткоины Сатоши Накамото удастся разблокировать — Джон Д'Агостино",
-      "url": "https://bits.media/bitkoiny-satoshi-nakamoto-udastsya-razblokirovat-dzhon-d-agostino/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-29T20:55:46Z",
-      "dateLabel": "29.12 20:55 UTC",
-      "summary": "Исполнительный директор криптобиржи Coinbase Джон Д'Агостино (John D'Agostino) выступил против заморозки биткоинов, принадлежащих анонимному создателю биткоина Сатоши…"
-    },
-    {
-      "title": "Биткоин впервые преодолел планку в 1 млн ежедневных транзакций",
-      "url": "https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-29T20:40:04Z",
-      "dateLabel": "29.12 20:40 UTC",
-      "summary": "Впервые за сутки, 28 декабря, сеть Биткоина подтвердила более 1 млн транзакций. Большинство транзакций в тот день была связана с Runes — токенами, выпущенными в рамках…"
-    },
-    {
-      "title": "Казахстанский госкрипторезерв впервые пополнили за счет майнинга",
-      "url": "https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-29T19:43:07Z",
-      "dateLabel": "29.12 19:43 UTC",
-      "summary": "Казахстанский проект, по условиям которого доля от добытой майнерами криптовалюты поступает государству, начал приносить биткоины в госкрипторезерв, заявил министр…"
-    },
-    {
-      "title": "Metaplanet анонсировала кредитную карту с кешбэком в биткоинах",
-      "url": "https://forklog.com/metaplanet-anonsirovala-kreditnuyu-kartu-s-keshbekom-v-bitkoinah",
+      "title": "Разработчики Zcash представили постквантовое решение Hinoki",
+      "url": "https://forklog.com/news/razrabotchiki-zcash-predstavili-postkvantovoe-reshenie-hinoki",
       "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-29T16:41:59Z",
-      "dateLabel": "29.12 16:41 UTC",
-      "summary": "Японская Metaplanet открыла предварительную регистрацию на кредитную карту с кешбэком в биткоинах. Карту выпустит финтех-компания Nudge. Среди способов погашения долга —…"
+      "date": "2026-12-30T10:53:12Z",
+      "dateLabel": "30.12 10:53 UTC",
+      "summary": "Команда Zcash-ноды Zakura совместно с Project Tachyon, Valar Group, Shielded Labs и ZODL представила систему Hinoki для замены zk-SNARK на базе эллиптических кривых на…"
     },
     {
-      "title": "Starknet уходит с Эфириума на свой блокчейн — объясняя защитой от ИИ и квантовых компьютеров",
-      "url": "https://bits.media/starknet-ukhodit-s-efiriuma-na-svoy-blokcheyn-obyasnyaya-zashchitoy-ot-ii-i-kvantovykh-kompyuterov/",
+      "title": "Хакер украл у Bittensor токены на $39 млн",
+      "url": "https://bits.media/khaker-ukral-u-bittensor-tokeny-na-39-mln/",
       "source": "Bits.media",
       "lang": "ru",
-      "date": "2026-12-29T16:39:35Z",
-      "dateLabel": "29.12 16:39 UTC",
-      "summary": "Разработчики Starknet, сети второго уровня на Эфириуме, анонсировали отказ от использования блокчейна второй по капитализации криптовалюты. Команда проекта собирается…"
+      "date": "2026-12-30T10:44:11Z",
+      "dateLabel": "30.12 10:44 UTC",
+      "summary": "Блокчейн Bittensor подвергся атаке и остановил работу. Неизвестный хакер вывел 229 000 токенов TAO на примерно $39 млн. Команда проекта назвала причиной «необычные…"
     },
     {
-      "title": "Глава Microsoft усомнился, что бум ИИ сделает жизнь людей лучше",
-      "url": "https://forklog.com/news/ai/glava-microsoft-usomnilsya-chto-bum-ii-sdelaet-zhizn-lyudej-luchshe",
+      "title": "Ethereum пересмотрит механизм слэшинга на фоне угроз со стороны ИИ",
+      "url": "https://forklog.com/news/ethereum-peresmotrit-mehanizm-sleshinga-na-fone-ugroz-so-storony-ii",
       "source": "ForkLog",
       "lang": "ru",
-      "date": "2026-12-29T16:00:00Z",
-      "dateLabel": "29.12 16:00 UTC",
-      "summary": "Глава Microsoft Сатья Наделла опубликовал в X эссе «Золотой век для живых» и поделился сомнениями в пользе бума искусственного интеллекта. Оценка происходящего…"
-    },
-    {
-      "title": "Израиль запустил полигон для квантовых технологий в финансах и выделил $75 млн на вычислительный центр",
-      "url": "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-29T15:37:07Z",
-      "dateLabel": "29.12 15:37 UTC",
-      "summary": "Банк Израиля и Израильское управление инноваций запустили совместную программу тестирования квантовых технологий в финансовом секторе. Регуляторный полигон позволит…"
-    },
-    {
-      "title": "Разведка Южной Кореи оценила криптокражи КНДР в рекордные $6,95 млрд за год",
-      "url": "https://forklog.com/razvedka-yuzhnoj-korei-otsenila-kriptokrazhi-kndr-v-rekordnye-6-95-mlrd-za-god",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-29T15:30:00Z",
-      "dateLabel": "29.12 15:30 UTC",
-      "summary": "Национальная разведывательная служба Южной Кореи (NIS) оценила объем криптоактивов, похищенных хакерами из КНДР у зарубежных компаний в 2026 году, в 9,3 трлн вон — около…"
-    },
-    {
-      "title": "Распространявшийся через ChatGPT скрытный майнер теперь охотится за данными Claude Code",
-      "url": "https://bits.media/rasprostranyavshiysya-cherez-chatgpt-skrytnyy-mayner-teper-okhotitsya-za-dannymi-cherez-claude/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-29T15:15:57Z",
-      "dateLabel": "29.12 15:15 UTC",
-      "summary": "Распространявшаяся через чат-бот ChatGPT вредоносная программа теперь охотится за учетными данными Claude Code и Cursor, сообщили специалисты по кибербезопасности…"
-    },
-    {
-      "title": "Россиянка продала дом ради криптоинвестиций и потеряла 50 млн рублей",
-      "url": "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-29T14:24:51Z",
-      "dateLabel": "29.12 14:24 UTC",
-      "summary": "Жительница села Михайловка Волгоградской области решила заработать с помощью криптовалют и зарегистрировалась на инвестиционной платформе. Россиянка вложила в общей…"
+      "date": "2026-12-30T10:28:09Z",
+      "dateLabel": "30.12 10:28 UTC",
+      "summary": "Разработчики Ethereum временно отключат автоматический слэшинг валидаторов за противоречивые голоса. 7 января 2027 года в 09:27 МСК (08:27 по Киеву) изменение вступит в…"
     }
   ]
 }
