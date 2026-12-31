@@ -1,7 +1,70 @@
 {
-  "updatedAt": "2026-12-31T14:03:54Z",
+  "updatedAt": "2026-12-31T23:17:01Z",
   "count": 16,
   "items": [
+    {
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-31T18:00:00Z",
+      "dateLabel": "31.12 18:00 UTC",
+      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead."
+    },
+    {
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-31T17:32:01Z",
+      "dateLabel": "31.12 17:32 UTC",
+      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session."
+    },
+    {
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-31T16:59:29Z",
+      "dateLabel": "31.12 16:59 UTC",
+      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof."
+    },
+    {
+      "title": "«ИИ-доминирование, жесткое регулирование, мир во всем мире и биткоин ниже $40 000?» Чего мы все ждем от 2027 года",
+      "url": "https://bits.media/ii-dominirovanie-zhestkoe-regulirovanie-mir-vo-vsem-mire-i-bitkoin-nizhe-40-000-chego-my-vse-zhdem-o/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2026-12-31T16:45:32Z",
+      "dateLabel": "31.12 16:45 UTC",
+      "summary": "Главное наследие 2026 года: российский закон о госрегулировании крипторынка, обвал биткоина или пугающе быстрое развитие вычислений на базе искусственного интеллекта?…"
+    },
+    {
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-31T16:02:46Z",
+      "dateLabel": "31.12 16:02 UTC",
+      "summary": "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran."
+    },
+    {
+      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-31T16:02:11Z",
+      "dateLabel": "31.12 16:02 UTC",
+      "summary": ""
+    },
+    {
+      "title": "Crypto's center of gravity moves to New York",
+      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-31T15:00:00Z",
+      "dateLabel": "31.12 15:00 UTC",
+      "summary": "As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions."
+    },
     {
       "title": "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
       "url": "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd",
@@ -10,15 +73,6 @@
       "date": "2026-12-31T12:35:00Z",
       "dateLabel": "31.12 12:35 UTC",
       "summary": "В Камбодже поместили под предварительное заключение 25-летнего гражданина КНДР Тонг Кан Река, обвиняемого в организации онлайн-мошенничества и отмывании денег. По данным…"
-    },
-    {
-      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T12:30:00Z",
-      "dateLabel": "31.12 12:30 UTC",
-      "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers."
     },
     {
       "title": "Джастин Дрейк в третий раз за месяц призвал вывести средства из Tornado Cash",
@@ -37,15 +91,6 @@
       "date": "2026-12-31T11:40:00Z",
       "dateLabel": "31.12 11:40 UTC",
       "summary": "Илон Маск сообщил о запуске бета-тестирования Grok 5. По его словам, новая модель уже превосходит все публично доступные передовые ИИ-системы в некоторых инженерных…"
-    },
-    {
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T10:25:50Z",
-      "dateLabel": "31.12 10:25 UTC",
-      "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week."
     },
     {
       "title": "Биткоин-кошелек Bither прекратит поддержку приложения после более чем десяти лет разработки",
@@ -75,15 +120,6 @@
       "summary": "В 2026 году Base обработала 3,39 млрд транзакций — больше всех среди семи ведущих L2-сетей на Ethereum, следует из данных CryptoRank. Второе место заняла запущенная в…"
     },
     {
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T08:38:29Z",
-      "dateLabel": "31.12 08:38 UTC",
-      "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year."
-    },
-    {
       "title": "Китайский конкурент Nvidia представил видеокарты с 96 ГБ и 192 ГБ памяти",
       "url": "https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati",
       "source": "ForkLog",
@@ -91,15 +127,6 @@
       "date": "2026-12-31T08:26:10Z",
       "dateLabel": "31.12 08:26 UTC",
       "summary": "29 декабря на конференции MUSA в Пекине китайская компания Moore Threads представила игровую видеокарту MTT S180 и профессиональную MTT X500. Обе новинки поддерживают…"
-    },
-    {
-      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
-      "source": "CoinDesk",
-      "lang": "en",
-      "date": "2026-12-31T07:29:15Z",
-      "dateLabel": "31.12 07:29 UTC",
-      "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while…"
     },
     {
       "title": "NYT: SpaceX больше года использовала Claude для обучения чат-бота Grok",
@@ -118,33 +145,6 @@
       "date": "2026-12-31T06:29:43Z",
       "dateLabel": "31.12 06:29 UTC",
       "summary": "ForkLog разобрался, как сейчас устроен российский крипторынок, что изменилось для инвесторов и почему привычный P2P-обмен вскоре окажется вне закона."
-    },
-    {
-      "title": "США назвали криптографические алгоритмы, которые нужно заменить из-за новых исследований ИИ",
-      "url": "https://forklog.com/news/ai/ssha-nazvali-kriptograficheskie-algoritmy-kotorye-nuzhno-zamenit-iz-za-novyh-issledovanij-ii",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-31T06:10:54Z",
-      "dateLabel": "31.12 06:10 UTC",
-      "summary": "Агентство национальной безопасности США (АНБ) опубликовало перечень криптографических алгоритмов, переход с которых на постквантовые стандарты следует ускорить."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T06:00:00Z",
-      "dateLabel": "31.12 06:00 UTC",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T05:09:07Z",
-      "dateLabel": "31.12 05:09 UTC",
-      "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
     }
   ]
 }
