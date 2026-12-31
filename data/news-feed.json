@@ -1,7 +1,142 @@
 {
-  "updatedAt": "2026-12-31T05:34:53Z",
+  "updatedAt": "2026-12-31T14:03:54Z",
   "count": 16,
   "items": [
+    {
+      "title": "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
+      "url": "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T12:35:00Z",
+      "dateLabel": "31.12 12:35 UTC",
+      "summary": "В Камбодже поместили под предварительное заключение 25-летнего гражданина КНДР Тонг Кан Река, обвиняемого в организации онлайн-мошенничества и отмывании денег. По данным…"
+    },
+    {
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-31T12:30:00Z",
+      "dateLabel": "31.12 12:30 UTC",
+      "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers."
+    },
+    {
+      "title": "Джастин Дрейк в третий раз за месяц призвал вывести средства из Tornado Cash",
+      "url": "https://forklog.com/dzhastin-drejk-v-tretij-raz-za-mesyats-prizval-vyvesti-sredstva-iz-tornado-cash",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T11:53:11Z",
+      "dateLabel": "31.12 11:53 UTC",
+      "summary": "Исследователь Ethereum Foundation Джастин Дрейк вновь призвал пользователей Tornado Cash, RAILGUN и Privacy Pools вывести средства из-за угрозы взлома. Он назвал…"
+    },
+    {
+      "title": "Маск заявил о превосходстве Grok 5 над другими ИИ-моделями в отдельных инженерных задачах",
+      "url": "https://forklog.com/mask-zayavil-o-prevoshodstve-grok-5-nad-drugimi-ii-modelyami-v-inzhenernyh-zadachah",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T11:40:00Z",
+      "dateLabel": "31.12 11:40 UTC",
+      "summary": "Илон Маск сообщил о запуске бета-тестирования Grok 5. По его словам, новая модель уже превосходит все публично доступные передовые ИИ-системы в некоторых инженерных…"
+    },
+    {
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-31T10:25:50Z",
+      "dateLabel": "31.12 10:25 UTC",
+      "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week."
+    },
+    {
+      "title": "Биткоин-кошелек Bither прекратит поддержку приложения после более чем десяти лет разработки",
+      "url": "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T10:08:03Z",
+      "dateLabel": "31.12 10:08 UTC",
+      "summary": "Команда биткоин-кошелька Bither объявила о прекращении его работы, выпуска обновлений и технического обслуживания с 1 января 2027 года. Разработчики объяснили решение…"
+    },
+    {
+      "title": "СМИ указали на зависимость Китая от зарубежных технологий в производстве чипов",
+      "url": "https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T09:15:00Z",
+      "dateLabel": "31.12 09:15 UTC",
+      "summary": "Китай наращивает усилия по созданию собственной полупроводниковой отрасли, однако пока не может полностью отказаться от иностранных технологий. Зависимость сохраняется…"
+    },
+    {
+      "title": "Base возглавила рейтинг L2-сетей Ethereum по числу транзакций",
+      "url": "https://forklog.com/base-vozglavila-rejting-l2-setej-ethereum-po-chislu-tranzaktsij",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T08:56:52Z",
+      "dateLabel": "31.12 08:56 UTC",
+      "summary": "В 2026 году Base обработала 3,39 млрд транзакций — больше всех среди семи ведущих L2-сетей на Ethereum, следует из данных CryptoRank. Второе место заняла запущенная в…"
+    },
+    {
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-31T08:38:29Z",
+      "dateLabel": "31.12 08:38 UTC",
+      "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year."
+    },
+    {
+      "title": "Китайский конкурент Nvidia представил видеокарты с 96 ГБ и 192 ГБ памяти",
+      "url": "https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T08:26:10Z",
+      "dateLabel": "31.12 08:26 UTC",
+      "summary": "29 декабря на конференции MUSA в Пекине китайская компания Moore Threads представила игровую видеокарту MTT S180 и профессиональную MTT X500. Обе новинки поддерживают…"
+    },
+    {
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2026-12-31T07:29:15Z",
+      "dateLabel": "31.12 07:29 UTC",
+      "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while…"
+    },
+    {
+      "title": "NYT: SpaceX больше года использовала Claude для обучения чат-бота Grok",
+      "url": "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T07:18:32Z",
+      "dateLabel": "31.12 07:18 UTC",
+      "summary": "Инженеры SpaceX больше года использовали ИИ-модели Anthropic для обучения конкурирующего чат-бота Grok. Об этом сообщила The New York Times со ссылкой на нынешних и…"
+    },
+    {
+      "title": "Цена легализации: как российский крипторынок входит в 2027 год",
+      "url": "https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T06:29:43Z",
+      "dateLabel": "31.12 06:29 UTC",
+      "summary": "ForkLog разобрался, как сейчас устроен российский крипторынок, что изменилось для инвесторов и почему привычный P2P-обмен вскоре окажется вне закона."
+    },
+    {
+      "title": "США назвали криптографические алгоритмы, которые нужно заменить из-за новых исследований ИИ",
+      "url": "https://forklog.com/news/ai/ssha-nazvali-kriptograficheskie-algoritmy-kotorye-nuzhno-zamenit-iz-za-novyh-issledovanij-ii",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2026-12-31T06:10:54Z",
+      "dateLabel": "31.12 06:10 UTC",
+      "summary": "Агентство национальной безопасности США (АНБ) опубликовало перечень криптографических алгоритмов, переход с которых на постквантовые стандарты следует ускорить."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2026-12-31T06:00:00Z",
+      "dateLabel": "31.12 06:00 UTC",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
     {
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
       "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -10,141 +145,6 @@
       "date": "2026-12-31T05:09:07Z",
       "dateLabel": "31.12 05:09 UTC",
       "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
-    },
-    {
-      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-      "source": "CoinDesk",
-      "lang": "en",
-      "date": "2026-12-31T04:39:51Z",
-      "dateLabel": "31.12 04:39 UTC",
-      "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar."
-    },
-    {
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T02:14:05Z",
-      "dateLabel": "31.12 02:14 UTC",
-      "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
-    },
-    {
-      "title": "NSA names cryptographic algorithms at risk from AI advances",
-      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-30T23:26:58Z",
-      "dateLabel": "30.12 23:26 UTC",
-      "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures."
-    },
-    {
-      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-30T22:11:27Z",
-      "dateLabel": "30.12 22:11 UTC",
-      "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach."
-    },
-    {
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-30T21:46:13Z",
-      "dateLabel": "30.12 21:46 UTC",
-      "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes."
-    },
-    {
-      "title": "Специалист по квантовой криптографии подсчитал затраты на взлом Биткоина",
-      "url": "https://bits.media/spetsialist-po-kvantovoy-kriptografii-podschital-zatraty-na-vzlom-bitkoina/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-30T20:42:00Z",
-      "dateLabel": "30.12 20:42 UTC",
-      "summary": "Блокчейн Биткоина можно взломать квантовыми компьютерами, но понадобятся мощности, которых не существует пока даже близко, заявил старший директор по услугам квантовых…"
-    },
-    {
-      "title": "Initia сворачивает свой блокчейн и уходит на Эфириум",
-      "url": "https://bits.media/initia-svorachivaet-svoy-blokcheyn-i-ukhodit-na-efirium/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-30T19:07:29Z",
-      "dateLabel": "30.12 19:07 UTC",
-      "summary": "Команда проекта Initia объявила о ликвидации собственного блокчейна и переходе на блокчейн Эфириума. Переезд обставлен как план возврата пользовательских активов после…"
-    },
-    {
-      "title": "Обработка переводов стейблкоинов сетью Solana сократилась вдвое",
-      "url": "https://bits.media/obrabotka-perevodov-steyblkoinov-setyu-solana-sokratilas-vdvoe/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-30T18:24:40Z",
-      "dateLabel": "30.12 18:24 UTC",
-      "summary": "Блокчейн Solana за уходящий год обработал переводы в стейблкоинах на более чем $6 трлн. Для сравнения, в 2025 году сеть Solana обработала стейблкоин-переводы на $11,7…"
-    },
-    {
-      "title": "Олег Тиньков: Падение биткоина с хаёв доказало мою правоту",
-      "url": "https://bits.media/oleg-tinkov-padenie-bitkoina-s-khayev-dokazalo-moyu-pravotu/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-30T16:59:44Z",
-      "dateLabel": "30.12 16:59 UTC",
-      "summary": "Создатель «Тинькофф Банка» предприниматель Олег Тиньков увидел в происходящем на крипторынке подтверждение правоты его давнего неверия в криптовалюты. Признанный…"
-    },
-    {
-      "title": "Rigetti поставила в Индию 108-кубитный квантовый компьютер",
-      "url": "https://forklog.com/news/rigetti-postavila-v-indiyu-108-kubitnyj-kvantovyj-kompyuter",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-30T14:55:00Z",
-      "dateLabel": "30.12 14:55 UTC",
-      "summary": "Американская компания Rigetti Computing сообщила об установке и приемке заказчиком 108-кубитного квантового компьютера в Индии."
-    },
-    {
-      "title": "Банк России пытался объявить операции с рублевым стейблкоином контрабандой — FT",
-      "url": "https://bits.media/bank-rossii-pytalsya-priznat-vypusk-rublevogo-steyblkoiina-kontrabandoy-ft/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-30T13:55:20Z",
-      "dateLabel": "30.12 13:55 UTC",
-      "summary": "Между Банком России и сетью А7, выпускающей в Кыргызстане рублевый стейблкоин А7А5, был конфликт из-за непрозрачности операций, выяснили журналисты Financial Times."
-    },
-    {
-      "title": "Неизвестный заявил о доказательстве части программы Ленглендса",
-      "url": "https://forklog.com/news/ai/neizvestnyj-zayavil-o-dokazatelstve-chasti-programmy-lenglendsa",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-30T13:46:59Z",
-      "dateLabel": "30.12 13:46 UTC",
-      "summary": "Анонимный пользователь GitHub под ником constantterm опубликовал репозиторий gln с 18,2 млн строк кода на Lean. Автор заявил о доказательстве взаимности Ленглендса для…"
-    },
-    {
-      "title": "Гендиректор Strategy объяснил отсутствие желания покупать новые биткоины",
-      "url": "https://bits.media/fong-le-obyasnil-pochemu-strategy-ne-speshit-pokupat-btc/",
-      "source": "Bits.media",
-      "lang": "ru",
-      "date": "2026-12-30T13:29:05Z",
-      "dateLabel": "30.12 13:29 UTC",
-      "summary": "Генеральный директор Strategy Фонг Ле ( Phong Le) заявил, что компании следует сохранить больше денег от продажи привилегированных акций и пока не покупать биткоины…"
-    },
-    {
-      "title": "Solana отчиталась о $6 трлн переводов в стейблкоинах",
-      "url": "https://forklog.com/news/solana-otchitalas-o-6-trln-perevodov-v-stejblkoinah",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-30T12:51:26Z",
-      "dateLabel": "30.12 12:51 UTC",
-      "summary": "Solana Foundation опубликовала годовой отчет о состоянии и производительности блокчейна за 2026 год. По данным аналитиков, годовой объем переводов в стейблкоинах через…"
-    },
-    {
-      "title": "Ученые из Гонконга испытали сеть квантового шифрования протяженностью 150 км",
-      "url": "https://forklog.com/uchenye-iz-gonkonga-ispytali-set-kvantovogo-shifrovaniya-protyazhennostyu-150-km",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-30T12:00:00Z",
-      "dateLabel": "30.12 12:00 UTC",
-      "summary": "29 декабря Гонконгский политехнический университет объявил о создании сети шифрования на квантовых чипах. Она связала кампус вуза с дата-центрами на востоке и западе…"
     }
   ]
 }
