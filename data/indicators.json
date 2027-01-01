@@ -1,17 +1,17 @@
 {
-  "priceUsd": 49250.0,
-  "ahr999": 0.181,
+  "priceUsd": 49211.0,
+  "ahr999": 0.18,
   "ahr999Zone": "Зона дна",
   "ma200d": 70273,
   "ma200w": 68522,
-  "ma200wDevPct": -28.1,
+  "ma200wDevPct": -28.2,
   "mayerMultiple": 0.7,
   "mayerZone": "Недооценка",
   "pi111d": 74723,
-  "pi350dX2": 146195,
+  "pi350dX2": 146194,
   "piGapPct": -48.9,
   "piSignal": "Без сигнала пика",
-  "fairValueModel": 192738,
-  "updatedAt": "2026-12-31T19:54:07.909389Z",
+  "fairValueModel": 192910,
+  "updatedAt": "2027-01-01T01:18:24.923801Z",
   "source": "blockchain.info / mempool.space"
 }
