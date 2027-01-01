@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2027-01-01T05:55:12Z",
+  "updatedAt": "2027-01-01T14:43:37Z",
   "count": 16,
   "items": [
+    {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2027-01-01T13:33:03Z",
+      "dateLabel": "01.01 13:33 UTC",
+      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2027-01-01T13:31:03Z",
+      "dateLabel": "01.01 13:31 UTC",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Власти США нашли применение конфискованным у Ирана 475 млн USDT",
+      "url": "https://bits.media/vlasti-ssha-nashli-primenenie-konfiskovannym-u-irana-475-mln-usdt/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2027-01-01T13:04:52Z",
+      "dateLabel": "01.01 13:04 UTC",
+      "summary": "Накануне Нового года, 31 декабря, Центральное командование США (CENTCOM) объявило, что конфисковало криптовалюту почти на $475 млн, принадлежавшую властям Ирана. Эти…"
+    },
+    {
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2027-01-01T12:20:41Z",
+      "dateLabel": "01.01 12:20 UTC",
+      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
+    },
+    {
+      "title": "Сломанное лего: кому теперь нужен DeFi?",
+      "url": "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2027-01-01T07:00:00Z",
+      "dateLabel": "01.01 07:00 UTC",
+      "summary": "Как деньги пришли в блокчейн, минуя децентрализованные финансы."
+    },
     {
       "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
       "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -37,33 +82,6 @@
       "date": "2026-12-31T16:45:32Z",
       "dateLabel": "31.12 16:45 UTC",
       "summary": "Главное наследие 2026 года: российский закон о госрегулировании крипторынка, обвал биткоина или пугающе быстрое развитие вычислений на базе искусственного интеллекта?…"
-    },
-    {
-      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-      "source": "CoinDesk",
-      "lang": "en",
-      "date": "2026-12-31T16:02:46Z",
-      "dateLabel": "31.12 16:02 UTC",
-      "summary": "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran."
-    },
-    {
-      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
-      "source": "CoinDesk",
-      "lang": "en",
-      "date": "2026-12-31T16:02:11Z",
-      "dateLabel": "31.12 16:02 UTC",
-      "summary": ""
-    },
-    {
-      "title": "Crypto's center of gravity moves to New York",
-      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
-      "source": "CoinDesk",
-      "lang": "en",
-      "date": "2026-12-31T15:00:00Z",
-      "dateLabel": "31.12 15:00 UTC",
-      "summary": "As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions."
     },
     {
       "title": "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
@@ -127,24 +145,6 @@
       "date": "2026-12-31T08:26:10Z",
       "dateLabel": "31.12 08:26 UTC",
       "summary": "29 декабря на конференции MUSA в Пекине китайская компания Moore Threads представила игровую видеокарту MTT S180 и профессиональную MTT X500. Обе новинки поддерживают…"
-    },
-    {
-      "title": "NYT: SpaceX больше года использовала Claude для обучения чат-бота Grok",
-      "url": "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-31T07:18:32Z",
-      "dateLabel": "31.12 07:18 UTC",
-      "summary": "Инженеры SpaceX больше года использовали ИИ-модели Anthropic для обучения конкурирующего чат-бота Grok. Об этом сообщила The New York Times со ссылкой на нынешних и…"
-    },
-    {
-      "title": "Цена легализации: как российский крипторынок входит в 2027 год",
-      "url": "https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-31T06:29:43Z",
-      "dateLabel": "31.12 06:29 UTC",
-      "summary": "ForkLog разобрался, как сейчас устроен российский крипторынок, что изменилось для инвесторов и почему привычный P2P-обмен вскоре окажется вне закона."
     }
   ]
 }
