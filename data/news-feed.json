@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2027-01-01T14:43:37Z",
+  "updatedAt": "2027-01-01T23:23:33Z",
   "count": 16,
   "items": [
+    {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2027-01-01T17:13:39Z",
+      "dateLabel": "01.01 17:13 UTC",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts."
+    },
+    {
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2027-01-01T16:14:13Z",
+      "dateLabel": "01.01 16:14 UTC",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
+    },
+    {
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2027-01-01T16:13:16Z",
+      "dateLabel": "01.01 16:13 UTC",
+      "summary": "A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period."
+    },
+    {
+      "title": "Доплата за хранение стейблкоинов перестает действовать в США",
+      "url": "https://bits.media/doplata-za-khranenie-steyblkoinov-perestaet-deystvovat-v-ssha/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2027-01-01T16:01:58Z",
+      "dateLabel": "01.01 16:01 UTC",
+      "summary": "В январе американцы перестанут получать вознаграждение за хранение, использование или удержание стейблкоинов. 18 января окончательно вступает в силу закон GENIUS. С…"
+    },
     {
       "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
       "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -46,33 +82,6 @@
       "date": "2027-01-01T07:00:00Z",
       "dateLabel": "01.01 07:00 UTC",
       "summary": "Как деньги пришли в блокчейн, минуя децентрализованные финансы."
-    },
-    {
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T18:00:00Z",
-      "dateLabel": "31.12 18:00 UTC",
-      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead."
-    },
-    {
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T17:32:01Z",
-      "dateLabel": "31.12 17:32 UTC",
-      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session."
-    },
-    {
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2026-12-31T16:59:29Z",
-      "dateLabel": "31.12 16:59 UTC",
-      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof."
     },
     {
       "title": "«ИИ-доминирование, жесткое регулирование, мир во всем мире и биткоин ниже $40 000?» Чего мы все ждем от 2027 года",
@@ -136,15 +145,6 @@
       "date": "2026-12-31T08:56:52Z",
       "dateLabel": "31.12 08:56 UTC",
       "summary": "В 2026 году Base обработала 3,39 млрд транзакций — больше всех среди семи ведущих L2-сетей на Ethereum, следует из данных CryptoRank. Второе место заняла запущенная в…"
-    },
-    {
-      "title": "Китайский конкурент Nvidia представил видеокарты с 96 ГБ и 192 ГБ памяти",
-      "url": "https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-31T08:26:10Z",
-      "dateLabel": "31.12 08:26 UTC",
-      "summary": "29 декабря на конференции MUSA в Пекине китайская компания Moore Threads представила игровую видеокарту MTT S180 и профессиональную MTT X500. Обе новинки поддерживают…"
     }
   ]
 }
