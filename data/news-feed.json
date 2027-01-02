@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2027-01-01T23:23:33Z",
+  "updatedAt": "2027-01-02T05:24:25Z",
   "count": 16,
   "items": [
+    {
+      "title": "Фейковое обновление Chrome, кража доступов к Claude Code и другие события кибербезопасности",
+      "url": "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2027-01-02T04:00:00Z",
+      "dateLabel": "02.01 04:00 UTC",
+      "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю."
+    },
+    {
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "source": "CoinDesk",
+      "lang": "en",
+      "date": "2027-01-02T02:25:08Z",
+      "dateLabel": "02.01 02:25 UTC",
+      "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\"…"
+    },
+    {
+      "title": "Майнер эпохи Сатоши Накамото переместил биткоины на $714 млн и оказался связан с Крейгом Райтом",
+      "url": "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2027-01-02T01:52:35Z",
+      "dateLabel": "02.01 01:52 UTC",
+      "summary": "Биткоин-майнер переместил биткоины на $714 млн после почти 17 лет бездействия. Тысячи монет были добыты во времена активности создателя первой криптовалюты эпохи Сатоши…"
+    },
     {
       "title": "Where crypto’s biggest predictions went wrong in 2026",
       "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -66,15 +93,6 @@
       "summary": "Накануне Нового года, 31 декабря, Центральное командование США (CENTCOM) объявило, что конфисковало криптовалюту почти на $475 млн, принадлежавшую властям Ирана. Эти…"
     },
     {
-      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2027-01-01T12:20:41Z",
-      "dateLabel": "01.01 12:20 UTC",
-      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
-    },
-    {
       "title": "Сломанное лего: кому теперь нужен DeFi?",
       "url": "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi",
       "source": "ForkLog",
@@ -127,24 +145,6 @@
       "date": "2026-12-31T10:08:03Z",
       "dateLabel": "31.12 10:08 UTC",
       "summary": "Команда биткоин-кошелька Bither объявила о прекращении его работы, выпуска обновлений и технического обслуживания с 1 января 2027 года. Разработчики объяснили решение…"
-    },
-    {
-      "title": "СМИ указали на зависимость Китая от зарубежных технологий в производстве чипов",
-      "url": "https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-31T09:15:00Z",
-      "dateLabel": "31.12 09:15 UTC",
-      "summary": "Китай наращивает усилия по созданию собственной полупроводниковой отрасли, однако пока не может полностью отказаться от иностранных технологий. Зависимость сохраняется…"
-    },
-    {
-      "title": "Base возглавила рейтинг L2-сетей Ethereum по числу транзакций",
-      "url": "https://forklog.com/base-vozglavila-rejting-l2-setej-ethereum-po-chislu-tranzaktsij",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-31T08:56:52Z",
-      "dateLabel": "31.12 08:56 UTC",
-      "summary": "В 2026 году Base обработала 3,39 млрд транзакций — больше всех среди семи ведущих L2-сетей на Ethereum, следует из данных CryptoRank. Второе место заняла запущенная в…"
     }
   ]
 }
