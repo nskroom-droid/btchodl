@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2027-01-02T05:24:25Z",
+  "updatedAt": "2027-01-02T13:15:18Z",
   "count": 16,
   "items": [
+    {
+      "title": "Артур Хейс распродал всю криптовалюту",
+      "url": "https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/",
+      "source": "Bits.media",
+      "lang": "ru",
+      "date": "2027-01-02T09:22:37Z",
+      "dateLabel": "02.01 09:22 UTC",
+      "summary": "Сооснователь биржи BitMEX и инвестфонда Maelstrom Артур Хейс (Arthur Hayes) полностью распродал свой криптовалютный портфель и вложил средства в краткосрочные…"
+    },
+    {
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "lang": "en",
+      "date": "2027-01-02T08:51:00Z",
+      "dateLabel": "02.01 08:51 UTC",
+      "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher."
+    },
+    {
+      "title": "Качели биткоина, квантовый софтфорк и эра «human-агентов»: прогнозы на 2027 год",
+      "url": "https://forklog.com/exclusive/kacheli-bitkoina-kvantovyj-softfork-i-era-human-agentov-prognozy-na-2027-god",
+      "source": "ForkLog",
+      "lang": "ru",
+      "date": "2027-01-02T07:00:00Z",
+      "dateLabel": "02.01 07:00 UTC",
+      "summary": "ForkLog собрал прогнозы экспертов на 2027 год для крипторынка и технологического сектора."
+    },
     {
       "title": "Фейковое обновление Chrome, кража доступов к Claude Code и другие события кибербезопасности",
       "url": "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti",
@@ -75,15 +102,6 @@
       "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%."
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "lang": "en",
-      "date": "2027-01-01T13:31:03Z",
-      "dateLabel": "01.01 13:31 UTC",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
       "title": "Власти США нашли применение конфискованным у Ирана 475 млн USDT",
       "url": "https://bits.media/vlasti-ssha-nashli-primenenie-konfiskovannym-u-irana-475-mln-usdt/",
       "source": "Bits.media",
@@ -127,24 +145,6 @@
       "date": "2026-12-31T11:53:11Z",
       "dateLabel": "31.12 11:53 UTC",
       "summary": "Исследователь Ethereum Foundation Джастин Дрейк вновь призвал пользователей Tornado Cash, RAILGUN и Privacy Pools вывести средства из-за угрозы взлома. Он назвал…"
-    },
-    {
-      "title": "Маск заявил о превосходстве Grok 5 над другими ИИ-моделями в отдельных инженерных задачах",
-      "url": "https://forklog.com/mask-zayavil-o-prevoshodstve-grok-5-nad-drugimi-ii-modelyami-v-inzhenernyh-zadachah",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-31T11:40:00Z",
-      "dateLabel": "31.12 11:40 UTC",
-      "summary": "Илон Маск сообщил о запуске бета-тестирования Grok 5. По его словам, новая модель уже превосходит все публично доступные передовые ИИ-системы в некоторых инженерных…"
-    },
-    {
-      "title": "Биткоин-кошелек Bither прекратит поддержку приложения после более чем десяти лет разработки",
-      "url": "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki",
-      "source": "ForkLog",
-      "lang": "ru",
-      "date": "2026-12-31T10:08:03Z",
-      "dateLabel": "31.12 10:08 UTC",
-      "summary": "Команда биткоин-кошелька Bither объявила о прекращении его работы, выпуска обновлений и технического обслуживания с 1 января 2027 года. Разработчики объяснили решение…"
     }
   ]
 }
